@@ -1,0 +1,3 @@
+# An act to amend Section 32645 of the Public Resources Code, relating to the San Diego River Conservancy.
+
+The conservancy may take any of the following actions for the purposes of this division:(a)Select and acquire real property or interests in real property in the name of the state pursuant to the Property Acquisition Law (Part 11 (commencing with Section 15850) of Division 3 of Title 2 of the Government Code).(b)Acquire interests in land by various means, including, but not limited to, land exchanges, easements, development rights, life estates, leases, and leaseback agreements.(c)Accept and hold real property or an interest in real property that is acquired through gift, exchange, donation, or dedication.
