@@ -1,0 +1,5 @@
+# SEC. 3-242. SUSPENSION OF APPOINTMENTS.
+
+(a) No appointment shall be made from any eligible list until the expiration of the time provided in Section 3-241 for the granting of consultations.
+
+(b) If any consultation is granted and held, no permanent appointment shall be made until the expiration of the time provided in Section 3-241 the filing of written requests for review, or, if such a request is timely filed, until the Director's report thereon is filed. Thereafter, unless the eligible list has been canceled by the Director's action, permanent appointments may be made from the list as affirmed or as modified by the Director's report, but subject to the qualification, to be agreed to by each appointee in writing, that in the event the eligible list shall be canceled or so modified as to render the appointee ineligible for certification for the appointment, employment in the position shall thereupon automatically terminate. (Added Ord. 67-95, 1967; Am. Ord. 95-33, § 9, eff. 5-12-95).
