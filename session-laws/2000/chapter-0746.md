@@ -1,0 +1,3 @@
+# An act relating to community college funding, and making an appropriation therefor.
+
+The sum of five million four hundred six thousand eight hundred thirty-six dollars ($5,406,836) is hereby appropriated from the General Fund, for support of the Board of Governors of the California Community Colleges, for purposes of augmenting Item 6870-101-0001 of Section 2.00 of the Budget Act of 2000 for expenditure according to the following schedule:(a)The sum of two million one hundred thousand dollars ($2,100,000) to provide part-time faculty office hours.(b)The sum of three million three hundred six thousand eight hundred thirty-six dollars ($3,306,836) to provide apprenticeships.
