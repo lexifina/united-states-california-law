@@ -1,0 +1,3 @@
+# An act to add Section 2892.5 to the Public Utilities Code, relating to public utilities.
+
+(a)As used in this section, the following terms have the following meanings:(1)“Commercial mobile radio service” has the same meaning as the term “commercial mobile service,” as defined in subsection (d) of Section 332 of Title 47 of the United States Code.(2)“Public safety agency” has the same meaning as that term is defined in Section 53102 of the Government Code.(b)A provider of commercial mobile radio service may enter into a contract with a public safety agency to give the transmissions of public safety agency end users of that service priority over the transmissions of other persons or entities. The contract shall comply with applicable federal law.
