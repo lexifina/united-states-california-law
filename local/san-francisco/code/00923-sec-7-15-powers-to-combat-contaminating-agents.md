@@ -1,0 +1,31 @@
+# SEC. 7.15. POWERS TO COMBAT CONTAMINATING AGENTS.
+
+The following terms as used in this Section shall have the meaning ascribed to them, as follows:
+
+"Contaminated" shall signify the condition wherein any person or thing has come in contact with a contaminating agent, and in so doing, has become an actual or potential menace to the health of himself or herself or that of any person by reason of such contact.
+
+"Contaminating agent" shall include, but not be specifically limited to, such items as chemical substances, bacteriological media, radiation or radio-active substances which may be employed in or result from an enemy attack or may be present within an area following a natural disaster or domestic accident.
+
+Whenever an emergency occurs in the City and County wherein it becomes evident or reasonable to assume that as a result of such emergency a contaminating agent is present within a specific area, which contaminating agent is injurious to and endangering the public health, the Director of Public Health, or his or her duly authorized representative, shall have the following powers:
+
+(a) To monitor with prescribed detection devices any person whom he or she has reason to believe has become contaminated;
+
+(b) To cause any person to discard any wearing apparel which he or she has reason to believe has become contaminated;
+
+(c) To cause any person to discard any property which monitoring or other evidence has revealed to be contaminated to a degree injurious to the health of any person;
+
+(d) To prohibit any person who is contaminated, or who is wearing contaminated clothing, from entering an uncontaminated area without undergoing prescribed decontamination procedures;
+
+(e) To cause any person who has become contaminated to undergo prescribed decontamination procedures;
+
+(f) To cause any person to vacate an area which he has reason to believe has become contaminated, or where other great menace to health resulting from such emergency exists;
+
+(g) To prohibit entry of any unauthorized person to an area where there is evidence of contamination, or where other great menace to health resulting from such emergency exists;
+
+(h) To set up areas for the reception and storage of contaminated property and materials; and
+
+(i) To prohibit any unauthorized person from removing any article which has been placed in an area for the reception and storage of contaminated property and materials.
+
+For the purpose of this Section, the Chief of Police and every police officer, and every auxiliary police reserve officer acting under the orders of the Chief of Police shall be deemed a duly authorized representative of the Director of Public Health.
+
+- (Amended by Ord. 40-72, App. 2/25/72)
