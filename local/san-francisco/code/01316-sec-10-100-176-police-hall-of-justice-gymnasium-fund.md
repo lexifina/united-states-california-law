@@ -1,0 +1,11 @@
+# SEC. 10.100-176. POLICE HALL OF JUSTICE GYMNASIUM FUND.
+
+(a) **Establishment of Fund.** The Police Hall of Justice Gymnasium Fund is hereby established as a category six for the purpose of receiving any donations, gifts or bequests of money or property, and fees from annual dues offered for the purchase or maintenance of exercise equipment for the Police Department’s Hall of Justice gymnasium.
+
+(b) **Use of Fund.** The fund shall be used exclusively for the purpose of purchasing and maintaining exercise equipment for the Police Department’s gymnasium for use by City and County employees assigned to the Hall of Justice who pay personally or through their agency a $60 annual fee.
+
+(c) **Exceptions to Fund Category.** All expenditures from the fund shall be approved by the Police Commission which may delegate approval authority to the Chief of Police.
+
+- (Added by Ord. 316-00, File No. 001911, App. 12/28/2000)
+
+---
