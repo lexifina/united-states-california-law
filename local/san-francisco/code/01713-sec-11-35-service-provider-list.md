@@ -1,0 +1,6 @@
+# SEC. 11.35. SERVICE PROVIDER LIST.
+
+A Grantee shall provide a list of all Persons using its Facilities to provide Service or sell a commodity, including UVPPs, to the Director of the Department each time that it makes a Franchise Fee payment to the City. Failure to submit an accurate list may constitute a Material Breach of the Franchise. Cable System Grantees shall not include leased access providers or public, educational, or government users of its Facilities on such a service-provider list.
+- (Added by Ord. 58-00, File No. 000198, App. 4/7/2000)
+
+---
