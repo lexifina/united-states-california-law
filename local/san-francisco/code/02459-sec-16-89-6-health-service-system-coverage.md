@@ -1,0 +1,11 @@
+# SEC. 16.89-6. HEALTH SERVICE SYSTEM COVERAGE.
+
+A teacher who elects, in accordance with Section 14116.4 of Education Code, to be a member of State Teachers' Retirement System shall not be prevented from participating in the benefits of the Health Service System because of such election; provided, such teacher would otherwise have been eligible to participate in the benefits of said Health Service System.
+
+The contributions required of such teachers who are members of the Health Service System shall be equal to the contributions required from active employee members in the Health Service System.
+
+Upon, and if otherwise eligible, such teacher retirement shall be considered a retired member for purposes of determining the contributions required of him pursuant to the provisions of Subsection (c) of Section 8.428 of the Charter.
+
+- (Added by Ord. 363-72, App. 12/20/72)
+
+---
