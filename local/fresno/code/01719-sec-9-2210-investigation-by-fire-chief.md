@@ -1,0 +1,3 @@
+# SEC. 9-2210. INVESTIGATION BY FIRE CHIEF.
+
+The Fire Chief shall investigate the premises as to the safety of the structure and for fire hazards and shall determine the maximum number of persons who may be present in the premises during the conducting of bingo games. In the event he finds any condition to exist which might endanger the public health, safety or well-being from the standpoint of structural safety or fire danger, he may recommend against the issuance of the permit or recommend the attachment thereto of such conditions as will in his opinion adequately safeguard the public health, safety and well-being; otherwise, he shall recommend its issuance. (Added Ord. 78-18, § 1, eff. 3-17-78).
