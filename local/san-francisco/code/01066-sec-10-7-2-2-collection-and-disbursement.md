@@ -1,0 +1,7 @@
+# SEC. 10.7-2.2. COLLECTION AND DISBURSEMENT.
+
+The Controller of the City and County of San Francisco shall collect, apportion and disburse property taxes for fiscal 1993-94 in accordance with Section 2 unless and until the Board of Supervisors by resolution directs another method.
+
+- (Added by Ord. 156-93, App. 5/28/93)
+
+---
