@@ -1,0 +1,5 @@
+# An act to add Section 35183.5 to the Education Code, relating to pupils.
+
+(a)Each schoolsite shall allow for outdoor use during the school day, articles of sun-protective clothing, including, but not limited to, hats.(b)Each schoolsite may set a policy related to the type of sun-protective clothing, including, but not limited to, hats, that pupils will be allowed to use outdoors pursuant to subdivision (a). Specific clothing and hats determined by the school district or schoolsite to be gang-related or inappropriate apparel may be prohibited by the dress code policy.
+
+Notwithstanding Section 17610 of the Government Code, if the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code. If the statewide cost of the claim for reimbursement does not exceed one million dollars ($1,000,000), reimbursement shall be made from the State Mandates Claims Fund.
