@@ -1,0 +1,5 @@
+# An act to amend Sections 10262 and 10263 of the Elections Code, relating to the canvass of city election returns.
+
+The governing body of the city shall meet at their usual place of meeting on the second Tuesday after the election to canvass the returns and to install the newly elected officers. The body shall declare elected the persons having the highest number of votes given for each office. Upon the completion of the canvass and before installing the new officers, the body shall pass a resolution reciting the fact of the election and such other matters as are enumerated in Section 10264.
+
+The governing body may, by resolution duly adopted prior to the date of election, order the canvass to be made by the elections official prior to the second Tuesday after the election. Sections 15302 and 15303 shall govern the conduct of the canvass. Upon completion of the canvass, the elections official shall certify the results to the governing body who shall on the second Tuesday after the election comply with the other provisions of Section 10262.
