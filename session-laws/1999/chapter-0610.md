@@ -1,0 +1,5 @@
+# An act to add Section 1464.2 to the Penal Code, and to amend Section 2936 of, and to repeal Sections 2937 and 2938 of, the Vehicle Code, relating to vehicles.
+
+Notwithstanding any other provision of law, an amount of not more than two hundred fifty thousand dollars ($250,000) per fiscal year of the moneys otherwise required to be deposited in the State Penalty Fund under subdivision (e) of Section 1464 shall be available, upon appropriation, for the exclusive trust purposes authorized under Article 2 (commencing with Section 2930) of Chapter 5 of Division 2 of the Vehicle Code.
+
+The commissioner shall report to the Senate Committee on Transportation, the Assembly Committee on Transportation, and the Joint Legislative Budget Committee not later than January 15 of each year on all of the following:(a)The condition of the fund.(b)Identification of any contracts or grants made during the year.(c)The amount of the grants or contracts.(d)The services to be provided pursuant to the grants or contracts.(e)The group or agency contracted with to provide the services.
