@@ -1,0 +1,5 @@
+# An act to add Section 29.1 to the Mojave Water Agency Law (Chapter 2146 of the Statutes of 1959), relating to the Mojave Water Agency.
+
+The Legislature finds and declares that the Mojave Water Agency is involved in water resources management programs that require construction and operation of new facilities to the maximum extent possible in order to ensure the availability of water resources within its jurisdiction.
+
+The agency may issue improvement bonds in accordance with, and pursuant to, the Improvement Act of 1911 (Division 7 (commencing with Section 5000) of the Streets and Highways Code), the Improvement Bond Act of 1915 (Division 10 (commencing with Section 8500) of the Streets and Highways Code), the Municipal Improvement Act of 1913 (Division 12 (commencing with Section 10000) of the Streets and Highways Code), the Refunding Assessment Bond Act of 1935 (Chapter 732 of the Statutes of 1935), and the Revenue Bond Law of 1941 (Chapter 6 (commencing with Section 54300) of Part 1 of Division 2 of Title 5 of the Government Code).
