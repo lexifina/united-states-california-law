@@ -1,0 +1,7 @@
+# An act to add Section 6202.7 to the Revenue and Taxation Code, relating to taxation, to take effect immediately, tax levy.
+
+Any retailer who loans any motor vehicle to any employee of the University of California or the California State University shall be liable for the use tax on the loan of that vehicle equal to the amount of tax that would have applied if the vehicle had been leased at fair rental value for a time period equal to the period the vehicle is loaned to the university or state university employee, provided that all of the following conditions are met: (a) The vehicle is for the employee’s exclusive use. (b) The loan of the vehicle has been approved by the chancellor of the university or the president of the state university. (c) It is demonstrated that the loan of the vehicle is not dependent upon the retailer receiving any automotive-related business from the university or the state university.
+
+Notwithstanding Section 2230 of the Revenue and Taxation Code, no appropriation is made by this act and the state shall not reimburse any local agency for any sales and use tax revenues lost by it under this act.
+
+This act provides for a tax levy within the meaning of Article IV of the Constitution and shall go into immediate effect. However, the provisions of this act shall become operative on the first day of the first calendar quarter commencing more than 90 days after the effective date of this act.
