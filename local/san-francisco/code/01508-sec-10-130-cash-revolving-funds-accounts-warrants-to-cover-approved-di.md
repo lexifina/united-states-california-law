@@ -1,0 +1,7 @@
+# SEC. 10.130. CASH REVOLVING FUNDS – ACCOUNTS; WARRANTS TO COVER APPROVED DISBURSEMENTS FROM FUND.
+
+The department head, board or commission shall cause a full, true and correct account to be kept of all money received for or disbursed from each revolving fund; and shall, at least once during each month, or such other frequency as may be determined by the Controller, after the continuance or establishment of such revolving fund, cause to be rendered to the Controller a full, true and correct account of all disbursements made from each revolving fund together with proper vouchers supporting the disbursements. Upon his or her approval thereof, the Controller shall draw a warrant in favor of the related revolving fund for the aggregate of the disbursements as approved by himself or herself.
+
+> (Added by Ord. 17-62, App. 1/17/62; amended by Ord. 298-97, App. 7/25/97)
+
+---
