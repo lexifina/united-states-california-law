@@ -1,0 +1,5 @@
+# An act to add and repeal Section 1506 of the Fish and Game Code, relating to fish, and making an appropriation therefor.
+
+(a)The fisheries management program described in the Kings River Fisheries Management Program Framework Agreement, effective May 28, 1999, as approved by the department is adopted and authorized. The department may contribute, from the Fish and Game Preservation Fund, or otherwise upon appropriation by the Legislature, up to 50 percent of any capital costs incurred by local agencies for the recreation and fish and wildlife enhancement features of the program.(b)This section shall remain in effect only until January 1, 2011, and as of that date is repealed, unless a later enacted statute that is enacted before January 1, 2011, deletes or extends that date.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique opportunity to enhance the Kings River fishery.
