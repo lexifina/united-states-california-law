@@ -1,0 +1,7 @@
+# SEC. 10.43-1.5. PROCEDURE ON APPLICATION FOR REFUND OF FEES - DISAPPROVED BY CONTROLLER; CLAIMANT TO BE NOTIFIED.
+
+When in the Controller's opinion, such claim is not legal, or if all proceedings required incidental to such payment have not been followed, the Controller shall withhold approval and shall return the claim to the department, board or commission concerned with a statement of his or her action thereon and reason therefor. The head of the department, board or commission, upon receipt of the same, must notify the claimant in writing of the fact of the Controller's action and the reason therefor.
+
+- (Added by Ord. 109-61, App. 5/18/61)
+
+---
