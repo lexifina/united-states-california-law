@@ -1,0 +1,3 @@
+# SEC. 3-218. JOINT RECRUITMENT/EXAMINATION PROCESSES.
+
+Notwithstanding any other provision of this Code, the Civil Service process, including, but not limited to, recruitment, examination, certification, and appeal procedures when conducting a joint recruitment/testing process with other governmental agencies for Firefighter Recruit/Firefighter positions, non-represented classes, and entry-level classes in the Non-Supervisory White Collar, Management Confidential, Management Non-Confidential, Non-Management Confidential, and Non-Supervisory Blue Collar Units shall be governed by City Council Resolution. (Added Ord. 94-2, § 1, eff. 2-4-94; Am. Ord. 95-55, § 1, eff. 9-15-95; Am. Ord. 96-50, § 2, eff. 8-16-96).
