@@ -1,0 +1,9 @@
+# An act to amend Section 66.5 of, and to add Sections 73.8 and 78.5 to, the Military and Veterans Code, relating to veterans, and declaring the urgency thereof, to take effect immediately.
+
+(a)One member of the board shall have substantial training or professional expertise in mortgage lending and real estate finance.(b)One other member of the board shall have substantial training or professional expertise in geriatrics, gerontology, or long-term care.(c)One member of the board shall have an accounting or auditing background, and preferably shall be a certified public accountant.(d)Nothing in this section shall be construed to prohibit any member of the board from serving the remainder of his or her term. (e)The first vacancy in the membership of the board, that occurs after the enactment of the act adding this subdivision and does not require the training or expertise required by subdivision (a) or (b), shall be filled by the appointment of a member who meets the criteria required by subdivision (c).
+
+The board and the inspector general shall have access to all documents and employees of the department.
+
+The secretary shall conduct audits as required by Section 13402 of the Government Code, on internal controls of the department, that shall be provided to the inspector general.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to ensure that a member of the California Veterans Board have an accounting or auditing background and that the Inspector General for Veterans Affairs have access to all documents, including any audits, and employees of the Department of Veterans Affairs as soon as possible, it is necessary that this act take effect immediately.
