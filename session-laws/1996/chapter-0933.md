@@ -1,0 +1,5 @@
+# An act to add Title 1.4A (commencing with Section 1749.5) to Part 4 of Division 3 of the Civil Code, and to add Section 1520.5 to the Code of Civil Procedure, relating to gift certificates.
+
+(a) On or after January 1, 1997, it is unlawful for any person or entity to sell a gift certificate to a purchaser containing an expiration date. Any gift certificate sold after that date shall be redeemable in cash for its cash value, or subject to replacement with a new gift certificate at no cost to the purchaser or holder. (b) A gift certificate sold without an expiration date is valid continuously except when refunded or replaced with a new gift certificate. (c) This section shall not apply to gift certificates that are distributed to a consumer for promotional purposes without any money or other thing of value being given in exchange for the gift certificate by the consumer.
+
+Section 1520 shall not apply to gift certificates subject to Title 1.4A (commencing with Section 1749.5) of Part 4 of Division 3 of the Civil Code.
