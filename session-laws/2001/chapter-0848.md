@@ -1,0 +1,3 @@
+# An act to add Section 19549.14 to the Business and Professions Code, relating to horse racing.
+
+(a)Notwithstanding, Section 19489 or any other provision of this chapter, the board may permit the San Mateo County Fair to conduct live racing meetings at another site within or outside San Mateo County if its present site, Bay Meadows, closes.(b)Live horse racing meetings conducted by the San Mateo County Fair, whether they are conducted within or outside of San Mateo County, shall be subject to the same provisions as are presently applicable to the San Mateo County Fair’s conduct of live horse racing meetings at Bay Meadows.
