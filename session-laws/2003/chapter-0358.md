@@ -1,0 +1,5 @@
+# An act to add Sections 17070.755 and 17584.3 to the Education Code, relating to public schools.
+
+A priority for the use of funds in the restricted account established pursuant to Section 17070.75, shall be to ensure that facilities, including, but not limited to, restroom facilities for pupils, are functional and that they meet local hygiene standards generally applicable to public facilities.
+
+(a)A priority for use of funds appropriated pursuant to Section 17584 shall be to ensure that facilities, including, but not limited to, restroom facilities for pupils, are functional and that they meet local hygiene standards generally applicable to public facilities.(b)This section does not authorize the use of funds apportioned pursuant to Section 17584 for regular operational and maintenance costs of restrooms and other facilities. The funds apportioned pursuant to Section 17584 may only be used for the deferred maintenance of those facilities consistent with subdivision (a) of Section 17582.
