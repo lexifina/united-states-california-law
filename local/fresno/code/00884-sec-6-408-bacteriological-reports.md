@@ -1,0 +1,7 @@
+# SEC. 6-408. BACTERIOLOGICAL REPORTS.
+
+(a) In the event the head of the public works department issues a permit for a drainage well, any person obtaining such permit shall submit to the Health Officer every ninety days a report of a bacteriologist acceptable to the Health Officer on a sample of water entering such drainage well. The samples shall be taken by said bacteriologist, or under his direction. In the event any such reports submitted show that the water contains bacteria or chemical, mineral or oily contamination or pollution of such nature that, in the opinion of the Health Officer, the water supply of the City of Fresno or any private water supply used for human consumption might be polluted or contaminated by the continued use of such well, then the head of the public works department shall have the right to order the discontinuance of the use thereof until such time as the Health Officer shall determine that the water of such well has been purified and approves the use thereof.
+
+(b) The Health Officer shall file a written report quarterly with the head of the public works department covering all drainage wells for which a permit has been issued under this article and such other drainage wells hereto before installed.
+
+(c) Monitoring well test results shall be reported to the Director and to other responsible regulatory authorities as required. (Orig. Ord. 4187; Am. Ord. 5309, 1958; Added Ord. 90-127, § 4, eff. 12-14-90).
