@@ -1,0 +1,5 @@
+# An act to add Section 41344.3 to the Education Code, relating to instructional materials, and declaring the urgency thereof, to take effect immediately.
+
+Notwithstanding subdivision (c) of Section 41344 or any other provision of law, the State Board of Education may, upon a finding that violations were minor or inadvertent and the intent of Section 60119 was substantially met, consider and act upon requests to waive Section 60119 to the extent that a failure to comply with that section would otherwise subject the school district to a repayment due to an apportionment significant audit. The board may act on requests to waive Section 60119 regardless of whether the request was received before or after the effective date of this section.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to avoid unnecessary penalties that might otherwise be imposed on school districts, it is necessary that this act take effect immediately.
