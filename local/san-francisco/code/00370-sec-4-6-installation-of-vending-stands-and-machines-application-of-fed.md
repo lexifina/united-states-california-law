@@ -1,0 +1,7 @@
+# SEC. 4.6. INSTALLATION OF VENDING STANDS AND MACHINES – APPLICATION OF FEDERAL AND STATE LAWS; MAINTENANCE IN SANITARY CONDITION.
+
+All federal and State laws and regulations and all local ordinances and regulations, applicable to the installation and maintenance of vending stands and vending machines as provided by the four preceding sections, and the products offered for sale therein, shall be complied with by the person furnishing such installation. All such stands and machines, and the products offered therein, shall be installed and maintained in a sanitary condition.
+
+- (Ord. No. 6562 (1939), Sec. 5; amended by Ord. 191-99, File No. 990878, App. 7/1/99)
+
+---
