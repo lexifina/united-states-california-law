@@ -1,0 +1,5 @@
+# An act to amend Section 48901.5 of the Education Code, relating to instruction.
+
+It is not the intent of the Legislature to encourage pupils to use electronic signaling devices at school. Nevertheless, the Legislature recognizes that the governing boards of school districts are in the best position to determine what policy on the use and possession of electronic signaling devices is best for their schools.
+
+(a)The governing board of each school district, or its designee, may regulate the possession or use of any electronic signaling device that operates through the transmission or receipt of radio waves, including, but not limited to, paging and signaling equipment, by pupils of the school district while the pupils are on campus, while attending school-sponsored activities, or while under the supervision and control of school district employees.(b)No pupil shall be prohibited from possessing or using an electronic signaling device that is determined by a licensed physician and surgeon to be essential for the health of the pupil and use of which is limited to purposes related to the health of the pupil.
