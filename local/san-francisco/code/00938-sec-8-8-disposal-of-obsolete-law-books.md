@@ -1,0 +1,7 @@
+# SEC. 8.8. DISPOSAL OF OBSOLETE LAW BOOKS.
+
+The City Attorney is authorized to destroy or otherwise dispose of any and all obsolete law books or other published legal materials in his or her possession or control which have been a part of the library of the office of the City Attorney once such materials have been superseded or are otherwise determined to be obsolete.
+
+- (Ord. No. 3646(1939), Sec. 1; amended by Ord. 330-00, File No. 001964, App. 12/28/2000)
+
+---
