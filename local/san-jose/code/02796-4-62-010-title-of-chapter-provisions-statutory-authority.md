@@ -1,0 +1,6 @@
+# 4.62.010 Title of chapter provisions - Statutory authority.
+
+The ordinance codified in this chapter shall be known as the "Real Property Transfer Tax Ordinance XVIII of the San José Municipal Code (the 'San José Real Property Conveyance Tax Ordinance') are effective and operative; provided, however, that in the event the provisions of said Article XVIII are for any reason declared invalid, then and in that event said provisions of said Article XV shall not be deemed to have been suspended but shall be deemed to have been in full force and effect continuously on and after July 1, 1972. Nothing in this ordinance shall be construed as relieving any person of the obligation to pay to the City of San José any tax accrued and owing to the City of San José under the provisions of said Article XV in force and effect prior to and including June 30, 1972." Article XV is codified as Chapter 4.62 of the 1978 code; Article XVIII is codified as Chapter 4.58.
+
+**State law reference**—For statutory provisions authorizing cities to impose a documentary stamp tax on transfers of real property within the city, see Rev. and Tax. Code § 11901 et seq.
+nance of the City of San José." It is adopted pursuant to the authority contained in Part 6.7 (commencing with Section 11901) of Division 2 of the Revenue and Taxation Code of the state of California. (Prior code § 15000.)
