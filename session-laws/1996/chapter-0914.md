@@ -1,0 +1,3 @@
+# An act to add Section 21013 to the Government Code, relating to public employees.
+
+“Leave of absence” also means any time during which a member is granted an approved maternity/paternity leave up to one year and returns to employment at the end of the approved leave for a period of time at least equal to that leave. Any member electing to receive credit for that leave of absence shall pay all reasonable administrative cost and contributions, sufficient to cover the total employer and employee cost plus interest, at rates to be determined by the board. This section applies to both past and future maternity/paternity leaves of absences by active members of the system.
