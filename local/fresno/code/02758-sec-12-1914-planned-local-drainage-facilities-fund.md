@@ -1,0 +1,3 @@
+# SEC. 12-1914. PLANNED LOCAL DRAINAGE FACILITIES FUND.
+
+"Planned local drainage facilities fund," as used in this article, means a separate fund established by the Controller for a local drainage area, into which all local drainage fees collected on property within such local drainage area shall be deposited, and the monies in which shall be expended solely for acquisition or construction, or reimbursement for acquisition or construction of planned local drainage facilities within the local drainage area for which such fund was established. (Am. Ord. 79-178, § 14, eff. 12-7-79, formerly § 13-1302.8).
