@@ -1,0 +1,7 @@
+# An act to amend Section 15365.8 of, and to add Section 15365.13 to, the Government Code, relating to international trade, and making an appropriation therefor.
+
+The purpose of the California Office of Export Development is to strengthen the state’s activities in marketing its agricultural, manufacturing, and service industries overseas, and to help ensure that California’s small and medium-sized companies have better access to foreign market opportunities. The office shall be responsible for conducting market research; disseminating trade leads; and sponsoring trade delegations, missions, marts, seminars, and other appropriate promotional events. The office shall consult with the Department of Food and Agriculture on the promotion of agricultural commodities overseas.
+
+(a) The Overseas Procurement Opportunities Program is hereby established within the office, for the purpose of enhancing overseas procurement opportunities for California-based businesses. (b) The program shall do both of the following: (1) Facilitate opportunities for California small and medium-sized companies to participate in major foreign government contracts and overseas construction projects as subcontractors and suppliers. (2) Provide guidance and information to California companies regarding the foreign procurement process for services, supplies, and technologies.
+
+The sum of one hundred thousand dollars ($100,000) is hereby appropriated from the General Fund to the California Office of Export Development for the purposes of this act.
