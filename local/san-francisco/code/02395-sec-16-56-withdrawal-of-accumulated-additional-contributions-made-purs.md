@@ -1,0 +1,7 @@
+# SEC. 16.56. WITHDRAWAL OF ACCUMULATED ADDITIONAL CONTRIBUTIONS MADE PURSUANT TO SECTION 16.55-5.
+
+Any person who is a member of the San Francisco City and County Employees’ Retirement System and has made additional contributions pursuant to Administrative Code Section 16.55 shall have the right to elect, in writing on a form furnished by the system and to be filed at the office of said system, to withdraw forthwith all or any part of his accumulated additional contributions and to receive repayment in a lump sum; provided, however, that the right of withdrawal of said funds shall be limited to not more than three in number during said employee’s tenure of employment in the City and County service and membership in the Retirement System.
+
+> (Amended by Ord. 226-66, App. 9/1/66)
+
+---
