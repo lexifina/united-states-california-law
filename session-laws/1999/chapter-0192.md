@@ -1,0 +1,5 @@
+# An act to add and repeal Section 130021 of the Health and Safety Code, relating to hospital facilities, and declaring the urgency thereof, to take effect immediately.
+
+(a)All regulatory submissions to the California Building Standards Commission made by the office pursuant to this article and Article 9 (commencing with Section 130050) shall be deemed to be emergency regulations and shall be adopted as such. (b)This article shall remain in effect only until January 1, 2001, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2001, deletes or extends that date.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order that regulations relating to seismic safety in hospitals take effect at the earliest possible time, it is necessary that this act take effect immediately.
