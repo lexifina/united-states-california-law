@@ -110,7 +110,7 @@ In case of any vacancy, the term of office of the appointee to fill such vacancy
 
 (g)Meetings of the Regents of the University of California shall be public, with exceptions and notice requirements as may be provided by statute.
 
-*(Subdivisions (a) and (f) amended Nov. 2, 1976, by Prop. 4. Res.Ch. 35, 1976.   Other Source:  Entire Sec. 9 was last amended Nov. 5, 1974, by Prop. 4; Res.Ch. 85, 1974.)*
+*(Subds. (a) and (f) amended Nov. 2, 1976, by Prop. 4. Res.Ch. 35, 1976.   Entire Sec. 9 was last amended Nov. 5, 1974, by Prop. 4; Res.Ch. 85, 1974.)*
 
 ## SEC. 14.
 
