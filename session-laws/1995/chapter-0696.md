@@ -1,0 +1,5 @@
+# An act to add Section 6075 to the Revenue and Taxation Code, relating to taxation, to take effect immediately, tax levy.
+
+(a) No permit shall be required of any person who engages in business in this state as a seller of feed, for any form of animal life, that is exempt from taxation pursuant to subdivision (b) of Section 6358 and who engages in no other taxable sales of tangible personal property at retail. (b) In the case of any seller of hay who is also a grower of hay, the exemption provided in subdivision (a) shall apply only to growers who are either of the following: (1) A grower who produces hay for sale only to beef cattle feedlots or dairies. (2) A grower who sells exclusively through a farmer-owned cooperative. (c) Nothing in this section shall relieve any grower of hay that is not exempt pursuant to subdivision (b) of Section 6358 from obtaining a permit.
+
+This act provides for a tax levy within the meaning of Article IV of the Constitution and shall go into immediate effect. However, the provisions of this act shall become operative on the first day of the first calendar quarter commencing more than 90 days after the effective date of this act.
