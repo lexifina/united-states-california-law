@@ -1,0 +1,7 @@
+# SEC. 6-527. CONSUMER'S RESPONSIBILITY.
+
+(a) The consumer shall, at his own risk and expense, furnish, install and keep in good and safe condition all water pipes, machinery, and apparatus which may be required for receiving water from the city at the point of delivery and for applying and utilizing such water; and the city shall not be responsible for any loss or damage occasioned or caused by negligence or want of care on the part of the consumer in installing, maintaining, using, or operating such water pipes, apparatus, appliances, or fixtures.
+
+(b) No alterations, addition, or disconnection in or about any water pipes or apparatus of the city water system shall be made without written permission granted by the Water Division.
+
+(c) No consumer shall make, or allow any other person to make, any connection to or extension of such consumer's piping for the purpose of supplying any other consumer with water service, except by the express prior written consent of the city. The Director of Public Works, or his authorized representative, is hereby authorized to act for and on behalf of the city for the purpose of this section. In addition to prosecution for violation of this section, violators shall be subject to discontinuance of water service until such connection has been disconnected, and the fee designated in the Master Fee Resolution for inspection and reconnection shall be charged for restoration of service. (Orig. Ord. 4481; Am. Ord. 70-13, 1970; Am. Ord. 80-115, § 151, eff. 8-8-80).
