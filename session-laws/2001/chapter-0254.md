@@ -1,0 +1,3 @@
+# An act to add Section 19835.6 to the Business and Professions Code, relating to gaming.
+
+(a)Notwithstanding any other provision of law and except as provided in subdivision (b), no gambling establishment that ejects or excludes an individual based upon Section 19835A or 19835.5A shall be subject to civil liability for a mistake as to the grounds for ejecting or excluding a person if the ejection or exclusion was based upon a reasonable and good faith belief, after a reasonable investigation, that these sections applied to the individual in question.(b)Notwithstanding subdivision (a), a gambling establishment shall not be relieved from liability for any damages arising from the means of ejection or exclusion.
