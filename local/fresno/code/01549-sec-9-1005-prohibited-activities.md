@@ -1,0 +1,3 @@
+# SEC. 9-1005. PROHIBITED ACTIVITIES.
+
+A Non-tenant Rental Car Business Permit shall not authorize the business issued such permit to rent motor vehicles on Airport property (other than as provided in subsection (b) of Section 9-1004), to have an office or station on Airport property, to park or operate rental cars on Airport property (other than as provided in subsection (b) of Section 9-1004) or to solicit business either directly or indirectly on Airport property (other than as provided in subsection (c) of Section 9-1004) and all these actions and activities are expressly prohibited. (Added Ord. 91-69, § 2, eff. 7-26-91).
