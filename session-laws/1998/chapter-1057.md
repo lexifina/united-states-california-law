@@ -1,0 +1,7 @@
+# An act relating to water, and making an appropriation therefor.
+
+The sum of fifteen million fifty-two thousand dollars ($15,052,000) is hereby appropriated from the General Fund to the San Joaquin Area Flood Control Agency for the Stockton Metropolitan Area Flood Control Project.
+
+The sum of fifteen million dollars ($15,000,000) is hereby appropriated from the General Fund to the Controller for allocation to a county of the twenty-fourth class. The fifteen million dollars ($15,000,000) may only be used by that county for the purpose of constructing the necessary house laterals and infrastructure for any unsewered coastal municipality that meets all of the following conditions: (a) Has a population of less than 15,000, as determined by the 1990 federal census. (b) Is located within a designated national marine estuary study area under Section 320 of the Clean Water Act (33 U.S.C.A. Sec. 1330). (c) Is subject to an enforcement order of a regional quality control board that prohibits the discharge of waste from individual sewage disposal systems.
+
+The Legislature finds and declares with respect to Section 2 of this act that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution as a result of the uniquely severe and pervasive difficulties being experienced in a county of the twenty-fourth class with respect to water quality.
