@@ -1,0 +1,3 @@
+# An act to amend Section 33452 of the Food and Agricultural Code, relating to agriculture.
+
+(a) A dairy cow farm that was marketing market milk, including milk that meets the definition of restricted use market milk, on August 1, 1996, shall not market manufacturing milk. However, annually on January 1 such a dairy may elect to market manufacturing milk for a 12-month period. This provision applies to a dairy cow farm that was marketing manufacturing milk on August 1, 1996, that subsequently obtains a market milk grade A permit, but does not apply if the facility is sold or leased to a new operator. (b) This section does not apply to dairy goat farms.
