@@ -1,0 +1,7 @@
+# An act to amend Sections 1096 and 1096a of the Penal Code, relating to criminal procedure, and declaring the urgency thereof, to take effect immediately.
+
+A defendant in a criminal action is presumed to be innocent until the contrary is proved, and in case of a reasonable doubt whether his or her guilt is satisfactorily shown, he or she is entitled to an acquittal, but the effect of this presumption is only to place upon the state the burden of proving him or her guilty beyond a reasonable doubt. Reasonable doubt is defined as follows: “It is not a mere possible doubt; because everything relating to human affairs is open to some possible or imaginary doubt. It is that state of the case, which, after the entire comparison and consideration of all the evidence, leaves the minds of jurors in that condition that they cannot say they feel an abiding conviction of the truth of the charge.”
+
+In charging a jury, the court may read to the jury Section 1096, and no further instruction on the subject of the presumption of innocence or defining reasonable doubt need be given.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are: In order to make immediate conforming changes in the law necessary for the consistent administration of criminal justice in this state, it is necessary that this act take effect immediately.
