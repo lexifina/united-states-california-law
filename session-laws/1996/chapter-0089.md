@@ -1,0 +1,5 @@
+# An act to amend Section 50055 of the Government Code, relating to local agencies, and declaring the urgency thereof, to take effect immediately.
+
+Any other provision of this article notwithstanding, any individual items of less than fifteen dollars ($15), or any amount if the depositor’s name is unknown, which remain unclaimed in the treasury or in the official custody of an officer of a local agency for the period of one year or upon an order of the court may be transferred to the general fund by the legislative body without the necessity of publication of a notice in a newspaper.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are: Local government revenues have diminished over the last several years. Statutes need to be updated that provide for the use of undeclared funds in a timely manner and it is therefore necessary that this act take effect immediately.
