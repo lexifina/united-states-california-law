@@ -1,0 +1,3 @@
+# SEC. 9-2217. OPERATORS.
+
+Any bingo game shall be operated and staffed only by members of the permittee. Such members shall not receive a profit, wage, or salary from any bingo game. Only the permittee shall operate such game or participate in the promotion, advertising, supervision, or other phase of the game, and no wage, salary or other payment may be made on account thereof from funds received from such games. This section does not preclude the employment of security personnel who are not members of the authorized organization at such bingo game by the organization conducting the game. (Added Ord. 78-18, § 1, eff. 3-17-78; Am. Ord. 83-15, § 19, eff. 2-25-83).
