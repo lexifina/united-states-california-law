@@ -1,0 +1,3 @@
+# An act to amend Section 26857.5 of the Government Code, relating to fees.
+
+Notwithstanding any other provision of law, no fee shall be charged to file a respondent’s or defendant’s appearance, stipulation if any, and waiver of rights in the action under the Soldiers’ and Sailors’ Civil Relief Act of 1940 in an action for dissolution of marriage, legal separation, or nullity, or to establish paternity, in any case wherein the respondent or defendant is a member of the armed forces of the United States and does not contest the action for dissolution of marriage, legal separation, or nullity, or to establish paternity.
