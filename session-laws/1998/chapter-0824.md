@@ -1,0 +1,3 @@
+# An act to add and repeal Section 12923.5 of the Insurance Code, relating to long-term care insurance.
+
+The commissioner shall have the authority to contract for the services of actuarial professionals as the commissioner deems necessary. These contracts shall not be subject to otherwise applicable provisions of the Government Code or the Public Contract Code that regulate contracting for services. This section shall become inoperative on July 1, 1999, and, as of January 1, 2000, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2000, deletes or extends the dates on which it becomes inoperative and is repealed.
