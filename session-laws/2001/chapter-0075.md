@@ -1,0 +1,5 @@
+# An act to amend Sections 2248 and 2851 of the Health and Safety Code, relating to pest abatement.
+
+The members of the district board shall serve without compensation, but the necessary expenses of each member for actual traveling in connection with meetings or business of the board shall be allowed and paid. In lieu of expenses, the district board may by resolution provide for the allowance and payment to the members of the board of a sum not exceeding one hundred dollars ($100) per month per member for expenses incurred in attending business meetings of the board.
+
+The members of the district board shall hold office at the pleasure of the board of supervisors. They shall serve without compensation, but shall be allowed their necessary traveling and other expenses incurred in performance of their official duties. In lieu of expenses, the district board may, by resolution, provide for the allowance and payment to each member of the board of a sum not exceeding one hundred dollars ($100) as expenses incurred in attending each business meeting of the board.
