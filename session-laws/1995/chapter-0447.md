@@ -1,0 +1,5 @@
+# An act to add Sections 44260.7 and 51226.6 to the Education Code, relating to driver education and training.
+
+The commission may develop alternative routes to the subject matter coursework requirements for the preliminary designated subjects credential in driver education and training, including approved staff development programs offered by school districts and county offices of education, if the alternative routes meet standards established by the commission.
+
+(a) The State Department of Education shall develop and adopt a model curriculum framework for driver education and training that incorporates the rules and regulations adopted by the State Board of Education relating to driver education pursuant to Sections 41905 and 51850, and that is directed to preparing student drivers for compliance with Section 12507 of the Vehicle Code. (b) The State Department of Education shall not be required to comply with the requirements of subdivision (a) unless federal funding is available to defray the cost of developing and adopting the model curriculum framework for driver training and education.
