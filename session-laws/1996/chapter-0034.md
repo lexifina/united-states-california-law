@@ -1,0 +1,7 @@
+# An act to augment Item 6870-101-001 of Section 2.00 of the Budget Act of 1995, relating to the California Community Colleges, to take effect immediately as an appropriation for the usual current expenses of the state.
+
+The sum of nine million four hundred thousand dollars ($9,400,000) is hereby appropriated from the General Fund for expenditure in the 1995–96 fiscal year in augmentation of, and for the purposes of, Schedule (a) of Item 6870-101-001 of Section 2.00 of the Budget Act of 1995 (Ch. 303, Stats. 1995) and for purposes of reimbursing community colleges for property tax revenue shortfalls.
+
+For purposes of making the computations required by Section 8 of Article XVI of the California Constitution, the appropriation made by Section 1 of this bill shall be deemed to be “General Fund revenues appropriated for community college districts,” as defined in subdivision (d) of Section 41202 of the Education Code, for the 1995–96 fiscal year and included within the “[t]otal allocations to school districts and community college districts from General Fund proceeds of taxes appropriated pursuant to Article XIII B [of the California Constitution],” as defined in subdivision (e) of Section 41202 of the Education Code, for the 1995–96 fiscal year.
+
+This act makes an appropriation for the usual current expenses of the state within the meaning of Article IV of the California Constitution and shall go into immediate effect.
