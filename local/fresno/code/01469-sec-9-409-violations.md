@@ -1,0 +1,3 @@
+# SEC. 9-409. VIOLATIONS.
+
+From and after the effective date of this article, absent written agreement with the city to the contrary, it shall be unlawful for any person to install, construct, operate or maintain any new utility or utility service or to enlarge or expand the service or the service area of an existing utility within all or a specific portion of the city or therein to alter or change the identity of the utility service provider, without the consent of the city and unless a franchise authorizing same has first been obtained pursuant to the provisions of this article, and unless such franchise is in full force and effect. (Added Ord. 79-174, § 1, eff. 11-30-79; Am. Ord. 84-8, § 2, eff. 1-17-84).
