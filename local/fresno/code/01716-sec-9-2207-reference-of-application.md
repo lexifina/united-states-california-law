@@ -1,0 +1,3 @@
+# SEC. 9-2207. REFERENCE OF APPLICATION.
+
+Immediately upon receipt of a proper application, the Controller shall furnish copies thereof to the Director of the Development Department and the Fire Chief, each of whom shall make an investigation as specified in this article and report back to the Controller within forty-five calendar days after the receipt by the Controller of such application with a recommendation thereon. Failure of the Director of the Development Department or the Fire Chief to report back to the Controller within the forty-five day period shall be treated by the Controller as a recommendation to issue the permit. (Added Ord. 78-18, § 1, eff. 3-17-78; Am. Ord. 80-171, § 81, eff. 12-26-80; Am. Ord. 83-15, § 7, eff. 2-25-83).
