@@ -1,0 +1,3 @@
+# 2.01.370 One campaign committee and one checking account per candidate.
+
+Except as may be otherwise provided by State law, a candidate shall have no more than one (1) campaign committee and one (1) checking account per election out of which all expenditures shall be made. This Section shall not prohibit the establishment of savings accounts, but no qualified campaign expenditures shall be made out of these savings accounts. This Section shall not prohibit the transfer of funds or "carry over" in excess of net debt from the primary election for use in the general election for the same candidate. (ORD-14-0020 § 3, 2014; Ord. C-7283 § 1, 1994; Prop. M, 6-7-94, eff. 6-24-1994)
