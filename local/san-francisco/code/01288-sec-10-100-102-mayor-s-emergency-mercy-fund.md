@@ -1,0 +1,11 @@
+# SEC. 10.100-102. MAYOR'S EMERGENCY MERCY FUND.
+
+(a) **Establishment of Fund.** The Mayor's Emergency Mercy Fund is established as a category eight fund for the purpose of receiving all private or public grants, gifts or bequests of money or property which may be offered to the City and County to benefit children throughout the world who are victims of natural or manmade disasters.
+
+(b) **Use of Fund.** Monies in the fund are to be expended solely for the benefit of children throughout the world who are victims of natural or manmade disasters. No costs which may be incurred by any City department in administering this fund shall be recovered therefrom.
+
+(c) **Administration of Fund.** The monies in this fund may be expended upon recommendation by the Mayor and approval by resolution of the Board of Supervisors.
+
+(Added by Ord. 316-00, File No. 001911, App. 12/28/2000)
+
+---
