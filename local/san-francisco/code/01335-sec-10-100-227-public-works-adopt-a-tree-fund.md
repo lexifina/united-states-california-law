@@ -1,0 +1,11 @@
+# SEC. 10.100-227. PUBLIC WORKS ADOPT-A-TREE FUND.
+
+(a) **Establishment and Use of Fund.** The Public Works Adopt-A-Tree Fund is established as a category eight fund to receive all monetary donations, administrative fees, permit fees, fines, liens, and in-lieu fees pursuant to Article 16 of the Public Works Code which may be offered to or collected by the City and County for the planting and maintenance of trees by the Department of Public Works.
+
+(b) **Use of Fund.** The fund shall be expended solely for the purposes of planting and maintaining trees under the jurisdiction of the Department of Public Works.
+
+(c) **Administration of Fund.** The Department of Public Works shall submit to the Board of Supervisors on a quarterly basis a written report of revenues to and expenditures from the fund.
+
+> (Added by Ord. 316-00, File No. 001911, App. 12/28/2000)
+
+---
