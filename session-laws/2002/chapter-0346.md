@@ -1,0 +1,5 @@
+# An act to add Chapter 2.87 (commencing with Section 7286.44) to Part 1.7 of Division 2 of the Revenue and Taxation Code, relating to transactions and use taxes.
+
+(a)Subject to the expenditure restrictions in subdivision (b), the City of Visalia may levy a tax at a rate of 0.25 percent in accordance with the Transactions and Use Tax Law (Part 1.6 (commencing with Section 7251)), if both of the following conditions are met:(1)An ordinance proposing that tax is approved by a majority vote of all of the members of the city council.(2)The proposing ordinance is approved by a two-thirds vote of qualified voters of the city voting in an election on the issue.(b)The net revenues derived from a tax imposed pursuant to this section shall be exclusively expended for public safety, fire, and law enforcement purposes.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the uniquely difficult fiscal pressures being experienced by the City of Visalia in providing public safety, fire, and law enforcement services.
