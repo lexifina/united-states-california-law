@@ -1,0 +1,3 @@
+# SEC. 14-2002. DESIGNATION OF RESIDENTIAL PERMIT PARKING AREAS.
+
+The Council shall, upon recommendation of the Chief Administrative Officer, consider for designation as residential permit parking areas those residential areas satisfying the designation criteria established in this article. The Council may, in its discretion, and in accordance with the designation criteria set forth herein, designate by resolution certain residential areas as residential permit parking areas in which resident vehicles displaying a valid parking permit may stand or be parked without limitation by parking restrictions established by this article. (Added Ord. 80-143, § 3, eff. 10-17-80).
