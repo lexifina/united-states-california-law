@@ -1,0 +1,9 @@
+# An act to amend Sections 113823 and 114332.1 of, to add Section 114332.7 to, to add a heading as Article 13.5 (commencing with Section 114332) to Chapter 4 of Part 7 of Division 104 of, and to repeal the heading of Chapter 13.5 (commencing with Section 114332) of Part 7 of, Division 104 of, the Health and Safety Code, relating to food.
+
+“Nonprofit charitable temporary food facility” means either of the following:(a)A temporary food facility, as defined in Section 113895, that is conducted and operated by a corporation incorporated pursuant to the Nonprofit Corporation Law (Div. 2 (commencing with Section 5000), Title 1, Corp. C.), that is exempt from taxation pursuant to paragraphs (1) to (10), inclusive, and paragraph (19) of Section 501(c) of the Internal Revenue Code and Section 23701d of the Revenue and Taxation Code.(b)An established club or organization of students that operates under the authorization of a school or educational facility.
+
+Nonprofit charitable temporary food facilities may operate up to four times annually. These four time periods shall not exceed 72 hours each.
+
+Nothing in this article shall prevent a local enforcement agency from performing inspections of, or requiring permits for, any nonprofit charitable temporary food facility to ensure compliance with food safety provisions contained in this chapter.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
