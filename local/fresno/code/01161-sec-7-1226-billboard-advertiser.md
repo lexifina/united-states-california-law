@@ -1,0 +1,4 @@
+# SEC. 7-1226. BILLBOARD ADVERTISER.
+
+A billboard advertiser is defined as every person conducting, carrying on or managing the business of bill posting or sign advertising, by means of billboards or advertising signboards, fences, posts, buildings or other structures, or advertising by means of posting, hanging or otherwise affixing or displaying bills, signs or other advertisements in or upon buses. This
+section shall not apply to bulletin boards of newspapers, nor to signs posted on any building by the person conducting business therein, advertising his own business, or to owners of real estate or their agents, advertising their property for sale or lease, when posted upon the property advertised for sale or lease. (Orig. Ord. 4603; Am. Ord. 69-58, 1969; Am. Ord. 80-115, § 46, eff. 8-8-80).
