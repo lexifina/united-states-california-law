@@ -1,0 +1,7 @@
+# An act to add Section 1228.6 to the Government Code, relating to public officers, and declaring the urgency thereof, to take effect immediately.
+
+Notwithstanding Section 1063 or any other provision of law, the Calaveras County Board of Supervisors, at any time during the 2004 calendar year may grant the county sheriff, upon request, a leave of absence without salary, for a period not to exceed one year from the date of deployment, to participate in the United States Department of State International Police Mission in Iraq. Upon termination of that service, the sheriff shall have the right to be restored to his or her former position.
+
+The Legislature finds and declares that a special act is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of unique circumstances applicable in Calaveras County to expedite the ability of the county sheriff to assist the United States Government’s activities in Iraq.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order that the Calaveras County Sheriff may leave the United States in the near future to assist the United States Government’s activities in Iraq for periods exceeding six months, it is necessary that this bill take effect immediately.
