@@ -1,0 +1,5 @@
+# An act to add and repeal Section 17293.5 of the Education Code, relating to teen parenting education programs, and declaring the urgency thereof, to take effect immediately.
+
+(a)Notwithstanding any other provision of law, if a school district leases a building on a temporary basis for the purposes of housing a pregnant and parenting teen education program, the building shall be exempt from this article and Article 6 (commencing with Section 17365).(b)This section shall remain in effect only until January 1, 2002, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2002, deletes or extends that date.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to allow school districts to continue offering pregnant and parenting teen education programs in buildings leased on a temporary basis, it is necessary that this act take effect immediately.
