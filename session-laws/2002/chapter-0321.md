@@ -1,0 +1,3 @@
+# An act to add Section 10631.5 to the Water Code, relating to water.
+
+The department shall take into consideration whether the urban water supplier is implementing or scheduled for implementation, the water demand management activities that the urban water supplier identified in its urban water management plan, pursuant to Section 10631, in evaluating applications for grants and loans made available pursuant to Section 79163. The urban water supplier may submit to the department copies of its annual reports and other relevant documents to assist the department in determining whether the urban water supplier is implementing or scheduling the implementation of water demand management activities.
