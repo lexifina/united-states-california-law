@@ -1,0 +1,55 @@
+# An act to amend and supplement the Budget Act of 1999 (Chapter 50, Statutes of 1999), relating to state government, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+The appropriations made by this act are in augmentation of the appropriations made in Section 2.00 of the Budget Act of 1999 (Ch. 50, Stats. 1999) and are subject to the provisions of that act, as appropriate, including, as applicable, the provisions of that act that apply to the items of appropriation that are augmented by this act. The references in this act to item numbers refer to items of appropriation in Section 2.00 of the Budget Act of 1999.
+
+The sum of two hundred fifty thousand dollars ($250,000) is hereby appropriated from the General Fund to the Trade and Commerce Agency in augmentation of the appropriation in Item 2920-101-0001 for a grant to the California Institute for Federal Policy Research.
+
+The scope of the Supplemental Report required in Item 3360-001-0465 shall be as follows:(a)The Energy Resources, Conservation and Development Commission shall investigate the suitability, technical feasibility, behavioral efficacy, policy and implementation issues, and cost and benefits of methods by which private or public conservation and energy efficiency projects or private distributed generation projects could provide comparably reliable alternatives to transmission system or generation projects in the Independent System Operator’s electric grid planning process.(b)The Public Utilities Commission shall investigate the suitability, technical feasibility, behavioral efficacy, policy and implementation issues, and cost and benefits of using electric rate design approaches and consumer-controlled, real-time monitoring technologies to improve the responsiveness of residential and small commercial consumer electricity demand to market price signals.(c)The Electricity Oversight Board shall coordinate the reports specified in subdivisions (a) and (b) to ensure consistency in their assumptions, technical approach, findings, and conclusions.(d)The reports identified in subdivisions (a) and (b) shall be accomplished by using current resources and shall be provided to the Governor and the Legislature no later than May 1, 2000.
+
+The sum of one million five hundred thousand dollars ($1,500,000) appropriated to the State Coastal Conservancy in Item 3760-302-0001 for Elysian Valley is hereby reappropriated to the State Coastal Conservancy for projects in Elysian Valley and Arroyo Seco for activities consistent with Division 21 (commencing with Section 31000) of the Public Resources Code.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (31) of Item 3790-101-0001 for a recreational grant of three hundred thousand dollars ($300,000) to the City of El Monte for the Recreational Facility Project.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (33) of Item 3790-101-0001 for a recreational grant to the Community of Foresthill is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the County of Placer for the retrofit of the Foresthill Community Veterans Hall.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (86) of Item 3790-101-0001 for a recreational grant to the City of Los Angeles is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the Bienvenidos Family Services Center.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (88) of Item 3790-101-0001 for a recreational grant to the City of Los Angeles is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the Little Tokyo Service Center.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (91) of Item 3790-101-0001 for a recreational grant to the County of Los Angeles is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the Central American Resource Center.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (140) of Item 3790-101-0001 for a recreational grant to the County of San Diego is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the I Love a Clean San Diego organization for the Park and Playground Cleanup Program.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (152) of Item 3790-101-0001 for a recreational grant to the City of San Jacinto is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to ValleyWide Foundation, Inc., for the Regional Aquatic Center Swimming Pool.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (161) of Item 3790-101-0001 for a recreational grant to the County of Santa Cruz is hereby reappropriated to the Department of Parks and Recreation in augmentation of the appropriation made in Item 3790-302-0001 and the addition of Schedule (4) 90.86.100 for acquisition, repair, and restoration of the Rancho San Andres Castro Adobe.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (165) of Item 3790-101-0001 for a recreational grant to the City of Santa Rosa is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the City of Sebastopol for the Burbank Senior Center renovation and expansion.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (170) of Item 3790-101-0001 for a recreational grant to the City of Spring Valley is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the County of San Diego for the LaMar Street Park Design and Redevelopment.
+
+The sum appropriated to the Department of Parks and Recreation in Schedule (a) (171) of Item 3790-101-0001 for a recreational grant to the City of Spring Valley is hereby reappropriated to the Department of Parks and Recreation for a recreational grant to the County of San Diego for the Park Land Acquisition for the Library, Gym, and Teen Center.
+
+The sum of one million one hundred fifty thousand dollars ($1,150,000) is hereby appropriated from the General Fund to the Department of Parks and Recreation in augmentation of the appropriation in Item 3790-101-0001 for local assistance recreational grants as follows:(a)Four hundred thousand dollars ($400,000) to the Plaza Community Center organization to construct a teen center and to complete the Senior Citizen Civic Center in the City Terrace neighborhood of Los Angeles.(b)Two hundred thousand dollars ($200,000) to the City of Yucaipa for the Skate Park in Yucaipa.(c)Fifty thousand dollars ($50,000) to the City of Calimesa for the Calimesa City Library.(d)Five hundred thousand dollars ($500,000) to the City of El Monte for the Teen Center and Aquatic Facility.
+
+Up to 5 percent of the funds appropriated in Schedule (b) of Item 3860-101-0001 for delta levee maintenance may be used for repair and maintenance of roads damaged by flood control maintenance.
+
+Thirty-one thousand dollars ($31,000) is hereby appropriated from the General Fund to Item 9210-116-0001 for local assistance to Sacramento County for Morse Avenue street lighting and a pedestrian signal at Eastern Avenue and Castec Drive.
+
+The sum of fifty thousand dollars ($50,000) is hereby appropriated from the General Fund to the Employment Development Department in augmentation of the appropriation made in Item 5100-101-0001 for local assistance to the City of Vallejo to fund the Vallejo Cadet Project.
+
+Notwithstanding Section 4016.5 of the Penal Code or any other provision of law, a city or county shall be reimbursed by the Department of Corrections from funds appropriated in Item 5240-101-0001 of the annual Budget Act for costs incurred pursuant to subdivisions (a), (b), and (c) of Section 4016.5 of the Penal Code, and from funds appropriated in Item 5240-001-0001 of the annual Budget Act for costs incurred pursuant to subdivision (d) of Section 4016.5 of the Penal Code.
+
+The sum of one million dollars ($1,000,000) is hereby appropriated from the General Fund to the University of California in augmentation of Item 6440-001-0001 for the purpose of the Welfare Policy Research Project, mandated by Article 9.7 (commencing with Section 11526) of Chapter 2 of Part 3 of the Welfare and Institutions Code.
+
+The sum of two million five hundred thousand dollars ($2,500,000) is hereby appropriated from the General Fund for support of the University of California in augmentation of the appropriation made in Item 6440-001-0001 to fund an Internet2 link between the northern and southern hubs and to provide additional access connections to Internet2.
+
+Notwithstanding Provision 4 (a) of Item 8260-103-0001, funds appropriated in Item 8260-103-0001 for allocation for capital improvements to the Japanese-American National Museum shall be expended for design or construction of facilities or exhibits, furniture, equipment, and acquisitions for the Media Arts Center, the Orientation Theater, and the National Resource Center.
+
+The sum of two million dollars ($2,000,000) is hereby appropriated from the General Fund in augmentation of the appropriation made in Item 8350-001-0001 for support of the Department of Industrial Relations. The amount in Schedule (29) of Item 8350-001-0001 payable from the Uninsured Employers Account of the Uninsured Employers Fund that is payable from Item 8350-001-0571 is hereby reduced by two million dollars ($2,000,000) from twenty-four million five hundred twenty-nine thousand dollars ($24,529,000) to twenty-two million five hundred twenty-nine thousand dollars ($22,529,000).
+
+The sum of twenty-four million five hundred twenty-nine thousand dollars ($24,529,000) appropriated in Item 8350-001-0571 from the Uninsured Employers Account of the Uninsured Employers Fund is hereby reduced to twenty-two million five hundred twenty-nine thousand dollars ($22,529,000) and two million dollars ($2,000,000) is hereby reverted to that fund.
+
+The sum in Item 8350-011-0001 appropriated for transfer by the Controller is hereby reduced by two million dollars ($2,000,000) to the sum of sixteen million six hundred three thousand dollars ($16,603,000), which is available for transfer by the Controller to the Uninsured Employers Account of the Uninsured Employers Fund and the sum of two million dollars ($2,000,000) is hereby reverted to the General Fund.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to make certain necessary augmentations and adjustments to the appropriations made by the Budget Act of 1999 for support of state government for the 1999–2000 fiscal year, it is necessary that this act take effect immediately.
