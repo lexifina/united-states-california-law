@@ -1,0 +1,14 @@
+# SEC. 3-256. LIMITED AND PROVISIONAL APPOINTMENTS.
+
+(a) When services are needed for an anticipated limited period of time, the appointing authority shall submit a requisition to the Director stating the duration of the proposed employment, and shall appoint an eligible certified by the Director from the appropriate list. The eligible may accept or decline the limited appointment without loss of his position on the list. If there are no eligibles willing to accept appointment to the limited position, the appointing authority may appoint temporarily a qualified person to fill the existing vacancy. No limited appointment shall continue for a period longer than six months, except
+
+(1) during the continuance of any leave of absence of a permanent employee whose position is being filled by such limited appointment, or
+
+(2) when an extension is approved by the Chief Administrative Officer, upon a finding by him that unusual circumstances require such extension.
+
+(b) When a requisition has been submitted to fill a vacancy but no reinstatement or eligible list for the class exists, the appointing authority may appoint provisionally a qualified person to fill the vacancy pending the creation of an eligible list, provided the Director shall have first certified that such person possesses the minimum qualifications
+established in the class specifications for the class. When a list for the class has been created, the Director shall forthwith make certification for permanent appointment in the manner provided in this article, and the appointing authority shall then promptly make a permanent appointment to the position, or notify the Director that the appointment will not be made. Any provisional appointment made pursuant to this subsection shall terminate automatically upon the appointment of the eligible to the position, except as provided in subsection (c) of this section.
+
+In no event shall any vacancy in any such position be filled by provisional appointment for a period longer than six months; provided, however, that the Chief Administrative Officer may extend such period, for an additional ninety days only, if he finds from evidence submitted by the Director that difficulties encountered in recruitment require additional time for the creation of a list, or upon a finding by the Chief Administrative Officer that unusual circumstances require such extension.
+
+(c) An employee separating from a permanent position, whether permanent or provisional, may be retained in that position for a period not to exceed 30 days after his replacement has been appointed when, in the opinion of the appointing authority and the Chief Administrative Officer, the best interests of the city would be served by such retention, provided budgeted funds are available. (Rep. and Added Ord. 6128, 1962, based on former Sec. 2-1649; Am. Ord. 73-116, § 12, eff. 9-2-73; Am. Ord. 82-99, § 8, eff. 10-15-82).
