@@ -1,0 +1,3 @@
+# An act to amend Section 65048 of the Government Code, relating to state planning.
+
+(a)The State Environmental Goals and Policy Report shall be revised and updated and shall be transmitted by the Governor to the Legislature every four years. The Governor may, at any time, inform and seek advice of the Legislature on proposed changes in state environmental goals, objectives, and policies.(b)The Office of Planning and Research shall report to the Governor and the Legislature annually on or before January 1 regarding the implementation of the State Environmental Goals and Policy Report. The office shall give priority to the preparation of this report, but shall fund the report only out of its existing resources.
