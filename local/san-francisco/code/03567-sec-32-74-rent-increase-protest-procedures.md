@@ -1,0 +1,7 @@
+# SEC. 32.74. RENT INCREASE PROTEST PROCEDURES.
+
+When a tenant believes that the rent for his or her dwelling unit has been increased above the amounts allowed under Section 32.73, or increased in excess of the limitations set forth in the Rent Ordinance (Chapter 37 of the San Francisco Administrative Code), the tenant may petition the Rent Board for a rental arbitration hearing.
+
+- (Amended by Ord. 269-82, App. 6/10/82)
+
+---
