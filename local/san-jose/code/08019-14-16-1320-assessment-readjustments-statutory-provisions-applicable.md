@@ -1,0 +1,5 @@
+# 14.16.1320 Assessment readjustments - Statutory provisions applicable.
+
+The proceedings for the acquisition and cancellation of said issued bonds, the issuance and payment of assessment readjustment bonds, the making of said assessments for the costs of acquiring same, the levy and collection of said assessments, and the redemption of lost or otherwise unobtainable bonds to be acquired and cancelled, shall be had and taken according to the procedure set forth in Sections 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19 and 21 of that certain act of the Legislature of the state approved July 6, 1935, designated therein and commonly known as "Assessment Readjustment Act of 1935," as the said act was in effect on January 1, 1936; provided, however, that the notice referred to in Section 4 shall be entitled "Notice of Assessment Readjustment and Bond Refunding," and that said resolution of intention may provide that said bonds shall bear interest at a rate not to exceed seven percent; and excepting as herein otherwise provided.
+
+(Prior code § 2600.87.)
