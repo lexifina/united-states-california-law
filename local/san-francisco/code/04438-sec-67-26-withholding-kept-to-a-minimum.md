@@ -1,0 +1,7 @@
+# SEC. 67.26. WITHHOLDING KEPT TO A MINIMUM.
+
+No record shall be withheld from disclosure in its entirety unless all information contained in it is exempt from disclosure under express provisions of the California Public Records Act or of some other statute. Information that is exempt from disclosure shall be masked, deleted or otherwise segregated in order that the nonexempt portion of a requested record may be released, and keyed by footnote or other clear reference to the appropriate justification for withholding required by Section 67.27 of this Article. This work shall be done personally by the attorney or other staff member conducting the exemption review. The work of responding to a public-records request and preparing documents for disclosure shall be considered part of the regular work duties of any City employee, and no fee shall be charged to the requester to cover the personnel costs of responding to a records request.
+
+- (Added by Ord. 265-93, App. 8/18/93; amended by Proposition G, 11/2/99)
+
+---
