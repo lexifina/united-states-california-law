@@ -1,0 +1,3 @@
+# An act to add Section 2244.5 to the Health and Safety Code, relating to vector control.
+
+(a) Notwithstanding any provision of law to the contrary, including, but not limited to, the common law doctrine precluding simultaneous holding of incompatible offices, any member of a city council may be appointed to the board as a city member, county member, or member at large, if that appointee also meets the applicable qualifications set forth in Section 2242, 2243, or 2244. (b) The Legislature finds and declares that this section is declarative of existing law, and that no member of a city council shall be deemed to have held incompatible offices by virtue of an appointment to the board that was made prior to January 1, 1997.
