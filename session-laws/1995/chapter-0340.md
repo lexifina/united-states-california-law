@@ -1,0 +1,5 @@
+# An act to amend Section 10248 of, and to add Section 10247 to, the Insurance Code, relating to funeral insurance contracts.
+
+Limited death benefit insurance contracts may be issued and delivered in this state upon the life of any person in this state who makes premium payments over a period of time to purchase a funeral insurance policy. Those policies shall be subject to the disclosure requirements of this chapter.
+
+(a) Except as permitted in Section 10247, no funeral insurance contract issued or delivered in this state upon the life of any person in this state shall contain any provision scaling down or reducing the benefits payable below the face amount of the policy. The provisions of this section, however, shall not apply to a reduction of the benefit payable because of a misstatement of the age in the policy or application therefor, nor to the suicide, military or naval service or war provisions of the policy, if any, nor to contestability of the policy, nor to a policy issued on the life of a juvenile. (b) If a limited death benefit insurance contract is issued under Section 10247, the limited death benefit period shall not exceed two years.
