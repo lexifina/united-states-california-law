@@ -1,0 +1,7 @@
+# SEC. 7-105. RECEIPT AND RECORDING OF PERSONAL PROPERTY.
+
+The City Manager or his/her designee is authorized to accept or decline any gift, bequest or devise to the city of personal property of a market value not exceeding twenty-five thousand dollars ($25,000), which is received by the city through any department thereof, for the benefit of the designated department; provided that such gift, bequest or devise and any terms prescribed by the donor for its use, are for a legal and public purpose. All such property shall be acquired and held in the name of the city.
+
+(a) All cash gifts, bequests or devises when received and accepted shall be deposited in the respective department accounts designated by the Controller. All disbursements from such accounts shall be for the respective purposes, if any, prescribed by the donor.
+
+(b) Each department receiving any gift, bequest or devise authorized hereunder, shall annually furnish to the Controller within the first four weeks of July, a report showing such gifts, bequests or devises received within the preceding fiscal year of the city; the nature and market value of each gift, bequest and devise; the disposition of same; and the date of receipt, date of any deposit and date of such disposition. The Controller shall maintain such reports as part of the accounts and records kept in Section 7-103. (Added Ord. 2004-73, § 1, eff. 9-4-04).
