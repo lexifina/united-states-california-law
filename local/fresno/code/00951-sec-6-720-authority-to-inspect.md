@@ -1,0 +1,3 @@
+# SEC. 6-720. AUTHORITY TO INSPECT.
+
+Whenever necessary to make an inspection to enforce any provision of this article, or whenever the Authorized Enforcement Agent has cause to believe that there exists, or potentially exists, in or upon any premises any condition which constitutes a violation of this article, the agent may enter such premises at all reasonable times to inspect the same and to inspect and copy records related to storm water compliance. In the event the owner or occupant refuses entry after a request to enter and inspect has been made, the agent is hereby empowered to seek assistance from any other governmental agency and/or any court of competent jurisdiction in obtaining such entry. (Added Ord. 97-16, § 1, eff. 5-9-97).
