@@ -1,0 +1,5 @@
+# An act to amend Sections 22953 and 22959 of the Business and Professions Code, relating to tobacco.
+
+(a) Except as provided in subdivision (b), all moneys collected as civil penalties pursuant to this division shall be deposited in the State Treasury to the credit of the Sale of Tobacco to Minors Control Account that is hereby established. (b) Notwithstanding subdivision (a), all funds collected within any one fiscal year as civil penalties pursuant to this division that exceed the sum of three hundred thousand dollars ($300,000) shall be deposited in the General Fund.
+
+(a) The sum of two million dollars ($2,000,000) shall be transferred annually from the portion of the federal Substance Abuse Prevention and Treatment block grant moneys allocated to the State Department of Alcohol and Drug Programs for administrative purposes related to substance abuse programs, to the Sale of Tobacco to Minors Control Account. (b) Upon appropriation by the Legislature, moneys in the Sale of Tobacco to Minors Control Account shall be expended by the state department to administer and enforce this division.
