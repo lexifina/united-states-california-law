@@ -1,0 +1,5 @@
+# An act relating to the California Unity Center, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+The sum of five hundred thousand dollars ($500,000) is hereby appropriated from the General Fund to the California Arts Council for local assistance to be allocated to the City of Sacramento for the purposes of assisting the city in the planning and development of a California Unity Center in Sacramento.The City of Sacramento may only receive funding pursuant to this section in an amount equal to matching funds that the city demonstrates that it has obtained from another source on a dollar-for-dollar basis.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order that funds may be appropriated to facilitate the planning and development of a California Unity Center in Sacramento at the earliest possible time, it is necessary that this act take effect immediately.
