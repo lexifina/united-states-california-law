@@ -1,0 +1,7 @@
+# SEC. 84.4. GENERAL WELFARE.
+
+In undertaking this QHWRA Disqualification Rent Assistance Program the City and County of San Francisco is assuming an undertaking only to promote the general welfare. It is not assuming, nor is it imposing on its officers and employees, an obligation for breach of which it is liable in money damages to any person who claims that such breach proximately caused injury.
+
+- (Added by Ord. 162-02, File No. 020593, App. 7/19/2002)
+
+---
