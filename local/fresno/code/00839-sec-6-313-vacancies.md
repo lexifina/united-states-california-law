@@ -1,0 +1,5 @@
+# SEC. 6-313. VACANCIES.
+
+While any premises connected to the city sewer system are vacant, the regular minimum sewer service charge shall be payable for such premises by the owner thereof, whether or not sewer service is used, if water is connected to or available for use on the premises, unless such premises are physically disconnected from the city sewer system. Applications for determination by the Director that the premises have been physically disconnected from the city sewer system shall be made to the Director accompanied by the disconnection inspection fee designated in the Master Fee Resolution. Premises so disconnected shall not be reconnected to the city sewer system by any person except with permission of the Director. If approval for reconnection to the city sewer system is desired, an application for reconnection shall be filed with the Director, accompanied by the reconnection inspection fee designated in the Master Fee Resolution.
+
+(Orig. Ord. 4279; Am. Ord. 6161, 1962; Am. Ord. 80-115, § 105, eff. 8-8-80; Am. Ord. 98-91, § 5, 1-1-99)
