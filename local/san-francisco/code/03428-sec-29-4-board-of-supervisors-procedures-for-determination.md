@@ -1,0 +1,11 @@
+# SEC. 29.4. BOARD OF SUPERVISORS PROCEDURES FOR DETERMINATION.
+
+(a) The Board of Supervisors, in accordance with its rules of order, shall refer the proposed resolution and information to the Board committee responsible for review of fiscal measures, such as appropriation ordinances, bond issues, taxes, fees and other revenue measures.
+
+(b) In evaluating the fiscal feasibility of the proposed project, the Board may request assistance from the Budget Analyst or the Controller. The Project Sponsor may submit additional information to the Board. Based upon the criteria set forth in Section 29.2, the Board shall determine whether the project is fiscally feasible and responsible. The Board shall act by resolution by a majority vote of all its members.
+
+(c) The Board shall act as expeditiously as possible, and shall hold a public hearing regarding the fiscal feasibility of a proposed project within ninety (90) days following introduction of the resolution at the Board of Supervisors. The Board may continue its consideration of the proposal in order to receive more information from the Budget Analyst or the Controller or to further consider the proposal. Failure of the Board to hold a public hearing within such 90 day period shall not be deemed to constitute a determination that the project is fiscally feasible and responsible.
+
+> (Added by Ord. 104-04, File No. 040146, App. 6/4/2004)
+
+---
