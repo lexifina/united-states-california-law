@@ -1,0 +1,5 @@
+# PERSONNEL
+
+written statement on a form to be furnished to him, upon request, by said board declaring that he or she elects to become subject to the provisions of this chapter and elects to pay into the retirement fund a sum equal to the difference between what he would have contributed under this chapter had he or she been subject to the provisions of this chapter from February 1, 1962, to the date upon which he or she exercises this option and what he or she has actually paid during said period of time pursuant to the provisions of Chapter 3.32 of this Code. Upon being paid said sum shall be credited to such person's account and be considered accumulated contributions. Payment of said sum shall be made in such installments, at such times, and in the manner prescribed by the retirement board. If such person or his or her survivors become entitled to any benefit under this chapter prior to the time that all of said sum has been paid, such benefits shall be reduced by the amount of said sum still remaining unpaid.
+
+(Prior code § 2903.87; Ord. 27768.)
