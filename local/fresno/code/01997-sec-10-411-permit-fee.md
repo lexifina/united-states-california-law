@@ -1,0 +1,3 @@
+# SEC. 10-411. PERMIT FEE.
+
+All applicants for a permit are required to pay a fee to cover all of the city's costs to implement, enforce and administer the provisions of this article, including but not limited to, administrative costs to review applications and issue permits, inspection costs, monitoring costs, and or enforcement costs. This fee will be provided in the Master Fee Schedule. If the city establishes a permit renewal system as allowed under Section 10-407, the permit holder shall be required to pay a fee upon renewal of their permit as provided in the Master Fee Schedule. (Added Ord. 2003-100, § 2, eff. 1-18-04).
