@@ -1,0 +1,5 @@
+# 15.16.842 Exemption - Lands in the Julian-Stockton redevelopment project area.
+
+Until January 1, 1986 (or sooner by ordinance of the city council), the sanitary sewer connection fees imposed under this part shall be suspended and shall not be collected from any persons who, during the period of suspension, connect land within the Julian-Stockton redevelopment project area to the sanitary sewer system of the City of San José provided the use of such land is subject to and in accordance with the redevelopment plan for said project area and that such use is the initial use of such land under such redevelopment plan, and provided further that such suspension of fees shall not extend to that portion of any such sanitary sewer connection fees attributable to excessive discharge nor to any sanitary sewer connection fees attributable to a change in use after the connection of such land, such fees attributable to such change in use to apply and be payable without credit for the sanitary sewer connection fees theretofore exempted.
+
+(Ord. 20434.)
