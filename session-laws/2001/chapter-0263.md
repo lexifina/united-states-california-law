@@ -1,0 +1,5 @@
+# An act to add Chapter 2.98 (commencing with Section 7286.75) to Part 1.7 of Division 2 of the Revenue and Taxation Code, relating to taxation.
+
+(a)Subject to subdivision (b), the City of West Sacramento may levy a transactions and use tax at a rate of 0.25 percent or 0.5 percent, if an ordinance proposing that tax is approved by a two-thirds vote of all of the members of the city council and the tax is approved by either a two-thirds or a majority vote of qualified voters of the city voting in an election on the issue, as determined by the ordinance proposing the tax and establishing how the revenues derived from the tax shall be expended.(b)Any transactions and use tax imposed pursuant to this section shall be levied in accordance with Part 1.6 (commencing with Section 7251).
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the uniquely difficult fiscal pressures being experienced by the City of West Sacramento in providing essential services and funding for city programs and operations.
