@@ -1,0 +1,3 @@
+# An act to add Section 11376 to the Health and Safety Code, relating to controlled substances.
+
+Upon the diversion or conviction of a person for any offense involving substance abuse, the court may require, in addition to any or all other terms of diversion or imprisonment, fine, or other reasonable conditions of sentencing or probation imposed by the court, that the defendant participate in and complete counseling or education programs, or both, including, but not limited to, parent education or parenting programs operated by community colleges, school districts, other public agencies, or private agencies.
