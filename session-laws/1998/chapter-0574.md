@@ -1,0 +1,5 @@
+# An act to add Section 58565 to the Food and Agricultural Code, relating to foreign marketing, and making an appropriation therefor.
+
+The department shall direct a portion of any additional funding, in excess of the original appropriation for purposes of this act, to be used for all of the following purposes: (a) To conduct agricultural market research, including trends in California agricultural industry and trends in foreign agricultural markets. The agricultural market research shall be utilized to determine viable opportunities to export California agricultural products successfully to foreign markets. (b) To conduct personnel training, including the training of California foreign trade office personnel. (c) To perform existing duties of the department under this chapter.
+
+The sum of one hundred thirty-five thousand dollars ($135,000) is hereby appropriated from the General Fund to the Department of Food and Agriculture for the purpose of conducting foreign market research, conducting personnel training, and performing other existing duties of the department, as provided in Section 58565 of the Food and Agricultural Code.
