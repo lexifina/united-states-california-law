@@ -1,0 +1,7 @@
+# An act relating to the Ravenswood City Elementary School District, and making an appropriation therefor.
+
+The Legislature finds and declares that because of the fiscal emergency in which the Ravenswood City Elementary School District finds itself, due to costs incurred in complying with a court-ordered corrective action plan, it is necessary to reappropriate federal funds that were received by the state for the support of special education and appropriated in the Budget Act of 2002, for apportionment by the Superintendent of Public Instruction to the Ravenswood City Elementary School District.
+
+Notwithstanding any other provision of law, the sum of one million three hundred thirty-three thousand seven hundred forty dollars ($1,333,740) of federal funds received by the state for the support of special education and appropriated in the Budget Act of 2002, is hereby reappropriated for apportionment by the Superintendent of Public Instruction to the Ravenswood City Elementary School District. The Ravenswood City Elementary School District shall use moneys apportioned pursuant to this section exclusively for the support of special education as permitted under federal law.
+
+The Legislature finds and declares that due to unique circumstances relating to the fiscal emergency in the Ravenswood City Elementary School District, a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution.
