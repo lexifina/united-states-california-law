@@ -1,0 +1,5 @@
+# An act to add Section 36502.5 to the Government Code, relating to the City of Tustin.
+
+Notwithstanding the provisions of Section 36502, the city council of the City of Tustin may adopt by ordinance a proposal to limit the number of terms a member of the city council may serve on the city council without submitting the proposal to the electors of the city for approval, provided that a proposal containing those same provisions was submitted to the electors of the City of Tustin at a regularly scheduled election and a majority of the votes cast on the question favored the adoption of the proposal. Any ordinance adopted pursuant to this section shall apply prospectively from the effective date of this section.
+
+The Legislature finds and declares that, because of the unique circumstances applicable only to the City of Tustin, a statute of general applicability cannot be enacted within the meaning of subdivision (b) of Section 16 of Article IV of the California Constitution. Therefore, this special statute is necessary.
