@@ -1,0 +1,3 @@
+# SEC. 12-1913. PLANNED LOCAL DRAINAGE FACILITIES.
+
+"Planned local drainage facilities," as used in this article, means drainage facilities required for a local drainage area. The term "facilities" shall include, without limitation, real property and rights in property for use for and in connection with the installation of planned local drainage facilities, conduits, drainage channels, drainage retention and recharge basins, and things incidental thereto, all as may be required for the collection and removal of surface and storm waters from a local drainage area. (Am. Ord. 79-178, § 13, eff. 12-7-79, formerly § 13-1302.4).
