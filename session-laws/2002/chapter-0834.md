@@ -1,0 +1,5 @@
+# An act relating to domestic violence programs, and declaring the urgency thereof, to take effect immediately.
+
+The Maternal and Child Health Branch of the State Department of Health Services shall fund domestic violence programs that have previously received funding, but were not selected for funding in 2000, using funds appropriated in the Budget Act of 2002 in Item 4260-111-0642, payable from the Domestic Violence Training and Education Fund, for payment to Item 4260-111-0001.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to provide timely relief to victims of sexual assault and domestic violence, it is necessary that agencies that assist these victims by providing services and emergency shelter be provided with funds that will allow them to maintain these services at their previously funded level.
