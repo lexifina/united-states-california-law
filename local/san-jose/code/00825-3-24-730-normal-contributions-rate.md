@@ -1,0 +1,7 @@
+# 3.24.730 Normal contributions - Rate.
+
+For each member of the system to whom the provisions of this part apply, the normal rate of monthly contribution required on or 3.24.750 after July 1, 1971, or on or after the date he enters the system if he enters after July 1, 1971, shall be such that the amount of normal monthly contribution paid by him when added to all normal monthly contributions paid by other members of the system for the same period, will be sufficient to pay 3/11ths of the cost of all pensions and other benefits which are or will become payable to members on account of current service rendered by members on and after July 1, 1971; provided and excepting, however, that whenever a normal rate of monthly contribution for members is adopted or from time to time amended, the new or amended rate shall not include any amount designed to thereafter recover from members or return to members the difference between the amount of normal contributions there-
+
+tofore actually required of members and any greater or lesser amount which, because of amendments to the system changing the time at which members may retire, or changing the benefits members will receive, or as a result of experience under the system, said members would have theretofore been required to pay in order to make their normal contributions equal 3/11ths of the cost of all pensions and other benefits which are or will become payable to members on account of current service rendered prior to the effective date of the new or amended rate.
+
+(Prior code § 2904.83j.)
