@@ -1,0 +1,13 @@
+# SEC. 10.178. ESTABLISHMENT OF A SPECIAL RECREATION AND PARK REVENUE FUND.
+
+There is hereby established a special fund for the purpose of receiving revenues accruing from the use or lease of all Recreation and Park Department facilities and from the issuance of any permit, license, lease or contract pertaining to the use of property under the jurisdiction of the Recreation and Park Commission, other than those revenues hereafter specifically excluded, this special fund to be known as the Recreation and Park Fund. Monies in this fund may be used for any purpose, function or activity of the Recreation and Park Department under the San Francisco Charter or any other law.
+
+In the accomplishment of the above purposes it is the intent of the Board of Supervisors to use revenues from this fund as a supplement to appropriations made to the Recreation and Park Department in the annual appropriation ordinance.
+
+This ordinance does not apply to any fees or revenues generated in connection with the operation of Candlestick Park, the Marina Yacht Harbor, or the San Francisco County Fair Fund.
+
+The revenues in this special fund shall be set aside for the purposes set forth above and appropriations therefrom shall be by the Board of Supervisors pursuant to the budget and fiscal provisions of the Charter.
+
+> (Amended by Ord. 569-81, App. 11/30/81; Ord. 116-88, App. 3/18/88)
+
+---
