@@ -1,0 +1,7 @@
+# SEC. 68.6. PROJECT GRANTS TO SMALL AND MID-SIZE ORGANIZATIONS.
+
+Project Grants shall be awarded to small and mid-size arts organizations to stimulate the production and dissemination of works of art in all disciplines in the City and County of San Francisco. The majority of grants in any program year shall be made to arts organizations fostering artistic expression that is deeply rooted in and reflective of historically underserved communities such as: African American; Asian American; disabled; Latino; lesbian and gay; Native American; Pacific Islander; and, women.
+
+- (Added by Ord. 354-93, App. 11/12/93)
+
+---
