@@ -1,0 +1,5 @@
+# SEC. 10-325. ANIMALS AT LARGE; BITING OR ATTACKING.
+
+A person who owns or is in charge of or controls or who possesses a dog or other animal, other than a dog used in law enforcement or a guide, signal, or service dog, who permits, allows or causes the dog or other animal to be at large is guilty of a misdemeanor if said dog or other animal bites, attacks or causes injury to any human being or other animal. The minimum fine imposed for such misdemeanor shall be one hundred dollars. Any person convicted under this section shall not own, possess, control or be in charge of any animal of the species which caused the bite, attack or injury for a period of three years from the date of conviction. The Controller shall not issue or renew any license or permit for said species of animal, except that upon the written request of the person so convicted, the Controller, in his discretion, may authorize the issuance of a dog license.
+
+(Added Ord. 88-41, § 9, eff. 4-8-88; Am. Ord. 88-61, § 4, 5-27-88).
