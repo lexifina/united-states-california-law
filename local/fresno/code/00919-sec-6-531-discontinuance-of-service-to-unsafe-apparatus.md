@@ -1,0 +1,3 @@
+# SEC. 6-531. DISCONTINUANCE OF SERVICE TO UNSAFE APPARATUS.
+
+If any part of the consumer's installation shall at any time in the opinion of the city be inadequate or unsafe, the city shall have the right, to be exercised at its option, to cease delivering water until the consumer shall put such installation in adequate and safe condition. The city does not assume the duty of inspecting the consumer's apparatus, appliances, or equipment, or any part thereof, except as specified in Article 8 for cross-connection control devices, and assumes no liability therefor. In the event the water service apparatus to the consumer is defective, the consumer shall immediately notify the city of the fact. (Added Ord. 72-2, 1972; Am. Ord. 2002-3, § 10, eff. 2-11-02).
