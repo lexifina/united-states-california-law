@@ -1,0 +1,5 @@
+# An act to add Section 5011.9 to the Vehicle Code, relating to vehicles, and declaring the urgency thereof, to take effect immediately.
+
+(a) The department shall design the license plate specified in Section 5011.5 with the word “LIVERY” inscribed under the license plate number. (b) The department shall issue the license plate specified in subdivision (a) on and after six months after the operative date of this section. (c) The license plate specified in subdivision (a) may be issued as an environmental license plate, as defined in Section 5103, subject to the fees specified in Sections 5106 and 5108.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are: In order to help ensure, at the earliest possible time, the protection of persons who hire limousines by requiring a more distinctive license plate for those vehicles, it is necessary that this act take effect immediately.
