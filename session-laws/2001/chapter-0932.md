@@ -1,0 +1,9 @@
+# An act relating to local public services, and making an appropriation therefor.
+
+The sum of one million seven hundred fifty thousand dollars ($1,750,000) is hereby appropriated from the General Fund to the Department of Housing and Community Development to provide a grant to the City of San Diego to purchase two 25-bed facilities for homeless persons who are diagnosed with severe mental illness.
+
+Notwithstanding Schedule (b) (109) of Item 3790-101-0001 of the Budget Act of 2001 (Chapter 106, Statutes of 2001), the sum of twenty thousand dollars ($20,000) shall be allocated directly to the Stein Education Center for the purpose of its play area upgrade, rather than to the City of San Diego.
+
+The funds reappropriated by Item 0540-491 of Chapter 672 of the Statutes of 2000 for the Guadalupe River Parkway in the City of San Jose are hereby reappropriated for the establishment and development of the Guadalupe Trail in the City of San Jose, and areas surrounding the city, subject to the limitations, unless otherwise specified, provided for in the original appropriation of those funds by Item 0540-103-0001 of Section 2.00 of the Budget Act of 1999 (Ch. 50, Stats. 1999).
+
+The provisions of Item 3680-101-0516 of Section 2.00 of the Budget Act of 2001 (Ch. 106, Stats. of 2001) are revised to add the following provision:2.The Department of Boating and Waterways shall recalculate the amount of principal owed by Funtime-Fulltime, Inc. pursuant to a loan made by the department to finance improvements to the Bidwell Canyon Marina, located at Lake Oroville. The recalculation shall take into consideration those items financed by the principal of the loan that are traditionally provided by the state in similar instances involving the state park and recreation system. The recalculation may result in a reduction in the amount of principal due under loan by an amount not to exceed $370,000.
