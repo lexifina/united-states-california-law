@@ -1,0 +1,3 @@
+# An act to amend Section 16996 of the Welfare and Institutions Code, relating to health care for indigents.
+
+For purposes of this chapter, “children’s hospital” means the following facilities: (a) Valley Children’s Hospital, Fresno. (b) Earl and Loraine Miller Children’s Hospital and Medical Center of the Memorial Hospital of Long Beach, Long Beach. (c) Children’s Hospital of Los Angeles, Los Angeles. (d) Children’s Hospital Medical Center of Northern California, Oakland. (e) Children’s Hospital of Orange County, Orange. (f) Lucile Salter Packard Children’s Hospital at Stanford, Palo Alto. (g) Children’s Hospital and Health Center, San Diego.
