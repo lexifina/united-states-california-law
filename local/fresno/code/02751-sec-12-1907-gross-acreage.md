@@ -1,0 +1,3 @@
+# SEC. 12-1907. GROSS ACREAGE.
+
+"Gross acreage," as used in this article, means the area of a parcel of land, or the area of a proposed division, including those portions designated for streets and alleys and including those portions of all abutting streets and alleys measured to the center lines thereof or to a line parallel with and thirty feet from the property line, whichever shall be the lesser. In the case of a single-family residential use occupying a corner parcel, the area of the street abutting the shortest side of such parcel, or one side in the case of a square parcel, shall not be included. (Am. Ord. 79-178, § 7, eff. 12-7-79, formerly § 13-1302.10).
