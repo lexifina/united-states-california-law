@@ -1,0 +1,5 @@
+# An act to add Section 715 to the Public Resources Code, relating to forest resources.
+
+The Legislature finds and declares all of the following:(a)Active military personnel and equipment are located in areas that can provide immediate fire response to assist local efforts during equipment shortages or widespread disasters.(b)The Department of Forestry and Fire Protection provides valuable assistance in coordinating emergency air response efforts.(c)It is necessary to ensure that all available personnel and equipment in this state are immediately available to protect the life and property of the residents of this state.(d)It is the intent of the Legislature that the Department of Forestry and Fire Protection, in cooperation with the Office of Emergency Services, work with the active military to certify pilots and equipment for firefighting efforts in this state.
+
+The Department of Forestry and Fire Protection, in cooperation with the Office of Emergency Services, shall develop a program to certify active duty military pilots to engage in firefighting in the state.
