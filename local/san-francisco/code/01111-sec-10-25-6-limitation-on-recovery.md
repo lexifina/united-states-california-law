@@ -1,0 +1,7 @@
+# SEC. 10.25-6. LIMITATION ON RECOVERY.
+
+Subject to the approval of the Controller and the Board of Supervisors by resolution, the department head of each department specified under Section 10.25-1 may by regulation establish classifications of equipment, property or prostheses that are, in the opinion of such department head, reasonably necessary in the performance of the uniformed officer’s or employee’s duties and set the maximum amount not to exceed actual value which may be recovered for the replacement or repair of specific items within such classifications. Such department heads shall notify all uniformed officers and employees by periodic informational bulletins or similar means of all regulations authorized by this Section.
+
+- (Amended by Ord. 72-81, App. 2/5/81)
+
+---
