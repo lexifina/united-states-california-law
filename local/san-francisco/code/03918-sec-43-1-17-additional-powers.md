@@ -1,0 +1,5 @@
+# SEC. 43.1.17. ADDITIONAL POWERS.
+
+In addition to all other powers specifically granted by this Article, the City and County may do all things necessary or convenient to carry out the purposes of this Article, provided, however, that the City and County shall not have the power to operate a residence financed under this Article as a business, except temporarily in the case of a default by a participating party.
+
+(Added by Ord. 12-00, File No. 992117, App. 2/11/2000)
