@@ -1,0 +1,4 @@
+# SEC. 3-517. CITY EMPLOYEES FORMERLY EMPLOYED BY COUNTY WATER WORKS DISTRICTS; CREDIT FOR SERVICE.
+
+Any other provision of this article to the contrary notwithstanding, any person who, on October 1, 1988, was employed by the County Water Works Districts ("Districts") and who
+thereafter entered the city service as a consequence of the consolidation of the Districts and the city, shall be given credit for his/her total continuous service with both the Districts and the city for the purpose of satisfying any minimum service requirement set forth in this article; provided, that the retirement allowance or other benefit payable to or on behalf of such person under this article shall be computed based upon actual years of city service only, and not upon any combination of District and city service. (Added Ord. 89-2, § 1, eff. 2-3-89).
