@@ -1,0 +1,5 @@
+# An act to amend Section 1814 of the Financial Code, relating to money transmitters.
+
+(a)Each licensee shall at all times maintain tangible shareholders’ equity determined to be adequate by the commissioner of at least five hundred thousand dollars ($500,000). However, with respect to any licensee licensed as of January 1, 2002, the commissioner may, for good cause and to avoid undue hardship, extend the time within which the licensee is required to satisfy this subdivision.(b)“Tangible shareholders’ equity” means shareholders’ equity minus intangible assets as determined in accordance with generally accepted accounting principles.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
