@@ -1,0 +1,3 @@
+# SEC. 6-404. SUPERVISION OF HEALTH OFFICER.
+
+In the event the head of the public works department issues a permit as provided in Section 6-403, he shall immediately notify the Health Officer of the applicant's name and the location of the proposed well, and said well shall be drilled under the supervision of the Health Officer of the City of Fresno and shall conform to all regulations made by the Health Officer to prevent the pollution or imperiling of the public water supply of the City of Fresno, and to the standards contained in Bulletin No. 74 entitled "Water Well Standards" published by the State of California Department of Water Resources. (Orig. Ord. 4187; Am. Ord. 73-112, § 1, eff. 8-26-73).
