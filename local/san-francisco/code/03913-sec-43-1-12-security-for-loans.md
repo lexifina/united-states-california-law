@@ -1,0 +1,5 @@
+# SEC. 43.1.12. SECURITY FOR LOANS.
+
+The City and County may hold deeds of trust or mortgages or security interests in personal property as security for loans under this Article and may pledge or assign the same as security for repayment of bonds. Such deeds of trust, mortgages or security interests, or any other interest of the City and County in any residence, may be assigned to, and held on behalf of the City and County by any bank or trust company appointed to act as trustee by the City and County in any resolution or indenture providing for the issuance of bonds.
+
+(Added by Ord. 12-00, File No. 992117, App. 2/11/2000)
