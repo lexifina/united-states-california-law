@@ -1,0 +1,3 @@
+# An act to add Section 1871.8 to the Insurance Code, relating to workers’ compensation.
+
+An insurer or self-insured employer may provide the following notice to an injured worker on or with a check for temporary disability benefits: Warning: Acceptance of employment with a different employer that requires the performance of activities that you have stated that you cannot perform because of the injury for which you are receiving temporary disability benefits could constitute fraud and could result in criminal prosecution. If convicted, you could lose your rights to workers’ compensation benefits and face imprisonment for up to five years and a fine of up to fifty thousand dollars ($50,000) or double the amount of the fraud, whichever is greater.
