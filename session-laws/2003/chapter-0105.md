@@ -1,0 +1,7 @@
+# An act to add Sections 1586.6 and 1586.7 to the Health and Safety Code, relating to care facilities.
+
+Adult day health care centers may not require family members to attend the center or assist the participant with activities of daily living while at the center.
+
+(a)Adult day health care centers may not discriminate because of race, color, creed, national origin, sex, sexual orientation, or physical or mental disabilities. Centers shall accommodate individuals with physical disabilities by ensuring that they have access to bathrooms, hallways, and door entrances, and by providing safe and adequate parking and passenger loading areas. All staff at centers shall be trained and able to interact with participants with physical disabilities.(b)Notwithstanding subdivision (a), the program may not admit any participants to the program that, in the clinical judgment of those administering the program, cannot be appropriately cared for by the program.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
