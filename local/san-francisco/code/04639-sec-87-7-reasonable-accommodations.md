@@ -1,0 +1,7 @@
+# SEC. 87.7. REASONABLE ACCOMMODATIONS.
+
+With respect to applications or proposals for the development, use, or funding of dwellings in which protected class members are likely to reside, a City entity shall make reasonable accommodations in its rules, policies, practices, or services when those accommodations may be necessary to afford persons with disabilities equal opportunities to use and enjoy the dwellings.
+
+- (Added by Ord. 303-99, File No. 990494, App. 12/3/99)
+
+---
