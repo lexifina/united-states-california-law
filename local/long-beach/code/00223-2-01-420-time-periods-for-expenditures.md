@@ -1,0 +1,3 @@
+# 2.01.420 Time periods for expenditures.
+
+For purposes of the expenditure ceilings, qualified campaign expenditures made at any time up to the date of the primary election shall be considered an expenditure for that election, and qualified campaign expenditures made after the date of the primary election shall be considered expenditures for the runoff (general) election. However, in the event that payments are made but the goods or services are not used during the period purchased, the payments shall be considered qualified campaign expenditures for the time period in which they are used. Payments for goods and services used in both periods shall be prorated. (ORD-14-0020 § 5, 2014; Ord. C-7283 § 1, 1994; Prop. M, 6-7-94, eff. 6-24-94)
