@@ -1,0 +1,3 @@
+# SEC. 10-407. SOLID WASTE AND RECYCLING FACILITIES PERMIT.
+
+No person or business may operate a solid waste or recycling facility, as defined in this article, unless they hold a Solid Waste and Recycling Facilities Permit. The Solid Waste and Recycling Facilities Permit shall include conditions on the permit holder's operations as provided in this article for the permit holder's type of operation. The permit shall not be transferrable. The permit shall be valid for one year. The city may provide a program to renew permits for permit holders on an annual basis upon the payment of a fee to defray the city's costs. (Added Ord. 2003-100, § 2, eff. 1-18-04).
