@@ -1,0 +1,3 @@
+# SEC. 13-203. APPLICATION AND FEES.
+
+Any person proposing to make an excavation or do any street work described in Section 13-202 which requires a permit shall file a signed application with the City of Fresno on a form specified by the City. The Council shall establish in the Master Fee Resolution a schedule of fees for filing of applications and engineering, inspection, staking, and other services to be rendered by the City in connection with work to be performed under the terms of this article. Upon the filing of an application to do street work, the applicant shall pay to the city the applicable fees. (Rep. and Added Ord. 6667, 1965; Am. Ord. 80-115, § 112, eff. 8-8-80; Am. Ord. 97-57, § 1, eff. 10-30-97; Am. Ord. 98-19, § 1, eff. 5-22-98).
