@@ -1,0 +1,7 @@
+# An act to amend Section 1299.12 of, and to add Section 1299.14 to, the Penal Code, relating to bail.
+
+This article shall remain in effect only until January 1, 2010, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2010, deletes or extends that date.
+
+The California Research Bureau in the California State Library shall conduct a study of the structure and implementation of the Bail Fugitive Recovery Act. The bureau shall design and complete a study evaluating the training requirements and regulatory status for persons subject to the act, and whether the provisions of the act have improved the process for the recovery of fugitives from bail. In conducting the study, the bureau shall survey a representative sampling of law enforcement agencies, bail associations, and the state departments or agencies that certify the training courses. The bureau shall submit the published findings of the study to the Legislature no later than January 1, 2009.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
