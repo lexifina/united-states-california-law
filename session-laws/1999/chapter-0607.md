@@ -1,0 +1,5 @@
+# An act relating to highways, and declaring the urgency thereof, to take effect immediately.
+
+The Department of Transportation shall extend the completion date to June 30, 2002, for the Environmental Enhancement and Mitigation (EEM) Projects for all of the following entities:(a)Fallbrook Land Conservancy (Project No. 96-135; Agreement No. 11-96-54).(b)City of Diamond Bar (Project No. 96-39; Agreement No. 07-96-37).(c)Redwood Action Agency (Agreement No. 1-96-22).(d)Cambria Community Services District (Project No. 96-28).(e)County of San Luis Obispo, General Services Department/Parks Department (Project No. 96-92).(f)Midpeninsula Regional Open Space District (Project No. 94-99; Agreement Nos. 04-94-15 and 04-95-09).
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to provide, at the earliest possible time, extensions for certain Environmental Enhancement and Mitigation Projects, it is necessary that this act take effect immediately.
