@@ -1,0 +1,4 @@
+# SEC. 9-2224. RESTRICTIONS ON TIME FOR CONDUCTING BINGO GAMES.
+
+Any permit issued under this article may be modified to further restrict the time for conducting bingo games as set forth in subsection (h) of Section 9-2216 by the Controller upon his own recommendation or upon the recommendation of the Director of the Development Department or the Fire Chief, which recommendation must be based upon good cause. The modified permit shall have the same force and effect as a new permit. Such modification shall take effect and shall result in the automatic revocation of the prior permit fifteen days after notice thereof unless the permittee appeals the modification to the Chief Administrative
+Officer. The original permit shall remain in effect pending decision by the Chief Administrative Officer. (Added Ord. 78-18, § 1, eff. 3-17-78; Am. Ord. 80-171, § 88, eff. 12-26-80; Am. Ord. 81-157, § 33, eff. 12-11-81; Am. Ord. 83-15, § 23, eff. 2-25-83).
