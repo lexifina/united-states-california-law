@@ -1,0 +1,9 @@
+# SEC. 16.89-8. HEALTH SERVICE SYSTEM COVERAGE – POST 6/30/72 TEACHERS.
+
+Teachers first employed by the San Francisco Unified School District or San Francisco Community College District after June 30, 1972, shall not be prevented from participating in the benefits of the Health Service System because such teachers are not members of the San Francisco City and County Employees' Retirement System and they shall be entitled to participate in the benefits of the Health Service System if they are otherwise eligible to participate in the benefits of that system. The contributions required of such teachers who are members of the Health Service System shall be equal to the contributions required from active employee members in the Health Service System.
+
+Upon retirement under the State Teachers' Retirement System and, if otherwise eligible, such teachers shall be considered retired members for purposes of determining the contributions required of them pursuant to the provisions of Subsection (c) of Section 8.428 of the Charter.
+
+- (Added by Ord. 363-72, App. 12/20/72)
+
+---
