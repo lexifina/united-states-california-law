@@ -1,0 +1,8 @@
+# SEC. 10.48. PAYMENT OF AGENT.
+
+A fiscal agent appointed by the Treasurer shall be reimbursed for payment of bonds and coupons in accordance with a fee schedule to be established by the Treasurer of the City and County and approved by the Controller of said City and County. Said Treasurer is hereby authorized and empowered to establish said fee schedule, a copy of which shall be filed with the Board of Supervisors. The Treasurer
+shall immediately advise the Board of Supervisors in writing of any change in said fee schedule.
+
+- (Amended by Ord. 244-68, App. 8/17/68; Ord. 333-00, File No. 002020, App. 12/28/2000)
+
+---
