@@ -1,0 +1,7 @@
+# An act to amend Sections 51421, 51422, and 51424 of the Education Code, relating to high school equivalency certificates.
+
+(a)The superintendent may charge a one-time only fee, established by the State Board of Education, to be submitted by an examinee when registering for the test sufficient in an amount not greater than the amount required to pay the cost of administering this article and for the cost of providing all followup services related to the completion of the general educational development test. The amount of each fee may not exceed twenty dollars ($20) per person.(b)The examinee shall be responsible for submitting to the Superintendent of Public Instruction all subsequent requests for duplicate copies of the California high school equivalency certificate and all requests to forward reports of the results of the applicant’s general educational development test to postsecondary educational institutions.
+
+Each scoring contractor shall provide the Superintendent of Public Instruction with a set of results for each examinee who has taken all or a portion of the general educational development test. Each scoring contractor shall forward to the superintendent the fee established pursuant to Section 51421 for each examinee who has taken the general educational development test.
+
+The Superintendent of Public Instruction shall keep a permanent record of California high school equivalency certificates issued pursuant to this article.
