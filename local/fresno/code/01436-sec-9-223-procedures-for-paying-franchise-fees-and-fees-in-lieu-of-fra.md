@@ -1,0 +1,12 @@
+# SEC. 9-223. PROCEDURES FOR PAYING FRANCHISE FEES AND FEES IN LIEU OF FRANCHISE FEES.
+
+(a) The franchise fee paid pursuant to section 9-218 of this article, or fee in lieu of franchise fee paid pursuant to section 9-222 shall be paid quarterly unless otherwise specified in a franchise. Payment for each quarter shall be made to the city not later than forty-five (45) days after the end of each calendar quarter.
+(b) Unless a franchise provides otherwise, a franchisee or other entity subject to a fee under sections 9-218 and/or 9-222 of this article shall file with the city within forty-five (45) days of the end of each calendar quarter a statement showing gross revenues during the preceding quarter and the number of subscribers served.
+
+(c) No acceptance by the city of any payment shall be construed as an accord that the amount paid is in fact the correct amount, nor shall such acceptance of such payment be construed as a release of any claim the city may have for additional sums payable.
+
+(d) Neither the franchise fee under section 9-218 of this article nor the fee paid in lieu of the franchise fee under section 9-222 of this article, is a payment in lieu of any tax, fee or other assessment of general applicability (including any such tax, fee or assessment imposed on both utilities and cable operators or their services, but not including a tax, fee, or assessment which is unduly discriminatory against cable operators or cable subscribers).
+
+(e) In the event that a fee payment is not received by the city on or before the due date set forth in this Section or in a franchise, or the fee owed is not fully paid, the person subject to the fee will be charged interest on fee overdue from the due date at the lesser of the maximum rate then allowable by law or three percent (3%) above the rate for three-month Federal Treasury Bills at the most recent United States Treasury Department sale of such Treasury Bills occurring prior to the due date of the franchise fee payment.
+
+(f) Within ninety (90) days of the date a franchisee ceases operations under a franchise (whether because of franchise termination, transfer, bankruptcy or for any other reason), the franchisee shall file a final statement of gross revenues covering the period from the beginning of the calendar year in which the operations ceased to the date operations ceased. The statement shall contain the information and be certified as required by this ordinance. (Added Ord. 2004-105, § 2, eff. 11-30-04).
