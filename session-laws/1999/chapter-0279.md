@@ -1,0 +1,5 @@
+# An act to add Section 44661.5 to the Education Code, relating to teachers.
+
+It is the intent of the Legislature to encourage the governing boards of school districts to review and consider the performance based teacher assessment methodology of the National Board for Professional Teaching Standards as a model for local district evaluation standards and procedures.
+
+When developing and adopting objective evaluation and assessment guidelines pursuant to Section 44660, a school district may, by mutual agreement between the exclusive representative of the certificated employees of the school district and the governing board of the school district, include any objective standards from the National Board for Professional Teaching Standards or any objective standards from the California Standards for the Teaching Profession if the standards to be included are consistent with this article. If the certificated employees of the school district do not have an exclusive representative, the school district may adopt objective evaluation and assessment guidelines consistent with this section.
