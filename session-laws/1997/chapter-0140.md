@@ -1,0 +1,9 @@
+# An act to amend Sections 13019 and 13035 of, to add Section 13035.1 to, and to repeal Section 13050.1 of, the Public Resources Code, relating to resort improvement districts.
+
+“Voter” means a voter, as defined in Section 359 of the Elections Code, who resides within the boundaries of the district.
+
+Exclusive of the supervisorial member, the directors shall be voters in the district.
+
+The number of directors elected by voters in the district at the first general district election held after January 1, 1998, shall be equal to the number of directors whose terms have expired by the date of that election. Any director whose term has not expired by the date of that election shall continue to serve until the person’s term of office expires and the person’s successor has been elected by the voters in the district. At the first general district election held after January 1, 1998, and at all subsequent general district elections, the form of the ballot and the conduct of the election shall comply with the requirements of the Uniform District Election Law (Part 4 (commencing with Section 10500) of Division 10 of the Elections Code) governing resident voting elections.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district are the result of a program for which legislative authority was requested by that local agency or school district, within the meaning of Section 17556 of the Government Code and Section 6 of Article XIII B of the California Constitution. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
