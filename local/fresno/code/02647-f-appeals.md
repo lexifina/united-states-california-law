@@ -1,0 +1,3 @@
+# F. APPEALS.
+
+Planning Commission decisions may be reviewed by the City Council pursuant to Section 12-406-1 of this Code. The City's final decisions on Reclamation Plans are subject to appeal to the SMGB as provided in SMARA Section 2775, provided that the applicant or other appellant has first exhausted their avenues of appeal under the City's processes, including (in any case not involving a rezone or a plan amendment), a petition to the Councilmember of situs or Mayor for a hearing before the Council. If the SMGB grants the appellant a hearing, the recommendation resulting from the hearing before the SMGB shall be presented to the Planning Commission and City Council for their consideration or reconsideration. (Added Ord. 99-37, § 7, 7-9-99).
