@@ -1,0 +1,5 @@
+# An act to add Section 14100.95 to the Welfare and Institutions Code, relating to Medi-Cal.
+
+It is the intent of the Legislature that the implementation of this act by the State Department of Health Services shall be cost-neutral and shall not result in increased costs to the department.
+
+(a)The department shall enter into demonstration contracts with manufacturers of medical supplies for four items of its own selection of medical supplies existing on the pharmacy claims processing system, for the purpose of establishing rebates or other cost-saving mechanisms and demonstrating cost savings in the purchase of these medical supplies. The department shall maintain a list of the supplies for which contracts have been executed.(b)Nothing in this section shall prevent a small retail business from continuing to supply medical supplies for use by Medi-Cal beneficiaries.(c)In establishing these demonstration contracts, the department shall preserve reasonable access to these supplies by beneficiaries.(d)The department shall report the outcomes of these demonstration contracts to the Legislature no later than January 1, 2007.
