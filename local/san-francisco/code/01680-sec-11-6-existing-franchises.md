@@ -1,0 +1,7 @@
+# SEC. 11.6. EXISTING FRANCHISES.
+
+Grantees of Franchises existing as of the effective date of this Chapter shall, in addition to all the obligations and duties prescribed by the terms of their existing Franchises, be subject to the substantive and procedural requirements herein, except as prohibited by Applicable Law. Nothing herein is intended to invalidate a lawful, existing Franchise or to waive any obligations imposed by such a Franchise. Notwithstanding the foregoing, provisions of this Chapter that expressly refer to a "Franchise granted pursuant to this Chapter" shall not apply to Franchises initially granted prior to the effective date of this Chapter.
+
+- (Added by Ord. 58-00, File No. 000198, App. 4/7/2000)
+
+---
