@@ -1,0 +1,5 @@
+# An act relating to parks and recreation, and making an appropriation therefor.
+
+(a) For the development of land and other improvements within the California Citrus State Historic Park, and for the acquisition of land in and near the California Citrus State Historic Park, located in the Arlington Heights area of Riverside, the City of Riverside may encumber money granted to the city pursuant to clause (ii) of subparagraph (D) of paragraph (3) of subdivision (b) of Section 5907 of the Public Resources Code. (b) The amount of the funds to be encumbered for purposes of subdivision (a) shall be determined by resolution of the City Council of the City of Riverside. (c) Any funds expended pursuant to this section shall be for purposes that are consistent with the general plan for the California Citrus State Historic Park.
+
+Section 1 of this act is an amendment to the California Wildlife, Coastal, and Park Land Conservation Act (Division 5.8 (commencing with Section 5900) of the Public Resources Code) within the meaning of Section 6 of that act, and is consistent with the purposes of that act.
