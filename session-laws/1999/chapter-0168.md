@@ -1,0 +1,5 @@
+# An act to add and repeal Section 21655.12 of the Vehicle Code, relating to vehicles.
+
+(a)The Department of Transportation shall establish exclusive or preferential use of highway lanes for high-occupancy vehicles on that portion of State Highway Route 10 known as the San Bernardino Freeway, and shall set the minimum occupancy level on those lanes at two persons, including the driver.(b)Notwithstanding Section 7550.5 of the Government Code, on or before January 1, 2001, the Department of Transportation shall complete, and prepare and submit to the Legislature a report regarding, an operational study concerning the use of the lanes established pursuant to subdivision (a). That study shall include, but is not limited to, an analysis of any discernable changes in motorist behavior as a result of the establishment of the lanes.
+
+This section shall become inoperative on July 1, 2001, and, as of January 1, 2002, is repealed, unless a later enacted statute, that becomes operative on or before January 1, 2002, deletes or extends the dates on which it becomes inoperative and is repealed.
