@@ -1,0 +1,5 @@
+# An act to amend Section 52941 of the Food and Agricultural Code, relating to agriculture, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+(a)Any person who has cottonseed delinted for planting purposes under this chapter, shall annually pay to the secretary an assessment in an amount not to exceed six dollars ($6) per hundredweight on the undelinted weight of the cottonseed.(b)Cottonseed delinters, by June 15th of each year, shall provide the secretary with the name and address of each person having cottonseed delinted and the undelinted weight of their cottonseed.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to provide sufficient funds to protect California’s cotton industry, it is necessary for this act to take effect immediately as an urgency statute.
