@@ -1,0 +1,6 @@
+# SEC. 3-216. NOTICE AND DISTRIBUTION OF ANNOUNCEMENTS.
+
+(a) Open examination recruitment announcements shall be posted on the official bulletin board in the Human Resources Office. Such recruitment announcements shall be given other publicity as the Director deems warranted to attract sufficient numbers of qualified candidates to compete in examinations. The Director may limit the filing period to a specific date or dates when a large number of qualified applicants is expected.
+
+(b) Promotional examination recruitment announcements shall be posted on the official bulletin board in the Human Resources Office. Promotional examination announcements shall be posted for a period of not less than five working days. Promotional examination announcements shall be supplied to each appointing authority under whom there are employees eligible to compete. It shall be the duty of each appointing authority to bring such announcements to
+the attention of eligible employees under their jurisdiction. (Rep. and Added Ord. 6128, 1962, based on former Secs. 2-1620 and 2-1627; Am. Ord. 72-20, 1972; Am. Ord. 95-10, § 1, eff. 3-3-95; Am. Ord. 95-33, eff. 5-12-95; Am. Ord. 95-62, § 1, eff. 9-22-95; Am. Ord. 96-50, § 1, eff. 8-16-96).
