@@ -1,0 +1,9 @@
+# 3.80.422 Delinquent date—Penalty.
+
+All license taxes provided for by this Chapter shall be due and payable in advance and the applicant who fails to pay for the license within thirty (30) days after the due date shall pay in addition to the taxes a penalty for nonpayment in the sum equal to twenty-five percent (25%) of the total amount. Additional penalties will be assessed in the following manner: ten percent (10%) shall be added on the first day of each calendar month following the month of the imposition of the twenty-five percent (25%) penalty if the tax remains unpaid; up to a maximum of one hundred percent (100%) of the tax payable on the due date. License taxes remitted correctly addressed and with postage prepaid, and placed in the United States mail, will not be delinquent if the postmark date stamped on the envelope is on or prior to the due date. The postmark shall govern the determination of whether the tax is delinquent.
+
+Notwithstanding the above, any delinquent license taxes owed by businesses which have commenced operations after January 1, 1996, paid to the City between January 1, 1997, and March 31, 1997, shall not be subject to the above-described penalties. (Ord. C-7438 § 4, 1996: Ord. C-6259 § 1 (part), 1986)
+
+3.80.422.5 Licenses not transferable.
+
+Licenses issued pursuant to this Chapter are not transferable or assignable by the licensee to any other person, nor shall any tax paid by any person under the provisions of this Chapter be applied in whole or in part to the payment of any tax due or to become due from any other person, except that a license issued for rental of apartment houses and commercial and industrial spaces attaches to the property and is transferable to the new owner if a sale occurs prior to the expiration of the license. (Ord. C-6259 § 1 (part), 1986)
