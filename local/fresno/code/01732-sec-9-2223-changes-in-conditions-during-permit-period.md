@@ -1,0 +1,3 @@
+# SEC. 9-2223. CHANGES IN CONDITIONS DURING PERMIT PERIOD.
+
+Any change during the permit period in the organization of the permittee, its principal officers, the staff operating or assisting in the operation of the bingo game, or the condition of the premises shall be immediately reported to the Controller who shall refer such changes to the appropriate official who shall make an investigation thereof and, if he deems appropriate, recommend the suspension and revocation of the permit or the imposition of additional conditions thereto, which suspension, revocation, or additional conditions shall be appealable to the Chief Administrative Officer. (Added Ord. 78-18, § 1, eff. 3-17-78; Am. Ord. 81-157, § 32, eff. 12-11-81).
