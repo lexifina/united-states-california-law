@@ -1,0 +1,13 @@
+# An act to add Sections 2418 and 2418.1 to the Vehicle Code, relating to vehicles.
+
+This act shall be known and may be cited as the California North American Free Trade Agreement (NAFTA) Conformity Act.
+
+The Legislature finds and declares that there is a concern that under the North American Free Trade Agreement commercial vehicles from Mexico will be permitted on California highways without being required to meet proper safety and pollution standards.
+
+The department shall adopt reasonable rules and regulations to ensure that all foreign commercial vehicles entering into, and operating within, this state meet those standards already in effect for other commercial vehicles and shall address, but not be limited to, the following concerns: (a) Vehicle maintenance. (b) Maximum hours of service for drivers. (c) Insurance. (d) Enforcement of criminal, civil, and administrative actions, including, but not limited to, impoundment of vehicles for second or subsequent violations of rules and regulations adopted under this section.
+
+For purposes of enforcing the provisions of Section 2418, the department and the State Air Resources Board shall, to the maximum extent possible, conduct vehicle safety and emissions inspections at the California-Mexican border crossings. Inspections shall be conducted at the Otay Mesa and Calexico commercial vehicle inspection facilities operated by the department and at other random roadside locations as determined by the department, in consultation with the board. Inspections for safety and emissions shall be consistent with the inspection procedures specified in Title 13 (commencing with Section 2175) of the California Code of Regulations as they pertain to vehicle inspections.
+
+Sections 3 and 4 of this act shall become operative only if funds are appropriated in the Budget Act of 1998 to carry out those provisions of the act.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
