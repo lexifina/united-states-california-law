@@ -1,0 +1,3 @@
+# An act to add Section 68511.6 to the Government Code, relating to courts.
+
+The Judicial Council shall adopt appropriate rules providing for notice to the public and for public input to decisions concerning administrative and financial functions of a trial court, including, but not limited to, decisions relating to the budget of the trial court prior to submittal to the Judicial Council and subsequent to budget approval. The Judicial Council shall also adopt appropriate rules requiring trial courts to give notice to the public of other appropriate decisions concerning the administrative and financial functions of the trial courts. The provisions of this section do not apply to the judicial or adjudicative functions of the trial courts or to the assignment of judges.
