@@ -1,0 +1,11 @@
+# SEC. 74.8. MANNER OF SERVICE FOR USE OF REAP FUNDS.
+
+Service on all persons entitled to a notice pursuant to this Chapter may be sent by first-class mail, postage prepaid. In addition, a copy of any notice shall be posted in a conspicuous place upon the building involved.
+
+The tenants of the building shall be notified of the principal provisions of REAP, of the mechanism for voluntary payment of rent into the escrow account, and of their legal rights with respect to eviction under the provisions of this Chapter. Nothing in this Chapter enlarges, expands or creates rights for those tenants who would otherwise be exempt from the eviction provisions of Section 37.9 of the San Francisco Administrative Code.
+
+The failure of any landlord or other person to receive such notice shall not affect in any manner the validity of any proceedings taken thereunder.
+
+> (Added by Ord. 398-96, App. 10/21/96)
+
+---
