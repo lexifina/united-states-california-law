@@ -1,0 +1,3 @@
+# An act relating to employee wages and hours.
+
+The Labor and Workforce Development Agency shall contract with a nonprofit, nonpartisan independent research organization with a proven record of conducting objective research on labor and employment issues in the State of California to study the most effective and efficient means of enforcing wage and hour laws. The study shall also identify all available federal and state resources that may be utilized to enforce wage and hour laws. The study shall be completed and submitted to the Legislature by December 31, 2003. The costs of the study shall be paid from existing agency funds not to exceed fifty thousand dollars ($50,000).
