@@ -1,0 +1,7 @@
+# SEC. 12-5.512. PUBLIC RECORDS.
+
+A. Permit applications and supporting studies (excepting archaeological/paleontological site investigations), Mining Permits, Reclamation Plans, environmental assessments, inspection reports, and other documents prepared pursuant to this Article are deemed to be public records in their entirety, unless it can be demonstrated to the satisfaction of the Development Director that the release of such information, or part thereof, would reveal proprietary information entitled to protection. Such proprietary information may include quantities of mineral reserves, the rate of depletion of reserves, the quantities of minerals or formulated compounds produced or sold by an operation, or driller’s logs. Such information may be required by the Development Department for consideration of applications, but the operator may request that it not be placed in the public domain.
+
+B. If an applicant seeks to protect information on the grounds that it is proprietary, the applicant must identify the pages or sections of pages containing this information and separate it in the conditional use permit application and supporting documentation and in any initial and annual reports.
+
+C. Proprietary Information shall be made available to persons other than the DOC Director only when authorized in writing by the mine operator in accordance with SMARA Section 2778. (Added Ord. 99-37, § 7, 7-9-99).
