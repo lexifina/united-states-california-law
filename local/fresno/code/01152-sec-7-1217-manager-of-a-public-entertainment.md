@@ -1,0 +1,3 @@
+# SEC. 7-1217. MANAGER OF A PUBLIC ENTERTAINMENT.
+
+A manager of a public entertainment is defined as any person conducting, carrying on or managing any theater, moving picture show, opera, concert, minstrel show, band concert, musical performance or exhibition, lecture, or other public exhibition or entertainment, where a charge is made for admission, seats or standing room. If the entertainment lasts longer than one month, the license fee shall be determined by the retail gross receipts schedule designated in the Master Fee Resolution. This section shall not apply to dances, circuses, fairs or carnivals. (Orig. Ord. 4603; Am. Ord. 69-58, 1969; Am. Ord. 80-12, § 1, eff. 2-29-80; Am. Ord. 80-115, § 36, eff. 8-8-80).
