@@ -1,0 +1,3 @@
+# An act to add Section 123418 to the Health and Safety Code, relating to physicians and surgeons.
+
+Subject to all other provisions of this article, all residency programs in obstetrics and gynecology shall comply with the program requirements for residency education in obstetrics and gynecology of the Accreditation Council for Graduate Medical Education, which requires that in addition to education and training in in-patient care, the program in obstetrics-gynecology be geared toward the development of competence in the provision of ambulatory primary health care for women, including, but not limited to, training in the performance of abortion services.
