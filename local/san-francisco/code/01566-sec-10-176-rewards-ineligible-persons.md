@@ -1,0 +1,7 @@
+# SEC. 10.176. REWARDS; INELIGIBLE PERSONS.
+
+The Mayor of the City and County of San Francisco is hereby authorized to offer a reward not to exceed $5,000, payable out of the treasury of the City and County, for the furnishing of information leading to the apprehension and conviction of any person or persons who wilfully destroy or damage property of the City and County or who commit within the City and County criminal acts against the person or residence of a public officer or employee. No peace officer or any other person barred by Charter provisions or statute from receiving rewards shall be eligible to claim a reward hereunder.
+
+- (Added by Ord. 87-70, App. 3/26/70)
+
+---
