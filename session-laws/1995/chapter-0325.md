@@ -1,0 +1,5 @@
+# An act to add Sections 60118 and 60251.5 to the Education Code, relating to instructional materials, and making an appropriation therefor.
+
+County offices of education may, at their option, be eligible to receive funds pursuant to this article. Allocations to county offices of education shall be based upon prior year average daily attendance in county operated educational programs and at the average amount allocated to school districts per unit of average daily attendance. For the purposes of this article, the terms “governing board of a school district” and “governing board” are deemed to include county boards of education.
+
+For any fiscal year in which the amount of the moneys appropriated to the State Instructional Materials Fund exceeds the sum of the amount that was appropriated to that fund in the prior fiscal year plus any amounts appropriated in the current fiscal year for instructional materials pursuant to Section 42238.15, an amount that is not less than 50 percent of the difference shall be transferred to the Pupil Textbook and Instructional Materials Incentive Account that exists in the State Instructional Materials Fund.
