@@ -1,0 +1,4 @@
+# SEC. 12-2008. RENT INCREASES UPON TERMINATION OF TENANCY.
+
+(a) Notwithstanding section 12-2007 or any other provision of this article, if tenancy is terminated voluntarily by a resident, or in any other lawful manner, the owner may increase the rent for such mobilehome space in an amount not to exceed 10 percent of the previous rent to any amount upon re-rental or re-lease of the mobilehome space except as provided for in this ordinance.
+(b) In the event of a mobilehome space vacancy, no owner shall mandate that new prospective tenants be required to enter into leases of more than 12 months as a condition of tenancy. In negotiating lease terms with such prospective tenants and/or residents, park owners shall comply with California Civil Code Section 798.18. (Added Ord. 87-170, § 1, eff. 1-8-88; Am. Ord. 93-33, § 4, eff. 6-4-93; Am. Ord. 94-129, § 1, eff. 1-20-95).
