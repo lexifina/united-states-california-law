@@ -1,0 +1,3 @@
+# An act to amend Section 1810.5 of the Vehicle Code, relating to Department of Motor Vehicle records.
+
+The Attorney General, district attorneys, law enforcement agencies, city attorneys prosecuting misdemeanor actions under Section 41803.5 of the Government Code, public defenders, and public defender investigators shall have access, including, but not limited to, telephone access, to the records of the department. For purposes of obtaining a governmental entity requester code from the department, the office of a city attorney engaged in the prosecution of criminal actions shall be deemed a law enforcement entity.
