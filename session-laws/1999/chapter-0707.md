@@ -1,0 +1,5 @@
+# An act to add Section 11198 to the Penal Code, relating to corrections.
+
+(a)The Legislature hereby finds and declares that this act, by ensuring continued public jurisdiction over correctional facilities, is necessary for the protection of the public safety of California residents and applies equally to both local and out-of-state private entities.(b)The Legislature further finds and declares that California has a legitimate interest in reserving, as exclusive unto itself, exercise of its sovereign power to recognize the authority of any jurisdiction, outside of this state, to enforce the housing, confinement, or detention of any person within the borders of California.
+
+(a)Except as authorized by California statute, no city, county, city and county, or private entity shall cause to be brought into, housed in, confined in, or detained in this state any person sentenced to serve a criminal commitment under the authority of any jurisdiction outside of California.(b)It is the intent of the Legislature that this act shall neither prohibit nor authorize the confinement of federal prisoners in this state.
