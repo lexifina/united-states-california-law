@@ -1,0 +1,4 @@
+# 18.25.110 Amount of relocation payments.
+
+Each eligible tenant household shall receive monetary relocation assistance in the amount of three thousand three hundred sixty-six dollars
+($3,366.00). Each eligible household with a disabled person displaced under this chapter shall also be entitled to reimbursement for structural modifications to the household paid for by the tenant household at the vacated premises up to a maximum value of an additional two thousand five hundred dollars ($2,500.00). The Department of Development Services shall increase both of these amounts on a percentage basis as determined by the change in the Consumer Price Index between January 1, 2005 and January 1 of the year in which the application for relocation assistance is filed with the Department of Development Services. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
