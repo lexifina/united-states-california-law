@@ -1,0 +1,5 @@
+# An act to amend Section 104180 of the Health and Safety Code, relating to cancer, and declaring the urgency thereof, to take effect immediately.
+
+The Cancer Research Fund is hereby established in the State Treasury. Moneys in the fund shall be available for expenditure by the department, upon appropriation by the Legislature. The fund shall consist of money accepted by the department from grants and donations from private entities and of public moneys transferred to the fund. It is the intent of the Legislature that, after the initial appropriation made pursuant to Assembly Bill 1554 of the 1997–98 Regular Session, the fund be enhanced by annual allocations determined in subsequent budget acts.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to implement and support programs for cancer research, and thus to reduce pain and suffering and address a pressing health need at the earliest possible time, it is necessary that this act take effect immediately.
