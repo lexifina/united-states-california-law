@@ -1,0 +1,5 @@
+# An act to add Section 49494 to the Education Code, relating to school nutrition, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+Notwithstanding Section 49493, an allocation shall be made pursuant to this article for a ward or dependent of the court who resides in a probation camp, ranch, juvenile hall, or county operated children’s emergency shelter. The department shall make an allocation for these purposes to a county probation department and welfare agency from funds appropriated to the department for the 1999–2000 fiscal year by crediting the county probation department or welfare agency commencing on July 1, 1999.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to authorize school nutrition funds for children under residential care and reimburse county probation departments and welfare agencies for school nutrition expenses as soon as possible, it is necessary that this act take effect immediately.
