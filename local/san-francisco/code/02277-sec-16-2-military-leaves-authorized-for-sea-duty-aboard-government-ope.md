@@ -1,0 +1,7 @@
+# SEC. 16.2. MILITARY LEAVES – AUTHORIZED FOR SEA DUTY ABOARD GOVERNMENT OPERATED SHIPS.
+
+Subject to rules of the Civil Service Commission, leaves of absence shall be granted to officers and employees of the City and County and to noncertificated officers and employees of the Unified School District for sea duty as licensed officers aboard ships operated by or for the United States government. The duration of such leaves of absence, under such Civil Service Commission rules, shall be limited to the period of any emergency declared by the president of the United States or by the Congress, or to the life of any act authorizing compulsory military service or training.
+
+> (Ord. No. 6644(1939), Sec. 1; amended by Ord. 149-00, File No. 000696, App. 6/30/2000)
+
+---
