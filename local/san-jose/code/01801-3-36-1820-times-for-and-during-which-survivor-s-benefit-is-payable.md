@@ -1,0 +1,5 @@
+# 3.36.1820 Times for and during which survivor's benefit is payable.
+
+Any monthly allowance which is payable to a survivor of a suspended member who dies in military service under and pursuant to the preceding Section 3.36.1810 is and shall be payable only for and during the month or months for and during which such survivor would be entitled to a monthly survivor's insurance benefit (other than hospital insurance benefits, annuities, Medicare benefits or other nonmonthly survivor's insurance benefits) under and by virtue of the provisions of Section 402 of and subject to the provisions of the Federal Social Security Act, because of the death of the suspended member who dies in military service, if the suspended member who dies in military service had been entitled to credit, under the provisions of the Federal Social Security Act, for the periods of city service rendered on or after July 1, 1958 only, for which the suspended member who dies in military service was entitled to credit as city service under the provisions of the retirement system established by this Chapter 3.36.
+
+(Prior code § 2903.357.)
