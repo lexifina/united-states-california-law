@@ -1,0 +1,7 @@
+# SEC. 68.7. FACILITIES FUND.
+
+The Facilities Fund Program shall provide grants, loans and technical assistance to tax-exempt organizations for projects which provide appropriate and affordable facilities for artists and arts organizations. The majority of grants or loans in any program year shall be made to arts organizations fostering artistic expression which is deeply rooted in and reflective of historically underserved communities, such as African American; Asian American; disabled; Latino; lesbian and gay; Native American; Pacific Islander, and, women, or tax-exempt organizations which provide live/work units to low-and moderate-income artists.
+
+- (Added by Ord. 354-93, App. 11/12/93)
+
+---
