@@ -1,0 +1,7 @@
+# SEC. 41D.2. PURPOSE.
+
+The purpose of this ordinance is to establish a mechanism for the review and approval of Visitor Policies for the City’s Residential Hotels. Such policies shall be designed to protect the safety, welfare and dignity of guests and occupants of Residential Hotels in the City. Pursuant to Police Code Section 919.1, operators, employees or agents of Residential Hotels may not impose or collect a fee for any person to visit a guest or occupant of the hotel, nor restrict visitors to guests or occupants of these hotels except in accordance with an approved Visitor Policy, as set forth in this Chapter.
+
+(Added by Ord. 135-01, File No. 010526, App. 7/6/2001)
+
+---
