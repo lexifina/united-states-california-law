@@ -1,0 +1,5 @@
+# 3.28.400 Continuation of members of the Chapter 3.24 retirement system holding city offices on June 30th and July 1, 1975.
+
+Each person who on June 30, 1975, was an officer or employee of the city holding an office or position entitling him or her to membership in this retirement plan pursuant to the provisions of Chapter 3.24 and who, in addition, was a member of the retirement plan on that date, shall become and be subject to the provisions of this Chapter 3.28 upon its becoming effective if he or she continues to hold that office or position to and through July 1, 1975, and, in addition, continues to be a member of the Chapter 3.24 retirement system until the effective date of this chapter. Upon becoming subject to the provisions of this chapter, each such person ceases to be a subject to the provisions of Chapter 3.24 and he or she, and all other persons or estates that might have any rights under Chapter 3.24 because of the person's coverage under Chapter 3.24, cease to have any rights under Chapter 3.24 but shall thereafter be governed by and have only such rights as are provided by this Chapter 3.28 system.
+
+(Prior code § 2904.1150; Ord. 27838.)
