@@ -1,0 +1,5 @@
+# 3.40.030 Increases payable to certain survivors of certain deceased members of certain city retirement plans or systems who died on or prior to December 31, 1966, while still in the service of the city and prior to retirement.
+
+Subject to and except as otherwise provided by other provisions of this Chapter 3.40, each monthly survivorship allowance which becomes payable under and pursuant to the provisions of Part 8, Survivorship and Death Benefits of Chapter 3.36 of this Code, or under and pursuant to the provisions of Section 3.24.2040 of the San José Municipal Code, for any month after December 31, 1968, to any survivor of any deceased member, of the city retirement system or plan of which the above provisions of the San José Municipal Code are a part, who died on or prior to December 31, 1966, while still in the service of the city and prior to retirement, shall be increased by the percentage specified in Table 1 set forth in Section 3.40.010 of this chapter opposite the period of time within which said deceased member died.
+
+(Prior code § 2904.402.)
