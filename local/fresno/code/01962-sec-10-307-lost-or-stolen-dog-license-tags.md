@@ -1,0 +1,3 @@
+# SEC. 10-307. LOST OR STOLEN DOG LICENSE TAGS.
+
+If a license tag is lost or stolen from the body of any dog for which the tag was issued, the owner shall, within thirty days thereafter, procure a new license tag for such dog which he shall pay the fee designated in the Master Fee Resolution. As often as any license tag is lost or stolen within the same license year, the same shall be replaced in the manner provided by this section. No person, other than the owner, shall remove or destroy a collar or license tag from a dog. (Orig. Ord. 3755; Am. Ord. 5005, 1957; Rep. and Added Ord. 5757, 1960; Am. Ord. 6443, 1964; Am. Ord. 80-115, § 95, eff. 8-8-80).
