@@ -1,0 +1,7 @@
+# An act to amend Sections 1798.61 and 1798.75 of, and to add Section 1798.69 to, the Civil Code, relating to information practices.
+
+(a)Nothing in this chapter shall prohibit the release of only names and addresses of persons possessing licenses to engage in professional occupations.(b)Nothing in this chapter shall prohibit the release of only names and addresses of persons applying for licenses to engage in professional occupations for the sole purpose of providing those persons with informational materials relating to available professional educational materials or courses.
+
+(a)Except as provided in subdivision (b), the State Board of Equalization may not release the names and addresses of individuals who are registered with, or are holding licenses or permits issued by, the State Board of Equalization except to the extent necessary to verify resale certificates or to administer the tax and fee provisions of the Revenue and Taxation Code.(b)Nothing in this section shall prohibit the release by the State Board of Equalization to, or limit the use by, any federal or state agency, or local government, of any data collected by the board that is otherwise authorized by law.
+
+This chapter shall not be deemed to supersede Chapter 3.5 (commencing with Section 6250) of Division 7 of Title 1 of the Government Code, except as to the provisions of Sections 1798.60, 1798.69, and 1798.70.
