@@ -1,0 +1,5 @@
+# An act to add Section 12304.6 to the Welfare and Institutions Code, relating to human services.
+
+The county welfare department shall provide to each visually impaired applicant or recipient of benefits under this article, upon determination or redetermination of eligibility for benefits under this article, information on, and referral services to, community public and nonprofit entities that provide reading services to visually impaired persons.
+
+Notwithstanding Section 17610 of the Government Code, if the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code. If the statewide cost of the claim for reimbursement does not exceed one million dollars ($1,000,000), reimbursement shall be made from the State Mandates Claims Fund. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
