@@ -1,0 +1,10 @@
+# 8.60.093 Number of general transportation permits.
+
+A. The Director of Public Works shall not issue, nor need applications be accepted for, more than forty (40) general refuse transportation permits as provided in Subsection 8.60.080.B.2. in any calendar year.
+
+B. If the number of such current and valid permits falls to or below thirty-five (35), the Director shall accept applications for the issuance of additional permits, which in no event shall cause the total number of outstanding permits to exceed forty (40). Should the number of qualified applications cause the number to exceed forty (40), then the Director shall determine the number of permits to be issued to qualified applicants by lot as determined by him/her to be appropriate. Each application submitted pursuant to this Section 8.60.093, shall be accompanied by an application fee as determined by the City Council by resolution which is imposed to cover the costs to the City of so-called AB 939 planning, determination of legal compliance and application processing. Except for a retained amount as determined by the City Council by resolution, the fee shall be returned to any applicants found ineligible for issuance of a permit.
+
+C. Any junk collectors, junk dealers or any persons or party removing or conveying less than nine hundred (900) tons of refuse annually and holding a valid permit to do so on June 30, 1995, may continue to do so, subject to annual renewal as required by law, regardless of the numerical limit established by Subsection 8.60.093.A. Any new permits for such services applied for on or after July 1, 1995, shall be subject to the limits.
+
+D. The Director of Public Works shall, on or after January 1, 1997, and biennially thereafter, review the adequacy of the maximum number of refuse transportation permits provided in this Section in meeting Long Beach refuse disposal needs and shall report his/her findings to the City Council together with his/her recommendation, if any,
+for a change in that number. (ORD-10-0014 § 16, 2010; Ord. C-7330 § 7, 1995)
