@@ -1,0 +1,7 @@
+# SEC. 10.85. FUNDS FROM VETERANS' ADMINISTRATION - LIABILITY OF CITY.
+
+The City and County shall not be liable when acting as disburses of Veterans' Administration funds in rendering aid to the trainee, either directly or indirectly as reimbursement, or by payment to the vendor for equipment furnished, or otherwise. No claim made by any vendor or trainee against the City and County based upon equipment furnished through the trainer-trainee program of Public Law No. 346 shall ever be valid against the City and County or any of its officers.
+
+- (Added by Ord. 316-00, File No. 001911, App. 12/28/2000. Former Sec. 10.85. added by Bill No. 884, Ord. No 9.04194(C.S.), Sec. 2; repealed by Ord. 316-00, File No. 001911, App. 12/28/2000)
+
+---
