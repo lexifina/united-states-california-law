@@ -1,0 +1,3 @@
+# An act to amend Section 30546 of the Water Code, relating to water.
+
+Any regular employee of a district who is a deputy sheriff, or who has successfully completed the peace officer training course described in subdivision (a) of Section 832 of the Penal Code, and is designated by appropriate resolution of the board, has the authority to issue citations in accordance with the provisions of Chapter 5c (commencing with Section 853.5) of Title 3 of Part 2 of the Penal Code for violations of laws of the state and ordinances of a city, a county, or the district, respecting trespass upon, damage to, interference with, or contamination of, any water, watercourse, land, structure, or facility owned, used, or controlled by the district for any purpose.
