@@ -1,0 +1,5 @@
+# 4.46.034 Exemption - Construction in the Julian-Stockton redevelopment project area.
+
+Until January 1, 1976 (or sooner by ordinance of the city council), the tax imposed under this chapter shall be suspended and shall not be collected with respect to construction occurring during the period of suspension of any building or structure or portion thereof (hereinafter collectively referred to in this section as "improvement") on a site in the Julian-Stockton redevelopment project area, provided such construction is done subject to and in accordance with the redevelopment plan for said project area and that such construction is part of the initial development of the site under such redevelopment plan, and provided further that the suspension of tax provided by this section shall not apply to any subsequent construction on the site nor to any enlargement, alteration, repair, reconstruction, remodeling, or conversion of any such improvement, regardless of when the activity occurs.
+
+(Ord. 20434.)
