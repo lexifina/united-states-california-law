@@ -1,0 +1,7 @@
+# SEC. 9-2001. DEFINITION.
+
+(a) As used in this article, a picture arcade shall mean any place, building or portion of a building which is a public place or to which the public or a segment thereof is admitted, whether or not an admission fee is charged or whether or not attendance is conditioned upon presentation of a membership card or token or other membership identification, where one or more coin operated, slug operated, electrically, electronically or mechanically controlled still or motion picture machines, projectors or video display devices are maintained to show still or motion pictures or other video display materials to five or fewer persons per machine or projector at any one time.
+
+(b) As used in this article, a live arcade shall mean any place, building or portion of a building which is a public place or to which the public or a segment thereof is admitted, whether or not an admission fee is charged or whether or not attendance is conditioned upon presentation of a membership card or token or other membership identification where one or more actors, performers, contortionists, or dancers perform(s) in the presence of and is visible to five or fewer persons per booth through an opening or window or mirror in the booth which is a barrier between the occupant or occupants of each booth in the live arcade. (Added Ord. 85-174, § 1, eff. 12-13-85; Am. Ord. 86-183, § 1, eff. 12-26-86).
+
+---
