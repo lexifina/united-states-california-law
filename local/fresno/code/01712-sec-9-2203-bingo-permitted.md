@@ -1,0 +1,4 @@
+# SEC. 9-2203. BINGO PERMITTED.
+
+A nonprofit organization having in effect a permit therefor from the Controller pursuant to the provisions of this article may conduct a bingo game for charitable purposes subject to all conditions and restrictions contained in Section 326.5 of the California Penal Code and this article. A nonprofit organization having in effect a bingo permit from another jurisdiction
+allowing bingo games to be conducted from an address subsequently annexed to the city may continue to conduct bingo games from that address, in compliance with the provisions of this article, for a period not to exceed ninety calendar days, provided that during such time the organization applies for and is issued a bingo permit from the Controller. (Added Ord. 78-18, § 1, eff. 3-17-78; Am. Ord. 83-15, § 4, eff. 2-25-83).
