@@ -1,0 +1,5 @@
+# An act relating to the payment of claims against the state, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+The sum of four hundred twenty-eight thousand dollars ($428,000) is hereby appropriated from the General Fund to the Executive Officer of the California Victim Compensation and Government Claims Board for the payment of Claim No. G537834 (In the Matter of Quedellis Ricardo Walker) upon approval of this claim by the board. If the board determines that the amount to pay this claim is less than the amount appropriated, any remaining moneys from this appropriation shall revert back to the General Fund on June 30 of the fiscal year in which the final payment of the claim is made.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to pay claims against the state and end hardship to claimants as quickly as possible, it is necessary for this act to take effect immediately.
