@@ -1,0 +1,7 @@
+# SEC. 10.47. APPOINTMENT OF FISCAL AGENT.
+
+The Treasurer of the City and County may appoint a fiscal agent or agents to serve the City and County of San Francisco for the purpose of paying and providing for the payment in the City of New York of the principal and interest due and to become due upon the outstanding bonds heretofore or hereafter issued by the City and County.
+
+- (Ord. No. 1184(1939), Sec. 1; amended by Ord. 333-00, File No. 002020, App. 12/28/2000)
+
+---
