@@ -1,0 +1,3 @@
+# An act to add Section 6219 to the Family Code, relating to domestic violence.
+
+Subject to adequate, discretionary funding from a city or a county, the superior courts in San Diego County and in Santa Clara County may develop a demonstration project to identify the best practices in civil, juvenile, and criminal court cases involving domestic violence. The superior courts in any other county that is able and willing may also participate in the demonstration project. The superior courts participating in this demonstration project shall report their findings and recommendations to the Judicial Council and the Legislature on or before May 1, 2004. The Judicial Council may make those recommendations available to any court or county.
