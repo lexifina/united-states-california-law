@@ -1,0 +1,11 @@
+# SEC. 14A.7. POWERS AND DUTIES OF THE MAYOR.
+
+In addition to the duties given to the Mayor elsewhere, the Mayor shall:
+
+1. By July 1st of each fiscal year, issue notices to all City departments informing them of their duties under this ordinance. The notice shall contain the following information: (1) the City-wide DBE participation goals that departments are expected to use good-faith efforts to attain during the fiscal year and that a department’s failure to use good-faith efforts to attain the DBE participation goals shall be reported to this Board in the Commission’s annual report; and (2) the data each department is required to provide the Controller on each contract award;
+
+2. Coordinate and enforce cooperation and compliance by all departments with this ordinance.
+
+- (Added by Ord. 208-04, File No. 041117, App. 8/11/2004)
+
+---
