@@ -1,0 +1,3 @@
+# An act to amend Section 4801 of the Penal Code, relating to the Board of Prison Terms.
+
+The Board of Prison Terms may report to the Governor, from time to time, the names of any and all persons imprisoned in any state prison who, in its judgment, ought to have a commutation of sentence or be pardoned and set at liberty on account of good conduct, or unusual term of sentence, or any other cause, including evidence of battered woman syndrome. For purposes of this section, “evidence of battered woman syndrome” may include evidence of the effects of physical, emotional, or mental abuse upon the beliefs, perceptions, or behavior of victims of domestic violence where it appears the criminal behavior was the result of that victimization.
