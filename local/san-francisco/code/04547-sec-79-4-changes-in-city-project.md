@@ -1,0 +1,7 @@
+# SEC. 79.4. CHANGES IN CITY PROJECT.
+
+In the event that a City project is approved pursuant to the provisions of this Act, that approval shall be limited to the specific site and the specific use granted in the approval. Any changes to the City project which involve a different site, or a different use, or a redirection of the funding for the project in any way, shall be subject to the provisions of this Act and shall require a new preapproval notice procedure.
+
+> (Added by Proposition I, 6/2/98)
+
+---
