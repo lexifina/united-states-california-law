@@ -1,0 +1,7 @@
+# SEC. 11-405. ENFORCEMENT AND INSPECTION.
+
+(a) **Authority.** The Building Official is charged with enforcement of the provisions of this article. All of the powers and duties vested in the Building Official relating to the abatement of dangerous buildings pursuant to this article shall be exercised and performed by the Building Official. However, the Fresno Fire Chief shall have all of the duties conferred on him/her by the California Code of Regulations.
+
+(b) The Fire Chief, or the Building Official shall make or cause to be made, such inspections of properties and reports thereon as the Building Official shall require to assist him/her in enforcement of the provisions of this article.
+
+(c) **Right of Entry.** The Building Official is authorized to enter upon any property or premises to ascertain whether provisions of this article or applicable state codes, regulations or ordinances are being obeyed, and to make examination and surveys as may be necessary in the performance of their duties. These may include taking photographs, video, samples or other physical evidence. All inspections, entries, examinations and surveys shall be done in a reasonable manner and with the consent of the owner, agent or occupant. If an owner, occupant or agent refuses permission to enter or inspect, the Building Official may seek an administrative inspection warrant pursuant to the procedures provided for in Code of Civil Procedure Sections 1822.50 through 1822.59 to perform duty imposed upon the Building Official. (Added Ord. 97-70, § 2, eff. 1-4-98).
