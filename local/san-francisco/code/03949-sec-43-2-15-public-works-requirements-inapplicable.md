@@ -1,0 +1,7 @@
+# SEC. 43.2.15. PUBLIC WORKS REQUIREMENTS INAPPLICABLE.
+
+Except as specifically provided in this Article, the acquisition, construction, installation, reconstruction, rehabilitation or improvement of a Facility financed under this Article shall not be subject to any requirements relating to buildings, works or improvements owned or operated by the City and County, and any requirement of public competitive bidding or other procedural restriction imposed on the award of contracts for acquisition or construction of a City and County building, work or improvement or to the lease, sublease, sale or other disposition of City and County property shall not be applicable to any action taken under this Article.
+
+- (Added by Ord. 12-00, File No. 992117, App. 2/11/2000)
+
+---
