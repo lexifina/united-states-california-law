@@ -1,0 +1,7 @@
+# SEC. 24.1-1. INCREASING NUMBER OF MEMBERS TO BE APPOINTED TO REDEVELOPMENT AGENCY.
+
+Notwithstanding the provisions of Section 24.1 of this Chapter, and pursuant to the provisions of Section 33110 of the Health and Safety Code of the State of California, the number of members to be appointed to the Redevelopment Agency of the City and County of San Francisco is hereby increased to seven, one of whom shall be a woman.
+
+- (Added by Ord. 35-76, App. 2/13/76)
+
+---
