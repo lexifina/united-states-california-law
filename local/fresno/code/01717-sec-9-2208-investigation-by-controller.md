@@ -1,0 +1,4 @@
+# SEC. 9-2208. INVESTIGATION BY CONTROLLER.
+
+The Controller shall determine if all the statements on the application are true, and may obtain the criminal record, if any, of the principal officers of the organization, and each person who will be responsible for the operation of the bingo games. If he finds any of the statements on the application or other required report, statement or record to be false, he may deny the permit; and if he finds any officer of the organization, any person who will be responsible for the operation of the bingo games, or any person assisting therein to have been convicted within
+the last five years of crimes involving lotteries, gambling, larceny, perjury, bribery, extortion or fraud, he shall deny the permit. (Added Ord. 78-18, § 1, eff. 3-17-78; Am. Ord. 80-171, § 82, eff. 12-26-80; Am. Ord. 83-15, § 8, eff. 2-25-83).
