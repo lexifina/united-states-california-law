@@ -1,0 +1,3 @@
+# 3.60.040 State agreement—Operative date conditions.
+
+This Chapter shall become operative on April 1, 1956, and prior thereto this City shall contract with the State Board of Equalization to perform all functions incident to the administration and operation of this Chapter; provided, that if this City has not contracted with the State Board of Equalization, as above set forth, prior to April 1, 1956, this Chapter shall not be operative until the first day of the first calendar quarter following the execution of such a contract by the City and by the State Board of Equalization; provided further, that this Chapter shall not become operative prior to the operative date of the uniform local sales and use tax ordinance of the County. (Prior code § 2413)
