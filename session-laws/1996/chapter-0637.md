@@ -1,0 +1,5 @@
+# An act to add Section 84752 to the Education Code, relating to postsecondary education, and declaring the urgency thereof, to take effect immediately.
+
+(a) No community college district shall receive full-time equivalent student (FTES) funding for activities that are fully funded through another source. The Board of Governors of the California Community Colleges shall adopt regulations to implement this subdivision. (b) The State Auditor shall report to the Legislature by January 1, 2000, on the status of each community college district’s compliance with this section.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are: In order to terminate, at the earliest possible time, duplicate full-time equivalent student (FTES) funding for activities that are funded through another source, it is necessary that this act take effect immediately.
