@@ -1,0 +1,3 @@
+# An act to add Section 4601.5 to the Vehicle Code, relating to vehicles.
+
+Notwithstanding Section 4601, the registration for vehicles registered pursuant to the International Registration Plan as described in Article 4 (commencing with Section 8050) of Chapter 4 of Division 3 and for vehicles registered under the Partial Year Registration Program as described in Article 5 (commencing with Section 9700) of Chapter 6 of Division 3, expires at midnight of December 31 of the registration year. However, for the purposes of applying any future reductions or increases in the vehicle license fee, the vehicle registrations subject to this section shall be deemed to have a final expiration date in the succeeding calendar year.
