@@ -1,0 +1,3 @@
+# An act to amend Section 1758 of the Business and Professions Code, relating to dental hygienists.
+
+The board shall license as a registered dental hygienist a person who satisfies all of the following requirements: (a) Completion of an educational program for registered dental hygienists, approved by the board, and accredited by the Commission on Dental Accreditation, and conducted by a degree-granting, post-secondary institution. (b) Satisfactory performance on an examination required by the board. (c) Satisfactory completion of a national written dental hygiene examination approved by the board.
