@@ -1,0 +1,3 @@
+# An act to add and repeal Section 56657 of the Government Code, relating to local government, and making an appropriation therefor.
+
+(a)The sum of three hundred twenty thousand dollars ($320,000) is hereby appropriated from the General Fund to the Local Agency Formation Commission of the County of Los Angeles for the purpose of conducting a study to determine whether it is feasible for the Harbor Area, consisting of the communities of San Pedro, Wilmington, and Harbor City, to detach from the City of Los Angeles and to incorporate as a new city.(b)This section shall remain in effect only until January 1, 2002, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2002, deletes or extends that date.
