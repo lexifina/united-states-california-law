@@ -1,0 +1,8 @@
+# SEC. 3-238. VETERANS PREFERENCE.
+
+(a) In any open competitive examination a veteran shall be allowed an additional credit of five points after having attained the passing mark established for the examination.
+
+(b) For the purpose of this section, "veteran" means any person who has served full time for thirty days or more in the armed forces in time of war or in time of peace in a campaign or expedition for service in which a medal has been authorized by the Government of the Unites States, or during the period June 27, 1950 to January 31, 1955, inclusive, or who has served on at least one hundred eighty-one (181) consecutive days since January 31, 1955, and who has received an honorable discharge, but does not include any person who has served only in auxiliary or reserve components of the armed forces whose service therein did not exempt him from the operation of the Selective Training and Service Act of 1940. For the purpose of this section, World War II began December 7, 1941, and terminated as of midnight, December 31, 1946.
+
+(c) In any examinations to establish eligible lists in which credits are allowed for experience, periods of service in the recognized military service shall be counted by the Board as experience upon showing by the veteran that such service involved duties and responsibilities of the kind for which credit for experience is being allowed. Any applicant seeking the benefits of this section must submit proof of his eligibility at the time of application, or at a later date if the Director shall find that the promulgation of the eligible list will not be delayed thereby. (Rep. and Added Ord. 6128, 1962, based on former Sec. 2-1622; Am. Ord. 73-116, § 8, eff. 9-2-73).
+MUNICIPAL CODE CITY OF FRESNO
