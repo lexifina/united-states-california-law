@@ -1,0 +1,3 @@
+# An act to repeal Chapter 2 (commencing with Section 35100) of Part 3 of Division 24 of the Health and Safety Code, relating to housing.
+
+The repeal of Chapter 2 (commencing with Section 35100) of Part 3 of Division 24 of the Health and Safety Code by Section 1 of this act shall not affect the status of any land chest corporation that was formed pursuant to that chapter prior to the effective date of this act. The Commissioner of Corporations may apply, as if operative, the provisions of that chapter that were in effect immediately prior to its repeal, to any land chest corporation that was formed pursuant to that chapter prior to the effective date of this act.
