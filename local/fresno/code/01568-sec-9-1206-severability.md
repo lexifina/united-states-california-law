@@ -1,0 +1,3 @@
+# SEC. 9-1206. SEVERABILITY.
+
+If any subsection, sentence, clause or phrase of this article is for any reason held by a court of competent jurisdiction to be invalid or unconstitutional, such decision shall not affect the validity of the remaining portions of this article. The Council of the City of Fresno hereby declares that it would have passed this article and each section, subsection, sentence, clause and phrase thereof, irrespective of the fact that one or more of the subsections, sentences, clauses or phrases may be held invalid or unconstitutional. (Added Ord. 2004-117, § 9, eff. 12-21-04).
