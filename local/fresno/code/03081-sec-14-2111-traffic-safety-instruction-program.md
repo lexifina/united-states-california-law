@@ -1,0 +1,3 @@
+# SEC. 14-2111. TRAFFIC SAFETY INSTRUCTION PROGRAM.
+
+Each applicant for a funeral escort permit shall submit to the Police Chief or his designee evidence of the curriculum, including instruction of materials and skills taught and practiced, of an instructional program of traffic safety which the applicant has satisfactorily completed. The Police Chief or his designee shall review and approve each submitted instructional program if the Police Chief or his designee reasonably believes that the program provided the applicant sufficient training to direct traffic as specified in section 14-2104 in a safe and lawful manner. (Added Ord. 86-18, § 2, eff. 3-7-86).
