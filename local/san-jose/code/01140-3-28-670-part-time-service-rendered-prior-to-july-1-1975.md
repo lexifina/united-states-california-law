@@ -1,0 +1,7 @@
+# 3.28.670 Part-time service rendered prior to July 1, 1975.
+
+A. For the purpose of qualifying for benefits payable under this system, other than and excepting the forty percent minimum allowance provided for in the subsection A. of Section 3.28.1480, but not for the purpose of determining the amount of any benefit to which one may become entitled after he qualifies for such benefit, a member who becomes such pursuant to the provisions of Section 3.28.440 shall be given credit for all part-time service, other than service of a kind specifically excluded by the foregoing provisions of this part, rendered by him for the city prior to July 1, 1975. For such limited purpose only, such service shall be deemed to be federated city service rendered on and after July 1, 1975. A part-time employee who becomes a member pursuant to Section 3.28.400 also shall have the right to treat such service as having been rendered on and after July 1, 1975, for the above-specified limited purpose only.
+
+B. Notwithstanding subsection A. of this Section 3.28.670, a member who satisfies the eligibility requirements of Section 3.28.2510, may purchase credit for part-time service rendered prior to July 1, 1975, as provided in Part 22 of this chapter. If the member elects to purchase credit for such part-time service and completes the required payments of contributions and interest, the limitations of subsection A. above shall not apply and such service shall be deemed to be federated city service for all purposes under this chapter.
+
+(Prior code § 2904.1208; Ord. 25732.)
