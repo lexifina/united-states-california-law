@@ -1,0 +1,7 @@
+# An act to amend Sections 111 and 38506 of the Vehicle Code, relating to vehicles.
+
+“All-terrain vehicle” means a motor vehicle subject to subdivision (a) of Section 38010 which is all of the following:(a)Designed for operation off of the highway by an operator with no more than one passenger.(b)Fifty inches or less in width.(c)Nine hundred pounds or less unladen weight.(d)Suspended on three or more low-pressure tires.(e)Has a single seat designed to be straddled by the operator, or a single seat designed to be straddled by the operator and a seat for no more than one passenger.(f)Has handlebars for steering control.
+
+No operator of an all-terrain vehicle may carry a passenger when operating on public lands.However, the operator of an all-terrain vehicle, that is designed for operation off of the highway by an operator with no more than one passenger, may carry a passenger when operating on public lands.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
