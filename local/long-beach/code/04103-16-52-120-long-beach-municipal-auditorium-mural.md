@@ -1,0 +1,10 @@
+# 16.52.120 Long Beach Municipal Auditorium Mural.
+
+A. Location, Descriptions and Reasons for Designation. Located on Third Street at Locust Avenue, the height of the tile mosaic is thirty-seven feet (37'), nine and seven-eighths inches (9⁷⁄₈); width twenty-two feet (22'), eight inches (8"); area 802.40 square feet. The medium employed is brilliantly colored glazed semi-vitreous tile set in waterproof cement on a reinforced concrete wall. Exclusive of the narrow border, the largest size of tile in the great picture proper is thirteen-sixteenth inch (¹³⁄₁₆) square by three-eighths inches (³⁄₈) thick. The number of pieces of tile in the picture is estimated at more than four hundred sixty-six thousand (466,000). The weight of the tiles is approximately three thousand seventy-two (3,072) pounds. Thirty thousand (30,000) pounds of mortar and cement were used for backing and filling the grout lines between the tiles. The following account depicting the "recreational" theme of the mural is from a January 18, 1970 issue of Southland Sunday.
+
+"It is a beach scene with boats sailing the blue ocean in the background and white clouds drifting overhead. On the sandy beach in the mid-area and on the green grass in the foreground are men, women and children enjoying other forms of Long Beach Recreation - surfing, swimming, sunbathing, fishing, picnicking, playing horseshoes, ball and croquet. A sailor and his young wife admire their baby. A speaker voices her opinion on the 'spit and argue' platform."
+
+B. General Guidelines and Standards for Any Charges. The preservation of the Long Beach Mural shall follow the techniques and methods outlined in a report prepared by a consultant for the Redevelopment Agency in the City of Long Beach.
+The report deals specifically with the treatment, maintenance procedures, and repair of the tiles and grout holding the mural in place.
+
+A copy of the report shall be kept on file in the office of Long Range Planning, Department of Planning and Building, 5th Floor, City Hall. (Ord. C-5904 § 1, 1982)
