@@ -1,0 +1,7 @@
+# SEC. 10.235. RECORDATION.
+
+The Clerk of the Board of Supervisors shall cause the confirmed and verified report to be recorded in the County Recorder’s office. The lien on each parcel of property described in said report shall carry additional charges for administrative expenses of $50 or 10 percent of the amount owed, whichever is higher, together with interest at the rate of one percent per full month compounded monthly from the date of recordation of the lien on all charges due.
+
+- (Added by Ord. 29-89, App. 1/25/89; amended by Ord. 321-00, File No. 001916, App. 12/28/2000)
+
+---
