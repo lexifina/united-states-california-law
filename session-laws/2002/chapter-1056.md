@@ -1,0 +1,5 @@
+# An act relating to the Kerman Unified School District.
+
+Notwithstanding subdivision (d) of Section 1 of Chapter 789 of the Statutes of 1997, the Kerman Unified School District shall have at least four years but no more than 11 years to complete payment, required by Section 1 of Chapter 789 of the Statutes of 1997, on the fiscal assessment for audit exceptions with respect to independent study apportionments made to the school district.
+
+The Legislature finds and declares that due to special circumstances surrounding the Kerman Unified School District that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution, and the enactment of a special statute is therefore necessary. The facts concerning the Kerman Unified School District’s special circumstances are that it risks falling below the required 3 percent budget reserve if it is not given an extension regarding payment of the fiscal assessment required pursuant to Section 1 of Chapter 789 of the Statutes of 1997.
