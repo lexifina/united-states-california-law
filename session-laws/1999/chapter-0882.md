@@ -1,0 +1,3 @@
+# An act to amend Section 8222.5 of the Education Code, relating to child care and development services.
+
+(a)Alternative payment programs may provide payment to child care facilities with at least 75 percent subsidized children in any of the following circumstances:(1)There is a lack of licensed child care facilities in the area.(2)The facility is able to meet the special needs of a particular child.(3)Any other reason provided for by the department’s regulations.(b)It is the intent of the Legislature that the Superintendent of Public Instruction adopt regulations to implement a process whereby a child care facility may apply to the State Department of Education for funding pursuant to subdivision (a).
