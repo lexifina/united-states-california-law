@@ -1,0 +1,7 @@
+# An act to add Article 4 (commencing with Section 110422) to Chapter 4 of Part 5 of Division 104 of the Health and Safety Code, relating to food.
+
+(a)Whenever a warning label is included on any product defined as a dietary supplement pursuant to Section 321(ff) of Title 21 of the United States Code, that is manufactured or distributed in this state, the label shall be clear and conspicuous.(b)Nothing in this section shall in any way limit or restrict any rights, remedies, or duties otherwise applicable by law.(c)This section shall be implemented to the extent permitted by federal law.
+
+Violation of this article by any person, as defined in Section 109995, shall constitute an infraction, punishable by a fine not to exceed the following:(a)One thousand dollars ($1,000) for the first violation.(b)Two thousand dollars ($2,000) for the second violation.(c)Five thousand dollars ($5,000) for the third and each subsequent violation.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
