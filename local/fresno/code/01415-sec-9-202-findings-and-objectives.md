@@ -1,0 +1,17 @@
+# SEC. 9-202. FINDINGS AND OBJECTIVES.
+
+(a) The city has the authority to regulate the use of streets, public rights-of-way, and other city property, and to grant access thereto upon certain terms and conditions.
+(b) The right to place privately-owned facilities and fixtures in such rights-of-way for the business of providing cable, open video and related services for hire is a valuable economic
+right to use a unique public resource that has been acquired and is maintained at great expense to the city and its taxpayers, the economic benefit of which should be shared with the taxpayers of the city.
+
+(c) The city wishes to promote the availability of high-quality and diverse cable and open video services to residents, businesses, and public institutions and entities within the city's service area; and to promote the availability of diverse information resources to the community, including through the development of advanced systems that can support public, educational, and governmental programming, networking and high-speed access to the Internet.
+
+(d) The city wishes to provide opportunities to the public to obtain access to communications facilities for the purpose of disseminating and receiving information; to promote competitive cable rates and services; to take advantage of opportunities presented by cable and open video systems to provide for more open government; to enhance educational opportunities throughout the community and provide opportunities for building a stronger community; and to allow flexibility to respond to changes in technology, subscriber interests, and competitive factors that will affect the health, welfare, and well-being of the community.
+
+(e) The city has reviewed its authority under state and federal law and reviewed and considered how it may exercise its authority to best protect the public health, safety, and welfare; effect responsible management of the public rights-of-way; meet the obligations of the city to manage and maintain the public rights-of-way; minimize disruption and inconvenience to the use of the public rights-of-way for transportation purposes; and ensure reasonable nondiscriminatory access to the public rights-of-way by secondary users.
+
+(f) The city has reviewed its authority under state and federal law and reviewed and considered how it may exercise its authority to best protect the public health, safety, and welfare; effect responsible management of the public rights-of-way; meet the obligations of the city to manage and maintain the public rights-of-way; minimize disruption and inconvenience to the use of the public rights-of-way for transportation purposes; and ensure reasonable nondiscriminatory access to the public rights-of-way by secondary users.
+
+(g) The city finds that it is in the interest of the public to franchise and to establish standards for franchising such operators in a manner that promotes these objectives and otherwise protects the public interest.
+
+(h) In pursuit of the foregoing the city finds that it is necessary to enact the following requirements and further finds it appropriate to apply the provisions hereof to existing cable and open video franchisees, permittees, and licensees as far as is possible and to apply it to those with pending or new applications to place facilities in public rights-of-way for cable, open video and other related services. (Added Ord. 2004-105, § 2, eff. 11-30-04).
