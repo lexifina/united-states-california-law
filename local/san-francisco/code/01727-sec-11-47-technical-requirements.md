@@ -1,0 +1,9 @@
+# SEC. 11.47. TECHNICAL REQUIREMENTS.
+
+(a) **Technical Standards.** All Cable Systems shall meet or exceed the technical standards set forth in 47 C.F.R. Subpart K (Sections 76.601) and any other applicable technical standards established by Applicable Law.
+
+(b) **Tests.** A Cable System Grantee shall perform all tests necessary to demonstrate compliance with technical and performance standards established by its Franchise and other Applicable Law. Unless a Franchise or Applicable Law provides otherwise, all tests shall be performed following procedures prescribed by the Department. A written report of any test results shall be filed with the City within seven (7) City business days of a request by the City. If a location fails to meet technical or performance specifications, the Cable System Grantee shall, without requiring additional action by the City, promptly take corrective action, retest the locations until compliance is achieved, and report the results of its corrective action to the City.
+
+> (Added by Ord. 58-00, File No. 000198, App. 4/7/2000)
+
+---
