@@ -1,0 +1,5 @@
+# An act to add Section 27317 to, and to amend the heading of Article 3 (commencing with Section 27302) of Chapter 5 of Division 12 of, the Vehicle Code, relating to vehicles.
+
+Any person who installs or reinstalls for compensation, or who distributes or sells any previously deployed air bag that is part of an inflatable restraint system, if the person knows that the air bag has been previously deployed, is guilty of a misdemeanor punishable by a fine of five thousand dollars ($5,000) or by confinement in the county jail for one year or by both that fine and confinement.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
