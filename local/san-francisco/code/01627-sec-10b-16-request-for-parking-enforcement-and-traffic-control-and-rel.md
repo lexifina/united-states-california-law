@@ -1,0 +1,7 @@
+# SEC. 10B.16. REQUEST FOR PARKING ENFORCEMENT AND TRAFFIC CONTROL AND RELATED SERVICES.
+
+Any person, corporation, firm or other organization desiring additional personnel, equipment and materials of the San Francisco Department of Parking and Traffic (for purposes of Section 10B.16 through 10B.19, the "Department") for parking enforcement, traffic control and related services within the City and County of San Francisco, may request the Director of the Department (for purposes of Section 10B.16 through 10B.19, the "Director") to provide such personnel to perform such services. If the Director approves the request, he or she may detail such personnel for such services in the number he or she determines to be necessary to perform the services.
+
+- (Added by Ord. 414-93, App. 12/23/93)
+
+---
