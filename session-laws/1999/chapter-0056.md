@@ -1,0 +1,5 @@
+# An act to amend Section 55707 of, and to add Section 55704.5 to, the Government Code, relating to local government finance.
+
+Pursuant to subdivision (b) of Section 29 of Article XIII of the California Constitution, on or after November 4, 1998, counties, cities and counties, and cities may enter into contracts to apportion revenue between them, provided that both of the following conditions are met:(a)Each contract is proposed in an ordinance or resolution of the governing body of each jurisdiction that is a party to that contract.(b)Each proposing ordinance or resolution described in subdivision (a) is approved by a two-thirds vote of the governing body to which it is submitted.
+
+Except as otherwise provided in Section 55704.5, no contract entered into pursuant to this article shall be operative until it has been submitted at a general election or at a direct primary election to the qualified electors of each local agency that is a party thereto and receives a majority of all votes cast for and against it at that election in each local agency.
