@@ -1,0 +1,3 @@
+# An act to amend Section 509 of the Streets and Highways Code, relating to highways.
+
+(a)Route 209 is from Point Loma to Route 5 in San Diego.(b)(1)The commission may relinquish Route 209 to the City of San Diego, upon terms and conditions the commission finds to be in the best interests of the state, if the commission and the city enter into an agreement providing for that relinquishment.(2)A relinquishment under this subdivision shall become effective immediately following the commission’s approval of the terms and conditions of the relinquishment.(3)On and after the effective date of the relinquishment, Route 209 shall cease to be a state highway.
