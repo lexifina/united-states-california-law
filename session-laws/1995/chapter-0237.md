@@ -1,0 +1,7 @@
+# An act to add Article 1.8 (commencing with Section 53227) to Chapter 2 of Part 1 of Division 2 of Title 5 of the Government Code, relating to public officers.
+
+(a) An employee of a local agency may not be sworn into office as an elected or appointed member of the legislative body of that local agency unless he or she resigns as an employee. If the employee does not resign, the employment shall automatically terminate upon his or her being sworn into office. (b) For any individual who is an employee of a local agency and an elected or appointed member of that local agency’s legislative body prior to January 1, 1996, this section shall apply when he or she is reelected or reappointed, on or after January 1, 1996, as a member of the local agency’s legislative body. (c) This section does not apply to any volunteer firefighter who does not receive a salary.
+
+This article shall not be construed to preempt Sections 35107 and 72103 of the Education Code.
+
+For purposes of this article, the following definitions apply: (a) “Local agency” means a city, city and county, district, municipal or public corporation, political subdivision, or other public agency of the state. (b) “Legislative body” means the board of supervisors of a city and county, the city council of a city, or the governing body of a district, municipal or public corporation, political subdivision, or other public agency of the state.
