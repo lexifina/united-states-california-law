@@ -1,0 +1,3 @@
+# An act to repeal Article 3.5 (commencing with Section 4138) of Chapter 1 of Part 2 of Division 4 of the Public Resources Code, relating to public resources, and declaring the urgency thereof, to take effect immediately.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to implement necessary statutory changes relating to the Budget Act of 2004, it is necessary for this act to take effect immediately as an urgency statute.
