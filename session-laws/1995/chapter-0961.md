@@ -1,0 +1,11 @@
+# An act to amend Sections 14875, 14876, 14877.1, 14877.2, and 14877.3 of, and to amend the heading of Chapter 22 (commencing with Section 14875) of Division 7 of, the Water Code, relating to water.
+
+This chapter applies to the construction, installation, or alteration of graywater systems for subsurface irrigation and other safe uses.
+
+“Graywater” means untreated wastewater which has not been contaminated by any toilet discharge, has not been affected by infectious, contaminated, or unhealthy bodily wastes, and which does not present a threat from contamination by unhealthful processing, manufacturing, or operating wastes. Graywater includes wastewater from bathtubs, showers, bathroom washbasins, clothes washing machines, and laundry tubs but does not include wastewater from kitchen sinks or dishwashers.
+
+(a) On or before January 1, 1997, the department, in consultation with the State Department of Health Services and the Center for Irrigation Technology at California State University, Fresno, shall adopt standards for the installation of graywater systems. In adopting these standards, the department shall consider, among other resources, “Appendix J,” as adopted on September 29, 1992, by the International Association of Plumbing and Mechanical Officials, the graywater standard proposed for the latest edition of the Uniform Plumbing Code of the International Association of Plumbing and Mechanical Officials, the City of Los Angeles Graywater Pilot Project Final Report issued in November 1992, and the advice of the Center for Irrigation Technology at California State University, Fresno, on the installation depth for subsurface drip irrigation systems. (b) The department shall include among the approved methods of subsurface irrigation, but shall not be limited to, drip systems. (c) The department shall revise its graywater systems standards as needed.
+
+A graywater system may be installed if the city or county having jurisdiction over the installation determines that the system complies with standards adopted by the department.
+
+After a public hearing, a city or county may adopt, by ordinance, standards that prohibit the use of graywater or standards that are more restrictive than the standards adopted by the department, as appropriate for the local area.
