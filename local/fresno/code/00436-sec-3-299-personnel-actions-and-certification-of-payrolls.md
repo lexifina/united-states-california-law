@@ -1,0 +1,4 @@
+# SEC. 3-299. PERSONNEL ACTIONS AND CERTIFICATION OF PAYROLLS.
+
+(a) All appointments, promotions, transfers, and any other personnel action affecting employee status or compensation shall be made in writing on forms prescribed by the Director and in accordance with the provisions of this article. Each such personnel action shall be executed by the appointing authority, certified by the Director, and approved by the Chief Administrative Officer.
+(b) The heads of the various departments shall certify that the payrolls of their respective departments are correct and in conformance with all applicable laws, rules, and regulations. The Controller, after audit of such certified payrolls, shall issue warrants for the amounts as indicated on the payroll. (Rep. and Added Ord. 6128, 1962, based on former Sec. 2-1687; Am. Ord. 82-68, § 1, eff. 8-13-82).
