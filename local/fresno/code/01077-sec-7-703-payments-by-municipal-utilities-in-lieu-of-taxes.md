@@ -1,0 +1,3 @@
+# SEC. 7-703. PAYMENTS BY MUNICIPAL UTILITIES IN LIEU OF TAXES.
+
+During each fiscal year each municipal utility shall pay to the City, in lieu of property and other taxes normally placed upon private business, an amount designated by Council in the Master Fee Resolution. Such amount shall not exceed the amount of such taxes and may include, but shall not be limited to, a sum equal to the product of the assessed value of fixed assets of each municipal utility for the preceding fiscal year multiplied by the tax rate for the preceding fiscal year. (Added Ord. 67-40, 1967; Am. Ord. 75-53, § 1, eff. 7-1-75; Am. Ord. 82-135, § 3, eff. 1-21-83).
