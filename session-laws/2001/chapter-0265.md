@@ -1,0 +1,5 @@
+# An act relating to veterans, and declaring the urgency thereof, to take effect immediately.
+
+(a)The Department of Veterans Affairs, in collaboration with the State Department of Health Services, shall study the status of homeless veterans in California. The study shall include, but not be limited to, the following:(1)An updated demographic breakdown of the homeless veterans in California, including age, geographic location, and ethnicity.(2)A recommendation on the appropriate lead agency to coordinate a statewide campaign to eliminate homelessness among veterans.(3)A short- and a long-term proposal on how to provide adequate housing for California’s homeless veterans.(b)On or before March 15, 2002, the department shall report the findings of this study to the Legislature and the Governor.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to provide adequate housing for homeless veterans, it is necessary that this act take effect immediately.
