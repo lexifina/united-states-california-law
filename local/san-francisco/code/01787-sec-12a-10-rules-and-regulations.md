@@ -1,0 +1,7 @@
+# SEC. 12A.10. RULES AND REGULATIONS.
+
+The Commission shall issue such rules and regulations for the conduct of its business as are necessary to carry out the purpose of this ordinance. Those portions of such rules and regulations which govern public hearings by the Commission shall conform as nearly as practicable to pertinent sections of the Administrative Procedure Act, Chapter 5 (commencing with Section 11500) of Part 1, Division 3, Title 2, of California Government Code.
+
+- (Added by Ord. 209-64, App. 7/24/64)
+
+---
