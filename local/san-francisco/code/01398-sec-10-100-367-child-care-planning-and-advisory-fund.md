@@ -1,0 +1,9 @@
+# SEC. 10.100-367. CHILD CARE PLANNING AND ADVISORY FUND.
+
+(a) Establishment of Fund. The Child Care Planning and Advisory Council Fund is established as a category eight fund for the purpose of receiving all funds awarded by the State of California Department of Education Child Development Division for local child care planning council activities.
+
+(b) Use of Fund. The Child Care Planning and Advisory Council shall determine the use of the Fund subject to any guidelines or restrictions issued by the State of California Department of Education Child Development Division. All deposits and expenditures from the Fund shall be subject to the budgetary and fiscal provisions of the Charter.
+
+- (Added by Ord. 6-03, File No. 020913, App. 1/31/2003)
+
+---
