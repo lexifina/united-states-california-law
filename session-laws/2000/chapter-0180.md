@@ -1,0 +1,5 @@
+# An act to amend Section 8880.68 of the Government Code, relating to taxation.
+
+Except as provided in subdivision (d), no state or local taxes shall be imposed upon the following:(a)The sale of lottery tickets or shares of the lottery.(b)Any prize awarded by the lottery.(c)Any amount received by a prizewinner pursuant to an assignment under Section 8880.325.(d)This section does not prohibit the imposition of property taxes or license fees for any noncash prize that is awarded by the lottery.
+
+The Legislature finds and declares that the amendments made to Section 8880.68 of the Government Code by this act are consistent with the intent of the amendments made to Section 8880.32 of the Government Code by Chapter 890 of the Statutes of 1994 and the intent of the amendments adding Sections 8880.325, 8880.326, and 8880.327 to, and repealing Section 8880.32 of, the Government Code made by Chapter 363 of the Statutes of 1995, and do not constitute a change in, but are declaratory of, existing law.
