@@ -1,0 +1,5 @@
+# An act relating to educational opportunities for veterans.
+
+It is the intent of the Legislature to explore alternatives to enhance the educational opportunities for all veterans, with an emphasis on helping post Vietnam-era veterans.
+
+(a)The Student Aid Commission, in consultation with the Department of Veterans Affairs, shall conduct a study concerning all of the following:(1)Identification of the veteran population in the state.(2)The financial needs of the veteran population in the state.(3)The financial resources available to veterans for education.(4)Identification of any gaps that exist in programs providing financial assistance for veterans seeking further education.(5)Proposed solutions to remedy problems noted under this section by the commission.(b)The Student Aid Commission shall report its findings and recommendations made under subdivision (a) to the Governor and the appropriate legislative policy and fiscal committees no later than December 31, 2001.(c)This section shall be implemented only during those fiscal years for which funding is provided for the purposes of this section in the annual Budget Act or in another measure.
