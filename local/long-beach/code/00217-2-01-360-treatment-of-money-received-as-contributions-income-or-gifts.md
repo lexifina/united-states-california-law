@@ -1,0 +1,3 @@
+# 2.01.360 Treatment of money received as contributions, income or gifts.
+
+Any funds received by any elected official or candidate running in the jurisdiction or any committee controlled by such an official or candidate shall be considered either a campaign contribution, income or a gift. All campaign contributions received by such persons shall be subject to the provisions of this act unless such campaign contributions are used exclusively for elections held outside the jurisdiction. All income and gifts shall be subject to the disqualification provisions of the Political Reform Act, Government Code, Section 87100 et seq. (Ord. C-7283 § 1, 1994; Prop. M, 6-7-94, eff. 6-24-1994)
