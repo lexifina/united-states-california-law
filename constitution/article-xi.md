@@ -28,7 +28,7 @@
 
 (d)If provisions of 2 or more measures approved at the same election conflict, those of the measure receiving the highest affirmative vote shall prevail.
 
-*(Subdivision (a) amended Nov. 5, 1974, by Prop. 2. Res.Ch. 81, 1974.   Other Source:  Entire Sec. 3 was added June 2, 1970, by Prop. 2; Res.Ch. 331, 1969.)*
+*(Subd. (a) amended Nov. 5, 1974, by Prop. 2. Res.Ch. 81, 1974.   Entire Sec. 3 was added June 2, 1970, by Prop. 2; Res.Ch. 331, 1969.)*
 
 ## SEC. 4.
 
