@@ -1,0 +1,5 @@
+# An act to add Section 270.6 to the Penal Code, relating to spousal support.
+
+If a court of competent jurisdiction has made a temporary or permanent order awarding spousal support that a person must pay, the person has notice of that order, and he or she then leaves the state with the intent to willfully omit, without lawful excuse, to furnish the spousal support, he or she is punishable by imprisonment in a county jail for a period not exceeding one year, a fine not exceeding two thousand dollars ($2,000), or both that imprisonment and fine.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
