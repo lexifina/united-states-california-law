@@ -1,0 +1,4 @@
+# SEC. 9-509. AMUSEMENT DEVICES NEAR SPECIFIED FACILITIES PROHIBITED.
+
+No permittee or operator of an amusement device shall cause, permit or allow the device to be operated between the hours of 7:00 a.m. and 4:00 p.m. within five hundred feet of the nearest street entrance to or exit from any public or private school ground of elementary or high school grades, on any day during which classes are held at said school for any of such grades, said five hundred foot distance to be measured from the entrance to the location of said device in the most direct line to the nearest entrance or exit of the school. This subsection shall not apply when the amusement device is placed in premises in which minors are prohibited from entering and remaining by the Alcoholic Beverage Control Act of the State of California.
+(Am. Ord. 80-171, § 8, eff. 12-26-80; Am. Ord. 83-43, § 1, eff. 5-20-83).
