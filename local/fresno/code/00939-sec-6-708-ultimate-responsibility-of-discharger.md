@@ -1,0 +1,3 @@
+# SEC. 6-708. ULTIMATE RESPONSIBILITY OF DISCHARGER.
+
+The standards set forth herein and promulgated pursuant to this article are minimum standards; therefore, this article does not intend nor imply that compliance by any person will ensure that there will be no contamination, pollution, or unauthorized discharge of pollutants into waters of the U.S. caused by said person. This article shall not create liability on the part of the City of Fresno, or any agent or employee thereof, for any damages, claims, or liabilities that result from any discharger's reliance on this article or any administrative decision lawfully made hereunder. (Added Ord. 97-16, § 1, eff. 5-9-97).
