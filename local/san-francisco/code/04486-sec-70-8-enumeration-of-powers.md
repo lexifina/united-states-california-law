@@ -1,0 +1,7 @@
+# SEC. 70.8. ENUMERATION OF POWERS.
+
+The enumeration of powers in this Chapter of some of the provisions of Welfare and Institutions Code Section 12301.6 shall not be interpreted as manifesting an intent of the Board of Supervisors to subject either the City or the Authority to duties or liabilities not imposed by that statute.
+
+- (Added by Ord. 185-95, App. 6/9/95)
+
+---
