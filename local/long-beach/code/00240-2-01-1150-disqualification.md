@@ -1,0 +1,3 @@
+# 2.01.1150 Disqualification.
+
+In addition to any other penalties prescribed by law, if an official receives a contribution violative of Sections 2.01.310 or 2.01.320, the official shall not be permitted to make, participate in making or in any way attempt to use his or her official position to influence any governmental decision in which the contributor has a financial interest. The provisions of Government Code Section 87100 et seq., and the regulations of the Fair Political Practices Commission shall apply to interpretations of this Section. (Ord. C-7283 § 1, 1994; Prop. M, 6-7-1994, eff. 6-24-1994)
