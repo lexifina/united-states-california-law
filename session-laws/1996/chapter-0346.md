@@ -1,0 +1,3 @@
+# An act to add Section 5104 to the Revenue and Taxation Code, relating to taxation.
+
+Any refund of taxes authorized pursuant to this article as a result of a reduction in the value of taxable property may be paid to the latest recorded owner of that property as shown on the tax roll, rather than to the individual or entity who paid the amount of tax to be refunded, if both of the following conditions are met: (1) There has been no transfer of the property during or since the fiscal year for which the taxes subject to refund were levied. (2) The amount of the refund is less than five thousand dollars ($5,000).
