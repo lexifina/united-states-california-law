@@ -1,0 +1,3 @@
+# 2.01.1020 Retention of twenty-five thousand dollars by officeholders.
+
+Any person holding office as a result of a successful campaign resulting in surplus funds may retain and transfer up to twenty-five thousand dollars ($25,000.00) of such surplus funds into his or her officeholder expense fund for expenditures associated with holding such office in accordance with the provisions of Sections 89512 and 89513 of the California Government Code. Any such transfer in accordance with this Section shall be counted toward the calendar year fund limit established by Subsection 2.01.380.A of this Code. (ORD-15-0004 § 2, 2015; ORD-10-0028 § 2, 2010; Ord. C-7283 § 1, 1994; Prop. M, 6-7-94, eff. 6-24-94)
