@@ -1,0 +1,5 @@
+# An act to amend Sections 54120 and 54262 of the Food and Agricultural Code, relating to agriculture.
+
+The bylaws may prescribe the amount of any dividends that may be declared on the stock or membership capital. To the extent that dividends are payable out of the excess of association income over association expenses attributable to business transacted with or for members, dividends shall not exceed 8 percent per annum. Dividends are in the nature of interest, and do not affect the nonprofit character of any association that is organized pursuant to this chapter.
+
+The contract may provide that the association may sell or resell any product that is delivered by its members, with or without taking title to that product, and pay over to its members, the resale price, after deducting all of the following: (a) Necessary selling, overhead, and other costs and expenses. (b) Proper reserves for retiring stock, if any. (c) Dividends not exceeding 8 percent per annum upon stock or membership capital.
