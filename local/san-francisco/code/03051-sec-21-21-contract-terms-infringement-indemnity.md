@@ -1,0 +1,7 @@
+# SEC. 21.21. CONTRACT TERMS – INFRINGEMENT INDEMNITY.
+
+Each Contractor entering into a contract with the City that could involve the Contractor’s provision of intellectual property to the City must save, keep, hold harmless and fully indemnify the City and any of its officers or agents from all damages, or claims for damages, costs or expenses in law or equity that may at any time arise or be set up for infringement of the patent rights, copyright, trademark or other intellectual property claims of any person in consequence of the use by the City, or any of its officers or agents, of articles to be supplied under such contract and of which the contractor is not the patentee or assignee or has not the lawful right to sell the same.
+
+- (Added by Ord. 156-99, File No. 990743, App. 6/2/99)
+
+---
