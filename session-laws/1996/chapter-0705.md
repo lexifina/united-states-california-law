@@ -1,0 +1,5 @@
+# An act to add Section 3000.05 to the Penal Code, relating to parole.
+
+(a) The Department of Corrections may contract with a private debt collection agency or with the Franchise Tax Board, whichever is more cost-effective, to make collections, on behalf of a victim, from parolees who have failed to make restitution payments according to the terms and conditions specified by the department. (b) If a debt is referred to a private collection agency or to the Franchise Tax Board pursuant to this section, the parolee shall be given notice of that fact, either by the department in writing to his or her address of record, or by his or her parole officer.
+
+By January 1, 1998, the Department of Corrections shall develop an implementation plan for the collection and disbursement of victim restitution orders that are imposed as a condition of parole. The plan shall include, but not be limited to, the use of the inmate restitution fine collection system data base available from the Correctional Management Information System.
