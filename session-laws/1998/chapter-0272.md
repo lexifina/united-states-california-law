@@ -1,0 +1,9 @@
+# An act to amend Section 21066 of, and to add Section 21006 to, the Public Resources Code, relating to environmental quality.
+
+The Legislature finds and declares that the addition of Section 21006 to, and the amendment of Section 21066 of, the Public Resources Code by this act to include the United States or any of its agencies or political subdivisions within the definition of “person” for the purposes of the California Environmental Quality Act does not constitute a change in, but is declaratory of, existing law.
+
+The Legislature finds and declares that this division is an integral part of any public agency’s decisionmaking process, including, but not limited to, the issuance of permits, licenses, certificates, or other entitlements required for activities undertaken pursuant to federal statutes containing specific waivers of sovereign immunity.
+
+“Person” includes any person, firm, association, organization, partnership, business, trust, corporation, limited liability company, company, district, county, city and county, city, town, the state, and any of the agencies and political subdivisions of those entities, and, to the extent permitted by federal law, the United States, or any of its agencies or political subdivisions.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because a local agency or school district has the authority to levy service charges, fees, or assessments sufficient to pay for the program or level of service mandated by this act, within the meaning of Section 17556 of the Government Code. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
