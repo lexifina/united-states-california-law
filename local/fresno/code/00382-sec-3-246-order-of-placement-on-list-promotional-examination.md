@@ -1,0 +1,3 @@
+# SEC. 3-246. ORDER OF PLACEMENT ON LIST, PROMOTIONAL EXAMINATION.
+
+The names of candidates who have obtained the required minimum score in each part of any promotional examination shall be placed on a promotional eligible list for the class for which they were examined in the order of their final scores. In the event two or more candidates achieve the same final score, ties shall not be broken. All candidates at that score shall have equal standing on an eligible list. (Rep. and Added Ord. 6128, 1962; Am. Ord. 94-106, § 3, eff. 12-9-94; Am. Ord. 95-33, § 12, eff. 5-12-95; Am. Ord. 95-62, § 9, eff. 9-22-95; Am. Ord. 96-50, § 11, eff. 8-16-96).
