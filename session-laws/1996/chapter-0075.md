@@ -1,0 +1,5 @@
+# An act to amend Section 4950 of the Health and Safety Code, relating to sewer revenue bonds.
+
+“Works,” as used in this chapter, includes any or all of the following facilities, including, but not limited to, necessary lands, rights-of-way, or other property: (a) Sewage treatment plants. (b) Intercepting and collecting sewers. (c) Outfall sewers. (d) Force mains. (e) Pumping stations. (f) Ejector stations. (g) All other appurtenances necessary, useful, or convenient, for the collection, treatment, purification, or disposal of sewage. (h) Facilities for the recycling of water, including, but not limited to, all of the following: (1) Treatment facilities. (2) Pumping facilities. (3) Storage facilities. (4) Distribution and dispersal facilities of all types including, but not limited to, related distribution mains, laterals, and appurtenances.
+
+Amendments to Section 4950 of the Health and Safety Code pursuant to Section 1 of this act shall apply only to bonds issued or reissued on or after January 1, 1997.
