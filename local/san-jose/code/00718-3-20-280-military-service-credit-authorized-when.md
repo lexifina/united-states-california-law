@@ -1,0 +1,5 @@
+# 3.20.280 Military service credit - Authorized when.
+
+Any person granted a leave of absence pursuant to the terms of Section 27 of Ordinance 3100, adopted October 1, 1945, who was a member of the federated retirement system, shall be deemed, for the purposes of this chapter, to have spent such time in the employ of the city, and credit shall be allowed under the retirement system for such time, and in the same manner as though such person had not been absent on military leave. Any person desirous of such credit must elect to contribute to the retirement fund an amount equal to the amount he would have contributed had he not had such leave. Such election must be exercised within five years after the reentry into the employment of the city. Payments shall be made by an individual exercising the option hereunder in the manner and in the amounts to be fixed by the board of administration. The board shall for such purposes adopt such rules governing the manner and the amount of payments as to them shall seem just and equitable.
+
+(Prior code § 2901.11.)
