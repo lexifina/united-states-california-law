@@ -1,0 +1,3 @@
+# SEC. 12-1910. LOCAL DRAINAGE PLAN.
+
+"Local drainage plan," as used in this article, means the Storm Drainage Master Plan, a component of the conservation and public facilities element to the 1974 Fresno-Clovis Metropolitan Area General Plan adopted by the Council, such plan delineating therein a plan for each local drainage area which contains an estimate of the total costs of constructing the local drainage facilities required by the plan, together with their appurtenances, and a map of the local drainage area showing generally its boundaries and the location of the planned local drainage facilities. (Am. Ord. 79-178, § 10, eff. 12-7-79, formerly § 13-1302.3).
