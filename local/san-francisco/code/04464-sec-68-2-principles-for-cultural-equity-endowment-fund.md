@@ -1,0 +1,17 @@
+# SEC. 68.2. PRINCIPLES FOR CULTURAL EQUITY ENDOWMENT FUND.
+
+The Fund is established upon the following principles:
+
+(a) It is the City's goal to achieve cultural equity, where every art form, from all segments of the population, has the opportunity to develop to its maximum potential.
+
+(b) The Fund programs should be implemented through a public process.
+
+(c) A healthy arts environment thrives at all levels. The productive vitality of individual artists, small and mid-size arts organizations, and grassroots cultural groups is as important to the City as the strength of the large-budget arts institutions.
+
+(d) The arts play a vital economic role in San Francisco. The Fund is established to assist in keeping all the arts healthy.
+
+(e) The Fund is established in the belief that the many cultural traditions which meet in San Francisco can thrive side by side and enrich each other.
+
+- (Added by Ord. 354-93, App. 11/12/93)
+
+---
