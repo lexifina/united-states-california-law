@@ -1,0 +1,5 @@
+# An act to add Section 2244 to the Business and Professions Code, relating to the practice of medicine, and making an appropriation therefor.
+
+A physician and surgeon who collects biological specimens for clinical testing or examination shall secure or ensure that his or her employees, agents, or contractors secure those specimens in a locked container when those specimens are placed in a public location outside of the custodial control of the licensee, or his or her employees, agents, or contractors, pursuant to the requirements of Section 681.Commencing July 1, 2000, the board may impose a fine against a licensee not to exceed the sum of one thousand dollars ($1,000) for a violation of this section.This section shall not apply when the biological specimens have been received by mail in compliance with all applicable laws and regulations.
+
+This bill shall only become operative if both this bill and Senate Bill 765 of the 1999–2000 Regular Session are enacted and become effective on or before January 1, 2000.
