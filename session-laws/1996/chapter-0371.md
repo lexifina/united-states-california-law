@@ -1,0 +1,5 @@
+# An act to add Section 8113.7 to the Health and Safety Code, relating to dead bodies.
+
+Notwithstanding any other provision of law, the statute of limitations for any individual’s criminal violation of Section 8113.5 shall begin to run at the time the violation is discovered.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
