@@ -1,0 +1,7 @@
+# An act relating to reading training, and making an appropriation therefor.
+
+(a)The sum of six hundred thousand dollars ($600,000) is hereby appropriated from the General Fund to the Superintendent of Public Instruction to fund reading training programs, to be allocated as follows:(b)Five hundred thousand dollars ($500,000) to the Oakland Unified School District.(c)One hundred thousand dollars ($100,000) to the Lakeside Union Elementary School District.
+
+Due to the unique circumstances concerning the Oakland Unified School District and the Lakeside Union Elementary School District, it is necessary that additional funding be provided for reading training programs in those school districts, and the Legislature finds and declares that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution.
+
+For the purposes of making the computations required by Section 8 of Article XVI of the California Constitution, the appropriation made by this act shall be deemed to be “General Fund revenues appropriated to school districts,” as defined in subdivision (c) of Section 41202 of the Education Code for the 2000–01 fiscal year and included within the “total allocations to school districts and community college districts from General Fund proceeds of taxes appropriated pursuant to Article XIII B” as defined in subdivision (e) of Section 41202 of the Education Code for the 2000–01 fiscal year.
