@@ -1,0 +1,7 @@
+# SEC. 11.22. PAYMENT.
+
+Unless otherwise specified in a Franchise, Grantees and Operators shall pay the Franchise Fee due to the City on a quarterly basis. Payment for each quarter shall be made to the City Controller not later than forty (40) City business days after the end of each calendar quarter.
+
+> (Added by Ord. 58-00, File No. 000198, App. 4/7/2000)
+
+---
