@@ -1,0 +1,6 @@
+# SEC. 6-518. CONDITIONS PRECEDENT TO NEW SERVICE OUTSIDE CITY.
+
+(a) No new water service shall be furnished to property located outside the city limits except pursuant to the terms and conditions set forth in this section.
+
+(b) No new fire sprinkler connections or fire hydrants for properties outside the city limits shall be served from the Fresno city water system unless the full water supply (excluding agricultural irrigation) for the said property shall also be taken from the Fresno city water system; provided, however, where said property already has its own well and desires city service, such city water service may be provided upon authorization of the City Council on condition that said water supply shall not be increased or such well be deepened or the pumping equipment be replaced with any of larger capacity. For properties already having an alternate source of water supply and receiving city water service on the effective date of this subsection, expansion of such alternate water supply shall result in a discontinuance of all city water to said property.
+(Added Ord. 73-120, § 5, eff. 8-16-73; Am. Ord. 75-41, § 1, eff. 6-2-75; Am. Ord. 75-84, § 1, eff. 9-7-75; Am. Ord. 89-51, §§ 3, 4, eff. 5-26-89).
