@@ -1,0 +1,5 @@
+# SEC. 3-323. ADJUSTMENTS.
+
+If more or less than the normal contribution required of members, or the city, is paid, proper adjustment shall be made in connection with subsequent payments, or such adjustment may be made by direct cash payments between the member, the city, or the Board. Adjustment regarding payments to or by the Board, including adjustment of contributions, with interest, which are found to be erroneous as the result of corrections of dates of birth, may be made in the same manner. Adjustment to correct overpayment or underpayment of a retirement allowance may also be made by adjusting the allowance so that the retired person or the retired person and his beneficiary, as the case may be, will receive the actuarial equivalent of the allowance to which the member is entitled. Underpayments or delayed payments or corrected payments or similar adjustments to a member or person shall include interest, where appropriate, at the interest rate adopted by the Board.
+
+(Added Ord. 5667, 1959; Am. Ord. 85-139, § 2, eff. 10-18-85; Am. Ord. 95-41, § 2, eff. 6-23-95).
