@@ -1,0 +1,5 @@
+# An act to add Section 425.9 to the Government Code, relating to the official state soil.
+
+It is the intent of the Legislature to commemorate the completion of the state’s most comprehensive soil inventory by the Professional Soil Scientists Association of California, the California Association of Resource Conservation Districts, the Natural Resources Conservation Service, and students and teachers of the Martin Luther King, Jr. Middle School in Madera, California, by adopting an official state soil to promote awareness of, and to acknowledge the importance of, soil and the many benefits derived from it in everyday life.
+
+(a) The Legislature finds and declares that San Joaquin Soil is the official soil of California. It is one of four soils to be originally described at the beginning of this century, and the beginning of soil studies in California. San Joaquin Soil is approximately 50,000 to 250,000 years old and was derived from and deposited by the runoff of swollen streams during the glacial period, from mountain glaciers in the Sierra Nevada. (b) The Legislature hereby designates San Joaquin Soil as the official State Soil.
