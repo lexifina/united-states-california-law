@@ -1,0 +1,7 @@
+# SEC. 43.2.12. RENTS AND CHARGES.
+
+The City and County is hereby authorized to fix rents, payments, fees, charges and interest rates for a financing authorized by this Article and to agree to revise from time to time such rents, payments, fees, charges and interest rates to reflect changes in interest rates on Bonds, losses due to defaults or changes in other administrative expenses.
+
+- (Added by Ord. 12-00, File No. 992117, App. 2/11/2000)
+
+---
