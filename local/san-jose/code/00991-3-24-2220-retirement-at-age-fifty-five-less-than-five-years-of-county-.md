@@ -1,0 +1,8 @@
+# 3.24.2220 Retirement at age fifty-five - Less than five years of county service.
+
+A. Any person who is eligible for and entitled to the option specified in Section 3.24.2150 who exercises such option in the manner and time specified in said Section 3.24.2150 whose employment with the county of Santa Clara continues without interruption from September 9, 1974 until he reaches age fifty-five, who is otherwise eligible to retire for service under and pursuant to a retirement plan or system of the county, except that he does not have five years of county service, who terminates his employment with the county at age fifty-five, shall be deemed to have retired from city service and eligible for service retirement benefits under other parts of this chapter as of the day of such termination, if he contributes, within
+thirty days after such termination, to this system for his period of county service the amount of money he would have been required to contribute to this system had he been a city employee during his period of county employment based upon his county rate of compensation, and his compensation for retirement purposes shall for such period of county service be computed at the rate of compensation paid him by the county for such service.
+
+B. In the event that such person elects to contribute said amount under the conditions above stated, the other sections of Part 22 shall not apply to him, and he shall have only such retirement and other rights as are provided for members generally by the provisions of other parts of this chapter, except insofar as additional rights, if any, are given by this section.
+
+(Prior code § 2904.175.)
