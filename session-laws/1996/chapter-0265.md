@@ -1,0 +1,5 @@
+# An act to add Section 11521 to the Vehicle Code, relating to vehicles.
+
+No person required to be licensed as an automobile dismantler under this code shall advertise the services of an automobile dismantler without indicating in the advertisement the occupational license or permit number of the automobile dismantler as issued by the department.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
