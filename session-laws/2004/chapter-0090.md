@@ -1,0 +1,5 @@
+# An act to amend Sections 4299 and 4376 of the Public Resources Code, relating to fire prevention.
+
+A person who violates Section 4297 or 4298 is guilty of a misdemeanor and shall be punished by a fine of not less than one hundred dollars ($100) nor more than two thousand dollars ($2,000) or by imprisonment in the county jail for not less than 10 days nor more than 90 days or both the fine and imprisonment. All state and county law enforcement officers shall enforce orders of closure.
+
+A person who maintains a solid waste facility in violation of this chapter is guilty of a misdemeanor, and shall be punished for a first conviction by a fine not to exceed five hundred dollars ($500), and, for a second or subsequent conviction within five years of a prior conviction of a violation of this chapter, by a fine not less than five hundred dollars ($500) or more than two thousand dollars ($2,000) or imprisonment in the county jail for a period not to exceed 30 days, or both that fine and imprisonment. Each and every day of violation is a separate and distinct offense.
