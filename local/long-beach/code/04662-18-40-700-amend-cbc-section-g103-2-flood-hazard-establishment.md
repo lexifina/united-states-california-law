@@ -1,0 +1,5 @@
+# 18.40.700 Amend CBC Section G103.2—Flood hazard establishment.
+
+Section G103.2 of the California Building Code is amended to read as follows:
+
+G103.2 Establishment of flood hazard areas. Flood hazard areas are established in Section 1612.3 of this code and by the Federal Insurance Administration of the Federal Emergency Management Agency (FEMA), in a scientific and engineering report entitled "The Flood Insurance Study for the City of Long Beach", dated July 6, 1998, with accompanying Flood Insurance Rate Map (FIRMs), and all subsequent amendments and/or revisions, are hereby adopted by reference and declared to be a part of this appendix. This flood insurance study and attendant mapping is the minimum area of applicability of this appendix and may be supplemented by studies for other areas which allow implementation of this appendix and which are recommended to the City Council by the City Engineer. The Flood Insurance Study and FIRMs are on file in the office of the Department of Public Works, 411 West Ocean Boulevard, Long Beach, California 90802. (ORD-22-0033 § 1(Exh. A), 2022)
