@@ -1,0 +1,5 @@
+# An act to add Section 125.5 to the Metropolitan Water District Act (Chapter 209 of the Statutes of 1969), relating to water.
+
+On or before June 30, 2002, the board of directors of a district shall adopt a resolution establishing guidelines for the intended use of unreserved fund balances. The guidelines shall require that any disbursement of funds to member public agencies that represents a refund of money paid for the purchase of water shall be distributed based upon each member agency’s purchase of water from the district during the previous fiscal year.
+
+Notwithstanding Section 17610 of the Government Code, if the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code. If the statewide cost of the claim for reimbursement does not exceed one million dollars ($1,000,000), reimbursement shall be made from the State Mandates Claims Fund.
