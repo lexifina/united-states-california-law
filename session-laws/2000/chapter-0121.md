@@ -1,0 +1,3 @@
+# An act to amend Section 13857 of the Health and Safety Code, relating to fire districts.
+
+(a)Subject to subdivision (b), each member of the district board may receive compensation in an amount set by the district board not to exceed one hundred dollars ($100) for attending each meeting of the district board. The number of meetings for which a member of the board of directors may receive compensation shall not exceed four meetings in any calendar month.(b)The district board, by ordinance adopted pursuant to Chapter 2 (commencing with Section 20200) of Division 10 of the Water Code, may increase the compensation received by the district board members above the amount prescribed by subdivision (a).
