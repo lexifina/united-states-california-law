@@ -1,0 +1,5 @@
+# 21.32.130 Transition between defunct and new commercial zones.
+
+Table 32-1 contains commercial zones adopted by the City Council on October 20, 1992. It is the intent of the City, within a specified period of time, to rezone all commercial properties to the zones in Table 32-1. During the "transitional period," all uses listed in Table 32-1, either permitted by right (Y), by a conditional use permit (C), by an administrative use permit (AP), as an accessory use (A), or as a temporary use (T) shall be permitted in the same manner for properties located in the CO, CH and CT Zones. Uses in the extant areas of CO, CH, and CT zoning on the Zoning Map shall be the same as those permitted in the equivalent zoning districts specified in Table 32-0. For development standards, remaining properties zoned CO, CH, and CT shall be regulated according to Tables 32-2A and 32-3A, and all other applicable provisions of this Title.
+
+(ORD-20-0018 § 10, 2020; Ord. C-7663 § 12, 1999: Ord. C-7326 § 13, 1995; Ord. C-7127 § 7, 1993)
