@@ -1,0 +1,3 @@
+# SEC. 3-245. ORDER OF PLACEMENT ON LIST, OPEN EXAMINATION.
+
+Candidates obtaining the required minimum score in each part in any open examination shall have their names placed on an eligible list for the class for which they were examined in the order of their final scores, including veteran's preference points, if applicable. In the event two or more candidates achieve the same final score, including veteran's preference points, ties shall not be broken. All candidates at that score shall have equal standing on an eligible list. (Rep. and Added Ord. 6128, 1962, based on former Sec. 2-1630; Am. Ord. 94-106, § 2, eff. 12-9-94; Am. Ord. 95-33, § 11, eff. 5-12-95; Am. Ord. 95-62, § 8, eff. 9-22-95; Am. Ord. 96-50, § 10, eff. 8-16-96).
