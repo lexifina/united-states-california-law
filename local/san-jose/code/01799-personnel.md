@@ -1,0 +1,15 @@
+# PERSONNEL
+
+2. Would be entitled, upon or at any time after and because of the death of the "suspended member who dies in military service," to collect from the Federal Social Security Program, under and by virtue of the provisions of the above specified Section 402 of the Federal Social Security Act and subject to the provisions of said Social Security Act, the widow's, widower's, survivor's, surviving divorced wife's, child's, mother's or parents' survivors monthly insurance benefits (other than hospital insurance benefits, annuities, Medicare benefits or other nonmonthly survivors insurance benefits) specified in Section 402 of said Social Security Act if the "suspended member who dies in military service" has been entitled to credit, under the provisions of said Federal Social Security Act, for period of city service rendered on or after July 1, 1958 only, for which such "suspended member who dies in military service" was entitled to credit under the provisions of the retirement system established by the provisions of this Chapter 3.36.
+
+E. "Suspended member who dies in military service" means a person whose membership in this retirement system is suspended in time of tar involving the United States as a belligerent under and by virtue of the provisions of Section 3.36.1600, because of the grant to him of a leave of absence without pay, from city employment for monthly compensation, for the purpose of joining the armed forces of the United States or for the purpose of serving with any reserve force or corps of the armed forces of the United States or with the Militia of the state of California, if, being a member of such reserve force or corps or of such State Militia he is ordered by competent military authority to active duty with such reserve force or corps or State Militia, and who does in fact without unreasonable and unnecessary delay join such armed forces of the United States during the existence of said war or does in fact serve in active duty during the existence of said war with said reserve forces, corps or State Militia, and who in addition dies between the first day of October, 1967 and the thirtieth day of January, 1970, inclusive, during said suspension and leave of absence and while in active service in such armed forces of the United States, reserve forces or corps or State Militia and while said war still exists. Said term does not mean or include any such person who died or dies prior to October 1, 1967 or after January 30, 1970.
+
+F. "War involving the United States as a belligerent" shall be deemed to exist:
+
+1. Whenever Congress has declared war until peace has been formally restored or until Congress or the President proclaims or declares that such war or hostilities therein have ceased or terminated, whichever is earlier:
+
+2. Whenever the United States is engaged in active military operations against any foreign power, whether or not war has been formally declared; or
+
+3. Whenever the United States is assisting the United Nations, in actions involving the use of armed force, to maintain or restore international peace and security.
+
+(Prior code §§ 2903.350 - 2903.355.)
