@@ -1,0 +1,5 @@
+# An act to amend Section 7863 of the Fish and Game Code, relating to commercial fishing, and making an appropriation therefor.
+
+This article shall remain in effect only until January 1, 2002, and as of that date is repealed, unless a later enacted statute, which is enacted before January 1, 2002, deletes or extends that date.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution. Notwithstanding Section 17580 of the Government Code, unless otherwise specified, the provisions of this act shall become operative on the same date that the act takes effect pursuant to the California Constitution.
