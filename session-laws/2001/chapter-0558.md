@@ -1,0 +1,3 @@
+# An act relating to pupil performance, and making an appropriation therefor.
+
+There is hereby appropriated one hundred thousand dollars ($100,000) from the General Fund to the State Department of Education for the purpose of contracting for a study that identifies reading programs in schools that maintain any kindergarten or grades 1 to 6, inclusive, where the performance of 75 percent of the pupils was at or above the 80th percentile on the reading portion of the achievement tests administered pursuant to the Standardized Testing and Reporting Program, based upon pupil demographics, including, but not limited to, socioeconomic status and ethnicity.
