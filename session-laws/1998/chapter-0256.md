@@ -1,0 +1,3 @@
+# An act to amend Section 2800.3 of Vehicle Code, relating to vehicles.
+
+Whenever willful flight or attempt to elude a pursuing peace officer in violation of Section 2800.1 proximately causes death or serious bodily injury to any person, the person driving the pursued vehicle, upon conviction, shall be punished by imprisonment in the state prison for three, four, or five years, by imprisonment in the county jail for not more than one year, or by a fine of not less than two thousand dollars ($2,000) nor more than ten thousand dollars ($10,000), or by both that fine and imprisonment. For purposes of this section, “serious bodily injury” has the same meaning as defined in paragraph (4) of subdivision (f) of Section 243 of the Penal Code.
