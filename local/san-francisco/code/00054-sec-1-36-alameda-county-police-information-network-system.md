@@ -1,0 +1,7 @@
+# SEC. 1.36. ALAMEDA COUNTY POLICE INFORMATION NETWORK SYSTEM.
+
+The Police Commission, subject to the budget and fiscal provisions of the Charter, is hereby authorized to enter into an agreement with the County Law Enforcement of Alameda, State of California, to provide for the participation of the San Francisco Police Department in the police information network system maintained by said county to serve participating law enforcement agencies.
+
+- (Added by Ord. 252-66, App. 9/27/66; amended by Ord. 151-00, File No. 000803, App. 6/30/2000)
+
+---
