@@ -1,0 +1,5 @@
+# An act to add Section 6610 to the Public Contract Code, relating to public contracts.
+
+Notice inviting formal bids for projects by a public agency that include a requirement for any type of mandatory prebid conference, site visit, or meeting shall include the time, date, and location of the mandatory prebid site visit, conference or meeting, and when and where project documents, including final plans and specifications are available. Any mandatory prebid site visit, conference or meeting shall not occur within a minimum of five calendar days of the publication of the initial notice. This provision shall not apply to the Regents of the University of California.
+
+Notwithstanding Section 17610 of the Government Code, if the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code. If the statewide cost of the claim for reimbursement does not exceed one million dollars ($1,000,000), reimbursement shall be made from the State Mandates Claims Fund.
