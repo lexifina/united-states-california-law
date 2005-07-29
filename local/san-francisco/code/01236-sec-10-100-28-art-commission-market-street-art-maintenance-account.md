@@ -1,0 +1,9 @@
+# SEC. 10.100-28. ART COMMISSION MARKET STREET ART MAINTENANCE ACCOUNT.
+
+(a) **Establishment of Account.** The Art Commission Market Street Art Maintenance Account is established as a separate account within the Arts Commission Public Arts Fund under Section 10.100-30 of the San Francisco Administrative Code, a category four fund to receive the City and County’s share of advertising revenues from transit shelter advertising on Market Street, as provided in the Advertising Transit Shelter Agreement, as amended. Additionally, any monies appropriated by the Board of Supervisors for maintenance of art on Market Street shall be deposited in this account.
+
+(b) **Use of Account.** The monies in this account fund shall be expended exclusively for the maintenance and restoration of public art on Market Street.
+
+> (Added by Ord. 316-00, File No. 001911, App. 12/28/2000; amended by Ord. 187-05, File No. 050999, App. 7/29/2005)
+
+---
