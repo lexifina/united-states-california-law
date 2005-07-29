@@ -1,0 +1,7 @@
+# SEC. 10.40-1. RECOVERY OF COLLECTION COSTS.
+
+The Bureau of Delinquent Revenue Collection is authorized to collect reasonable attorney's fees, collection fees, and other costs incurred in collecting claims for money owed to the City. These costs may be added to the original charge and may be collected from the debtor.
+
+- (Added by Ord. 297-00, File No. 001803, App. 12/22/2000; amended by Ord. 176-05, File No. 050983, App. 7/29/2005)
+
+---
