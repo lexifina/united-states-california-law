@@ -1,0 +1,3 @@
+# SEC. 12-4.805. DEVELOPER DEDICATION OR CONSTRUCTION OF FACILITIES.
+
+If a developer is required, as a condition of approval of a permit, to dedicate land for or construct a public facility that has been designated to be financed with police facilities fees and if the facility has supplemental size, length, or capacity over that needed for the impacts of the development, a reimbursement agreement with the developer and a credit against the fee otherwise levied by this chapter on the development project shall be offered by the city. The reimbursement amount shall not include the portion of the improvement needed to mitigate the burdens created by the development. (Added Ord. 2005-114, § 1, eff. 11-7-05).
