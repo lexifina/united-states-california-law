@@ -1,0 +1,3 @@
+# An act to add Section 323 to the Military and Veterans Code, relating to military compensation.
+
+(a)A qualified member of the California National Guard Weapons of Mass Destruction Civil Support Team, as certified by the United States Department of Defense, is eligible to receive an annual State Retention Bonus in the amount of two thousand dollars ($2,000) at the completion of each year of service on the team.(b)For purposes of this section, “qualified member” means a member of the California National Guard Weapons of Mass Destruction Civil Support Team who is certified as a hazardous materials specialist or technician under the laws of this state.
