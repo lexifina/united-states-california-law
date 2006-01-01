@@ -1,0 +1,17 @@
+# An act to add Section 527.10 to the Code of Civil Procedure, to add Sections 6252.5 and 6322.7 to the Family Code, to add Sections 136.3 and 646.91A to the Penal Code, and to add Sections 213.7 and 15657.04 to the Welfare and Institutions Code, relating to protective orders.
+
+(a)The court shall order that any party enjoined pursuant to Sections 527.6 and 527.8 be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+(a)The court shall order that any party enjoined pursuant to an order issued under this part be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+(a)The court shall order that any party enjoined pursuant to an order issued under this part be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+(a)The court shall order that any party enjoined pursuant to Section 136.2 be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+(a)The court shall order that any party enjoined pursuant to Section 646.91 be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+(a)The court shall order that any party enjoined pursuant to Section 213.5, 304, 362.4, or 726.5 be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+(a)The court shall order that any party enjoined pursuant to Section 15657.03 be prohibited from taking any action to obtain the address or location of a protected party or a protected party’s family members, caretakers, or guardian, unless there is good cause not to make that order.(b)The Judicial Council shall promulgate forms necessary to effectuate this section.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution.
