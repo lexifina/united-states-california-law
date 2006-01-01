@@ -1,0 +1,5 @@
+# An act to add Part 5.7 (commencing with Section 17800) to Division 9 of the Welfare and Institutions Code, relating to health care.
+
+A not-for-profit hospital that elects to participate in the drug discount program established under Section 340B of the Public Health Service Act may enter into an agreement with the State Department of Health Services for that purpose, which shall be subject to this part.
+
+The State Department of Health Services shall develop a standard contract for use in an agreement entered into pursuant to Section 17800, which shall include, but not be limited to, the following terms: (a)Initially upon contracting with the State Department of Health Services pursuant to Section 17800, the not‑for‑profit hospital shall agree to continue its historic commitment to the provision of charity care, as reported to the Office of Statewide Health Planning and Development.(b)The term of the contract shall continue until terminated by either party upon not less than 60 days’ prior written notice to the other party.
