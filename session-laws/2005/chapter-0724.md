@@ -1,0 +1,7 @@
+# An act to amend Section 15627 of, and to add Section 19253 to, the Elections Code, relating to elections.
+
+(a)If in the election which is to be recounted the votes were recorded by means of a punchcard voting system or by electronic or electromechanical vote tabulating devices, the voter who files the declaration requesting the recount may select whether the recount shall be conducted manually, or by means of the voting system used originally, or both.(b)For purposes of direct recording electronic voting systems, “conducted manually” means that either the paper record copies or the voter verified paper audit trail of the electronically recorded vote are counted manually, as selected by the voter who requests the recount.
+
+(a)On a direct recording electronic voting system, the electronic record of each vote shall be considered the official record of the vote, except as provided in subdivision (b).(b)(1)The voter verified paper audit trail shall be considered the official paper audit record and shall be used for the required 1-percent manual tally described in Section 15360 and any full recount.(2)The voter verified paper audit trail shall govern if there is any difference between it and the electronic record during a 1-percent manual tally or full recount.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
