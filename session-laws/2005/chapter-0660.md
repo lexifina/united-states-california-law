@@ -1,0 +1,5 @@
+# An act to add Section 2250 to the Elections Code, and to add Section 1679 to the Vehicle Code, relating to voter registration information.
+
+On and after July 1, 2007, in any document mailed by a state agency that offers a person the opportunity to register to vote pursuant to the National Voter Registration Act of 1993 (42 U.S.C. Sec. 1973gg), that state agency shall include a notice informing prospective voters that if they have not received voter registration information within 30 days of requesting it, they should contact their local elections office or the office of the Secretary of State.
+
+On and after July 1, 2006, in any document mailed by the department that offers a person the opportunity to register to vote pursuant to the National Voter Registration Act of 1993 (42 U.S.C. Sec. 1973gg), the department shall include a notice informing prospective voters that if they have not received voter registration information within 30 days of requesting it, they should contact their local elections office or the office of the Secretary of State.
