@@ -1,0 +1,5 @@
+# An act to amend Section 532b of the Penal Code, relating to crime.
+
+(a)Any person who falsely represents himself or herself as a veteran or ex-serviceman of any war in which the United States was engaged, in connection with the soliciting of aid or the sale or attempted sale of any property, is guilty of a misdemeanor.(b)Any person who falsely claims, or presents himself or herself, to be a veteran or member of the Armed Forces of the United States, with the intent to defraud, is guilty of a misdemeanor.(c)This section does not apply to face‑to‑face solicitations involving less than ten dollars ($10).
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
