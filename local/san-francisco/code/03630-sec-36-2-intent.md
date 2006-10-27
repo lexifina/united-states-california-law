@@ -1,0 +1,7 @@
+# SEC. 36.2. INTENT.
+
+This Article 36 is intended to provide mechanisms that will enhance the participation in the preparation and implementation of the Community Improvements Plans and Implementation Programs by the various City departments, offices; and agencies that will be responsible for their implementation and provide a means by which the various parties interested in realization of the Community Improvements Plans and Implementation Programs can remain informed about and provide input to and support for their implementation.
+
+(Added by Ord. 265-06, File No. 061206, App. 10/27/2006)
+
+---
