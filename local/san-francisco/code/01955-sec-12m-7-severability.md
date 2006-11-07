@@ -1,0 +1,7 @@
+# SEC. 12M.7. SEVERABILITY.
+
+If any part or provision of this Chapter, or the application of this Chapter to any person or circumstance, is held invalid, the remainder of this Chapter, including the application of such part or provisions to other persons or circumstances, shall not be affected by such holding and shall continue in full force and effect. To this end, the provisions of this Chapter are severable.
+
+- (Added by Proposition D, 11/7/2006)
+
+---
