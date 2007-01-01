@@ -1,0 +1,5 @@
+# 15.75.010 Purpose and authority.
+
+This Chapter is designed to regulate video service providers holding State video franchises and operating within the City.
+
+As of January 1, 2007, the state of California has sole authority to grant State video franchises pursuant to the Digital Infrastructure and Video Competition Act of 2006 (the "Act"). Pursuant to the Act, City is entitled to receive a franchise fee and a fee for public, educational and government (PEG) purposes from all State video franchise holders operating within the City. Additionally, the Act permits City to establish and enforce penalties, consistent with State law, against all State video franchise holders operating within the City for violations of customer service standards. The Act leaves unchanged the City’s authority to regulate the City’s current cable franchise in accordance with Chapter 15.74, until such time as the current cable franchisee no longer holds a City franchise or is no longer operating under a current or expired City franchise. (ORD-07-0041 § 1 (part), 2007)
