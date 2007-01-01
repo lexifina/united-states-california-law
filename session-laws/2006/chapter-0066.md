@@ -1,0 +1,5 @@
+# An act to amend Section 385.5 of the Vehicle Code, relating to vehicles, and declaring the urgency thereof, to take effect immediately.
+
+(a)A “low-speed vehicle” is a motor vehicle that meets all of the following requirements:(1)Has four wheels.(2)Can attain a speed, in one mile, of more than 20 miles per hour and not more than 25 miles per hour, on a paved level surface.(3)Has a gross vehicle weight rating of less than 3,000 pounds.(b)(1)For the purposes of this section, a “low-speed vehicle” is not a golf cart, except when operated pursuant to Section 21115 or 21115.1.(2)A “low-speed vehicle” is also known as a “neighborhood electric vehicle.”
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to conform the definition of “low-speed vehicle” to the federal definition at the earliest possible time, it is necessary that this act take effect immediately.
