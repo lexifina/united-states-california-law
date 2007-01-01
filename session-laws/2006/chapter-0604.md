@@ -1,0 +1,3 @@
+# An act to add Section 8608 to the Government Code, relating to disaster preparedness.
+
+(a)The Office of Emergency Services shall approve and adopt, and incorporate the California Animal Response Emergency System (CARES) program developed under the oversight of the Department of Food and Agriculture into the standardized emergency management system established pursuant to subdivision (a) of Section 8607.(b)No later than January 31, 2007, the Department of Food and Agriculture shall enter into a memorandum of understanding with the Office of Emergency Services and other interested parties to incorporate the CARES program into their emergency planning.
