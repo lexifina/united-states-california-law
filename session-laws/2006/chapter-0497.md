@@ -1,0 +1,7 @@
+# An act relating to claims, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+The sum of nine hundred fifty thousand dollars ($950,000) is hereby appropriated from the General Fund to the Attorney General to pay for the settlement in the case of Emilo Zavala, et al. v. Raul Lira, et al. (Yolo County Superior Court, Case No. PO-03-986).Any funds appropriated in excess of the amounts actually required for the payment of this settlement claim shall revert to the General Fund on June 30 of the fiscal year in which the final payment is made.
+
+The sum of eight hundred eighty thousand dollars ($880,000) is hereby appropriated from the General Fund to the California Department of Veteran’s Affairs to pay for the judgment in the case of Helga Carter v. California Department of Veterans Affairs (California Supreme Court, Case No. S127921).Any funds appropriated in excess of the amounts actually required for the payment of this judgment claim shall revert to the General Fund on June 30 of the fiscal year in which the final payment is made.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to pay judgments and settlement claims against the state and end hardship to claimants as quickly as possible, it is necessary for this act to take effect immediately.
