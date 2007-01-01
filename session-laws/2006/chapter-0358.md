@@ -1,0 +1,9 @@
+# An act to amend Sections 456, 457, and 458 of the Military and Veterans Code, relating to military and veterans.
+
+General courts-martial have power:(a)To try commissioned officers, warrant officers, and enlisted members of the active militia.(b)To adjudge:(1)Dismissal, in the case of a commissioned or warrant officer.(2)Dishonorable discharge, in the case of an enlisted member.(3)Any other punishment authorized for a special court-martial handling analogous charges under the Uniform Code of Military Justice and the federal Manual for Courts-Martial, including, but not limited to, up to one year in confinement.
+
+Special courts-martial have power:(a)To try commissioned officers, warrant officers, and enlisted members of the active militia.(b)To adjudge any punishment authorized for a special court-martial handling analogous charges under the Uniform Code of Military Justice and the federal Manual for Courts-Martial, but in no case more than 180 days in confinement.
+
+Summary courts-martial have power:(a)To try enlisted members of the active militia unless they object thereto.(b)To adjudge any punishment authorized for a summary court-martial handling analogous charges under the Uniform Code of Military Justice and the federal Manual for Courts-Martial, including, but not limited to, up to 30 days in confinement.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
