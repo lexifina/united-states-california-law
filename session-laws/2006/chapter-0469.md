@@ -1,0 +1,3 @@
+# An act to add Section 1356 to the Fish and Game Code, relating to wildlife conservation.
+
+The board, when it prioritizes the use of available funds for proposed acquisitions, with regard to the priority of a proposal to acquire forestland, may consider and take into account the potential of that proposed acquisition to beneficially reduce or sequester greenhouse gas emissions. The board may use policies, protocols, or other relevant information developed by the California Climate Action Registry as a basis for determining a project’s potential to reduce or sequester greenhouse gas emissions.
