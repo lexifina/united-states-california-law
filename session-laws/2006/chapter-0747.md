@@ -1,0 +1,3 @@
+# An act to add Section 399.12.5 to the Public Utilities Code, relating to energy.
+
+Notwithstanding Section 399.12, a small hydroelectric generation facility that satisfies the criteria for an eligible renewable energy resource pursuant to Section 399.12 shall not lose its eligibility if efficiency improvements undertaken after January 1, 2003, cause the generating capacity of the facility to exceed 30 megawatts, and the efficiency improvements do not result in a new or increased appropriation or diversion of water from a watercourse. The entire generating capacity of the facility shall be eligible.
