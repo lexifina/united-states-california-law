@@ -1,0 +1,5 @@
+# An act to amend Section 8022 of the Elections Code, relating to nominations.
+
+Notwithstanding Section 8020 or any other provision of the law, if nomination documents for an incumbent state Senator, Member of the Assembly, state constitutional officer, Insurance Commissioner, Member of the United States House of Representatives, or United States Senator are not delivered by 5 p.m. on the 88th day before the direct primary election, any person other than the person who was the incumbent on the 88th day shall have until 5 p.m. on the 83rd day before the election to file nomination documents for the elective office.However, if the incumbent’s failure to file nomination documents is because he or she has already served the maximum number of terms permitted by the California Constitution for that office, there shall be no extension of the period for filing the nomination documents.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
