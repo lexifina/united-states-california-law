@@ -1,0 +1,3 @@
+# An act to add Section 14123.05 to the Welfare and Institutions Code, relating to Medi‑Cal.
+
+The department shall develop, in consultation with provider representatives, including, but not limited to, physician, pharmacy and medical supplies providers, a process that enables a provider to meet and confer with the appropriate department officials within 30 days after the issuance of a letter notifying the provider of a temporary withhold of payments, pursuant to Section 14107.11, or a temporary suspension, pursuant to subdivision (a) of Section 14043.36, for the purpose of presenting and discussing information and evidence that may impact the department’s decision to modify or terminate the sanction.
