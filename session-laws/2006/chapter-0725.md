@@ -1,0 +1,7 @@
+# An act to add Sections 13385.2 and 13385.3 to the Water Code, relating to water, and declaring the urgency thereof, to take effect immediately.
+
+(a)Prior to the state board or regional board making its findings pursuant to subdivision (k) of Section 13385, the publicly owned treatment works shall demonstrate to the satisfaction of the state board or regional board that the financing plan prepared pursuant to subparagraph (C) of paragraph (1) of subdivision (k) of that section is designed to generate sufficient funding to complete the compliance project within the time period specified pursuant to subparagraph (A) of paragraph (1) of subdivision (k) of that section.(b)This section shall only become operative if Senate Bill 1733 of the 2005–06 Regular Session is enacted and becomes operative.
+
+(a)The amendments made to subdivision (k) of Section 13385 of the Water Code by Senate Bill 1733 of the 2005–06 Regular Session shall become operative on July 1, 2007.(b)This section shall only become operative if Senate Bill 1733 of the 2005–06 Regular Session is enacted and becomes operative.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to ensure the timely completion of a compliance project proposed by a publicly owned treatment works serving a small community, it is necessary that this act take effect immediately.
