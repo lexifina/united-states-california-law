@@ -1,0 +1,5 @@
+# An act to add Section 395.5 to the Military and Veterans Code, relating to military service.
+
+It is the intent of the Legislature to ensure that Military Department personnel who are employed on state active duty and are deployed, mobilized, or otherwise subject to any federal active service under voluntary or involuntary conditions, are provided the same federal reemployment protections and benefits given to other state employees of Section 4301 of Title 38 of the United States Code, the Uniformed Services Employment and Reemployment Rights Act.
+
+(a)The Military Department shall comply with the provisions of Section 4301 of Title 38 of the United States Code, the Uniformed Services Employment and Reemployment Rights Act (USERRA).(b)For purposes of USERRA, Military Department personnel who are on state active duty and are deployed, mobilized, or otherwise subject to any federal active service under voluntary or involuntary conditions, shall be considered employees and provided the same federal reemployment protections and benefits given to other employees under USERRA.
