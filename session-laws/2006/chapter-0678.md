@@ -1,0 +1,5 @@
+# An act to amend Section 129765 of, and to add and repeal Section 130021.5 to, the Health and Safety Code, relating to health facilities.
+
+In each case, the application for approval of the plans shall be accompanied by the plans, by full, complete, and accurate specifications, by structural design computations, which shall comply with the requirements prescribed by the office. The office may permit electronic submission of plans.
+
+(a) The Office of Statewide Health Planning and Development shall propose to the California Building Standards Commission regulations amending the California Mechanical Code within the California Building Standards Code that facilitate construction of toilet rooms accessible to persons with disabilities, in hospitals and skilled nursing facilities. The regulations shall be deemed to be emergency regulations and shall be adopted as such.(b)This section shall remain in effect only until January 1, 2008, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2008, deletes or extends that date.
