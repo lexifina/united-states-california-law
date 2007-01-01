@@ -1,0 +1,3 @@
+# An act to add Section 36503.5 to the Government Code, relating to local government.
+
+Notwithstanding any other provision of law, during the period commencing the day of a recall election pursuant to Division 11 (commencing with Section 11000) of the Elections Code, of an elective officer of a city, and ending upon certification of the election results pursuant to Division 15 (commencing with Section 15000) of the Elections Code, or, if the recall prevails, upon qualification of the successor declared elected pursuant to Section 11385 of the Elections Code, an elective officer sought to be recalled shall not expend, or participate in any action that would commit to expend, city funds.
