@@ -1,0 +1,7 @@
+# An act to add Sections 9611, 9612, and 9613 to the Business and Professions Code, relating to cemeteries.
+
+The bureau shall disclose on its Web site information about each cemetery subject to the jurisdiction of the bureau. In addition to the information required by Section 27, the bureau shall disclose the name of the owner of each cemetery, the name of the cemetery, the business address of the cemetery owner, and the physical address of the cemetery.
+
+Notwithstanding Section 8115 of the Health and Safety Code, in order to protect consumers, the bureau shall adopt regulations that establish minimum standards of maintenance for endowment care cemeteries under the jurisdiction of the bureau. The regulations shall consider differences in cemetery size, location, topography, and type of interments. The regulations shall also consider the extent to which funds are available from the cemetery’s endowment care funds to perform maintenance.The standards established pursuant to this section shall not supersede any standards of a higher level of care established pursuant to Section 8115 of the Health and Safety Code.
+
+(a) The bureau shall survey each of its licensees to obtain information to determine if the endowment care fund levels of the licensee’s cemetery are sufficient to cover the cost of future operation. The bureau shall also review the levels of endowment care funds that have previously been reported pursuant to this chapter by licensed cemeteries.(b)The bureau shall report its findings and recommendations to the Legislature by January 1, 2008.
