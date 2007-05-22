@@ -1,0 +1,5 @@
+# 3.80.225 Special Police and Fire Public Safety Oil Production Act fund.
+
+A. There is established a permanent special fund entitled the "Police and Fire Public Safety Oil Production Act fund" (hereinafter the "safety fund"). Money collected pursuant to Section 3.80.222 shall be deposited into said safety fund for public safety purposes, as described in Section 3.80.224 above. Said special fund shall be used exclusively for the purposes for which the special tax is imposed, and for no other purposes. Nothing in this Section shall prevent disbursements from this special fund to reimburse the general fund and/or other funds if, and only if, money has been advanced from those other funds to pay for the uses provided in Section 3.80.224.
+
+B. Any money raised by the special tax levied pursuant to Section 3.80.222 above, including any interest accrued thereon, that remains unencumbered at the end of any fiscal year may only be used in succeeding fiscal years for the purposes stated in Section 3.80.224. (Prop. H, 5-1-07, eff. 5-22-07)
