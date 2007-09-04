@@ -1,0 +1,5 @@
+# SEC. 2-601. OFFICIAL NEWSPAPER.
+
+Any newspaper of general circulation which is printed and published in the City of Fresno which meets the requirements of Sections 6000 to 6007 of the Government Code of the State of California pertaining to "Publications and Official Advertising", and which has also obtained a judicial decree in the Superior Court of the State of California in and for the County of Fresno under the provisions of Sections 6020 to 6027 of said Government Code pertaining to "Establishing Standard as Newspaper of General Circulation" shall be deemed an official newspaper of the City of Fresno in which shall be published all official advertising for the City of Fresno, save and except where such official advertising is required by law or otherwise or by an order of the Council to be published in a newspaper of general circulation printed and published outside the Fresno city limits.
+
+(Added Ord. 5313, 1958, based on former Sec. 2-2601; Am. Ord. 2007-55, § 4, eff. 9-4-07).
