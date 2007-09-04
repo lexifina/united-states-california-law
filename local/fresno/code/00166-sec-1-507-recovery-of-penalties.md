@@ -1,0 +1,5 @@
+# SEC. 1-507. RECOVERY OF PENALTIES.
+
+Administrative penalties unpaid after thirty days from issuance of the citation or, if the citation is appealed, thirty days from the date a penalty is upheld under Section 1-406(f), may be collected using the procedures found in Sections 1-510, 1-511, and 1-512. To collect penalties using the procedures found in Section 1-511 or 1-512, the city must follow the procedures in Section 1-506. The city is not required to send an invoice under Section 1-505. Penalties collected under the procedures found in Sections 1-511 and 1-512 may only be made a lien upon a subject property when the record owner of the subject property was issued and properly noticed with the citation. Any lien attached to property under the procedures in this article to collect unpaid penalties shall have the priority of a judgment lien, and not a tax lien, unless otherwise provided by State law. The Master Fee Schedule may provide for additional penalties to be added to unpaid citations.
+
+(Added Ord. 2002-51, § 23, eff. 10-31-02; Am. Ord. 2007-55, § 4, eff. 9-4-07).
