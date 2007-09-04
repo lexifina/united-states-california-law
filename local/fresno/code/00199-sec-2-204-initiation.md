@@ -1,0 +1,5 @@
+# SEC. 2-204. INITIATION.
+
+Proceedings for the determination, redetermination, or modification of any Council district shall be held pursuant to the provisions of Section 2-206. Determination and redetermination proceedings shall be automatically initiated upon the adoption of this article and the publication of each decennial federal census thereafter, and modification proceedings may be initiated at any other time by the filing of a petition pursuant to the provisions of Section 2-205 or by the adoption of a resolution of initiation by the Council at such time as deemed necessary by the Council or at such time as required by Section 1504 of the Charter relating to expansion of Council membership. In addition, the City Manager shall make a recommendation to the Council regarding the population of the city every five years from the date of this ordinance. The Council shall act on this recommendation at a regularly scheduled Council meeting.
+
+(Added Ord. 78-95, § 1, eff. 6-30-78; Am. Ord. 87-139, § 1, eff. 11-13-87; Added Ord. 2007-55, § 4, eff. 9-4-07).
