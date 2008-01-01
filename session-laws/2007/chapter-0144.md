@@ -1,0 +1,5 @@
+# An act to amend Section 22020 of, and to add Section 22001.5 to, the Public Contract Code, relating to Uniform Public Construction Cost Accounting Act.
+
+On or before January 1, 2009, the Controller shall send a notice to all public agencies describing the provisions of this chapter and the benefits of using its provisions. This notice shall also be included in any notification issued by the Controller pursuant to Section 22020.
+
+In accordance with procedures and standards adopted pursuant to Section 22017, every five years the commission shall consider whether there have been material changes in public construction costs and make recommendations to the Controller regarding adjustments in the monetary limits prescribed by Section 22032, but in no case shall the amount, as adjusted, be less than fifteen thousand dollars ($15,000). Any adjustment shall be effective beginning with the fiscal year which commences not less than 60 days following the Controller’s notification to all public agencies of the adjustment. That notification shall also describe the provisions of this chapter and the benefits of using its provisions.
