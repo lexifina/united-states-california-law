@@ -1,0 +1,5 @@
+# An act to amend Section 95400 of the Public Utilities Code, relating to transportation.
+
+The government of the district shall be vested in a board of seven members. Two of the directors shall be appointed by the Board of Supervisors of the County of Santa Barbara. Two of the directors shall be appointed by the City Council of the City of Santa Barbara. One of the directors shall be appointed by the City Council of the City of Carpinteria. One of the directors shall be appointed by the City Council of the City of Goleta. The six directors so appointed shall choose and appoint the seventh director. The board shall elect its chairman, and a majority vote is necessary for the election of the chairman of the board.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district are the result of a program for which legislative authority was requested by that local agency or school district, within the meaning of Section 17556 of the Government Code and Section 6 of Article XIIIB of the California Constitution.
