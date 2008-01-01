@@ -1,0 +1,11 @@
+# An act to amend Section 7250 of, and to repeal and add Chapter 3 (commencing with Section 7350) to Part 3 of Division 7 of, the Elections Code, relating to political party organization.
+
+This part shall apply to the organization, operation, and function of that political party known as the California Republican Party.
+
+The membership of delegates to the state central committee, procedures for notification of members of appointments, proxy provisions, and form of appointment of delegate members shall be as set forth in the standing rules and bylaws of the California Republican Party. The California Republican Party shall maintain a current copy of its standing rules and bylaws for public inspection on the Internet.
+
+The officers, methods of electing officers, terms of officers, quorum requirements for meetings of the state central committee and procedures for the conduct of committee proceedings and adoption of a state party platform shall be as set forth in the standing rules and bylaws of the California Republican Party.
+
+The state central committee shall conduct party campaigns for the party and on behalf of the candidates of the party. It shall appoint committees and appoint and employ campaign directors and perfect whatever campaign organizations it deems suitable or desirable and for the best interest of the party.
+
+(a)The state central committee may prohibit or limit the power of county central committees established pursuant to Chapter 4 (commencing with Section 7400) to endorse, support, or oppose any candidate for nomination by the California Republican Party for partisan office in the direct primary election.(b)The superior court, in any case brought before it by the state central committee or by any registered voter, may issue a temporary or permanent restraining order or injunction to prohibit the endorsement, support, or opposition by a county central committee of any candidate for nomination by the California Republican Party for partisan office in the direct primary election, if the endorsement, support, or opposition is in violation of the bylaws or rules of the state central committee. All cases of this nature shall be in a preferred position for purposes of trial and appeal, so as to ensure the speedy disposition thereof.
