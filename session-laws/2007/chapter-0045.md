@@ -1,0 +1,3 @@
+# An act to add Section 15657.01 to the Welfare and Institutions Code, relating to elder and dependent adult financial abuse.
+
+Notwithstanding Section 483.010 of the Code of Civil Procedure, an attachment may be issued in any action for damages pursuant to Section 15657.5 for financial abuse of an elder or dependent adult, as defined in Section 15610.30. The other provisions of the Code of Civil Procedure not inconsistent with this article shall govern the issuance of an attachment pursuant to this section. In an application for a writ of attachment, the claimant shall refer to this section. An attachment may be issued pursuant to this section whether or not other forms of relief are demanded.
