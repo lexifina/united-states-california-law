@@ -1,0 +1,7 @@
+# An act to amend Section 27279 of the Government Code, and to add Section 62.11 to the Revenue and Taxation Code, relating to recordation of documents.
+
+(a)“Instrument,” as used in this chapter, means a written paper signed by a person or persons transferring the title to, or giving a lien on real property, or giving a right to a debt or duty.(b)The recorder of any county may, in lieu of a written paper, accept for recording digitized images, digital images, or both, of a recordable instrument, paper, or notice if both of the following conditions are met:(1)The image conforms to all other applicable statutes that prescribe recordability, except the requirement of original signatures in subdivision (b) of Section 27201.(2)The requester and addressee for delivery of the recorded images are the same and can be readily identified as a local or state government entity, or an agency, branch, or instrumentality of the federal government.
+
+Change in ownership does not include the recordation of a certificate of sale pursuant to subdivision (a) of Section 729.040 of the Code of Civil Procedure, relating to property sold subject to the right of redemption, for the period in which the right of redemption exists.
+
+Notwithstanding Section 2229 of the Revenue and Taxation Code, no appropriation is made by this act and the state shall not reimburse any local agency for any property tax revenues lost by it pursuant to this act.
