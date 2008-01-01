@@ -1,0 +1,5 @@
+# An act to add Section 66025.8 to the Education Code, relating to postsecondary education.
+
+The California State University and each community college district shall, and the University of California is requested to, with respect to each campus in their respective jurisdictions that administers a priority enrollment system, grant priority in that system for registration for enrollment to any member or former member of the Armed Forces of the United States for any academic term attended at one of these institutions within two years of leaving active duty. As used in this section, “member or former member of the Armed Forces of the United States” includes, but is not necessarily limited to, any student who is called to active military duty compelling that student to take an academic leave of absence.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
