@@ -1,0 +1,7 @@
+# An act to amend Section 20071 of, and to add Section 20070.5 to, the Health and Safety Code, relating to police protection districts.
+
+(a)A district’s police department, police chief, and employees shall have all of the rights, duties, privileges, immunities, obligations, and powers of a municipal police department.(b)It is the intent of the Legislature that the act adding this section shall not affect the Broadmoor Police Protection District’s current reimbursements for any state-mandated local programs.
+
+(a)The district board shall determine the number of employees, if any, necessary for the proper care and protection of the life and property of residents in the district.(b)Except as provided in subdivision (c), the district board shall appoint all district employees and prescribe their duties and compensation. All of these employees shall hold their positions at the pleasure of the district board.(c)Notwithstanding subdivision (b), the district board may delegate to the chief of police the authority to appoint and dismiss district employees.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district are the result of a program for which legislative authority was requested by that local agency or school district, within the meaning of Section 17556 of the Government Code and Section 6 of Article XIIIB of the California Constitution.
