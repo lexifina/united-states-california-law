@@ -1,0 +1,3 @@
+# An act to add and repeal Section 4326 of the Family Code, relating to spousal support.
+
+(a)In a proceeding in which a spousal support order exists or in which the court has retained jurisdiction over a spousal support order, if a companion child support order is in effect, the termination of child support pursuant to subdivision (a) of Section 3901 constitutes a change of circumstances that may be the basis for a request for modification of spousal support.(b)This section shall remain in effect only until January 1, 2011, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2011, deletes or extends that date.
