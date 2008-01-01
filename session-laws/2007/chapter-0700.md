@@ -1,0 +1,7 @@
+# An act to amend Sections 130311.5, 130316, and 130317 of the Health and Safety Code, relating to health care.
+
+(a)The office shall assume statewide leadership, coordination, direction, and oversight responsibilities for determining which provisions of state law concerning personal medical information are preempted by HIPAA pursuant to Section 160.203 of Title 45 of the Code of Federal Regulations. State entities impacted by HIPAA shall, at the direction of the office, do the following:(1)Assist in determining which state laws concerning personal medical information are preempted by HIPAA.(2)Conform to all determinations made by the office concerning HIPAA preemption issues.(b)Any provision of state law concerning personal medical information that is determined by the office to be preempted by HIPAA pursuant to Section 160.203 of Title 45 of the Code of Federal Regulations, shall not be applicable to the extent of that preemption. The remainder of the provisions of state law concerning personal medical information shall remain in full force and effect.
+
+Any funds appropriated for the purpose of this division that remain unexpended or unencumbered on July 1, 2010, shall revert to the General Fund on that date unless a statute that is enacted before July 1, 2010, extends the provisions of this division.
+
+This division shall become inoperative on July 1, 2010, and as of January 1, 2011, is repealed, unless a later enacted statute, that is enacted before January 1, 2011, deletes or extends the dates on which it becomes inoperative and is repealed.
