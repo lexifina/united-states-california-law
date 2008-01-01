@@ -1,0 +1,3 @@
+# An act to add Section 19601.01 to the Business and Professions Code, relating to horse racing.
+
+Notwithstanding any other provision of law, a thoroughbred association or fair, subject to approval by the board, may deduct from the total amount handled in the parimutuel pool for any type of wager, an amount of not less than 10 percent nor more than 25 percent at the joint request of the thoroughbred association or fair and the horsemen’s organization for the meeting of the thoroughbred association or fair accepting the wager. The amount deducted shall be distributed as prescribed in this chapter.
