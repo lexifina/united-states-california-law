@@ -1,0 +1,3 @@
+# SEC. 8-2-106. APPLICATIONS.
+
+A company may apply for financing pursuant to this division by filing an application with the city on such forms and with the city as specified pursuant to Section 8-2-105 above and shall include without limitation, all information necessary to evaluate the financial reliability and stability of the company, and to support the determination of the city that it will receive a substantial benefit. The City Manager is hereby directed to develop an application package in a manner that will effectuate the purposes of this division. (Added Ord. 81-61, § 1, eff. 6-26-81; Am. Ord. 2007-97, § 2, eff. 1-19-08).
