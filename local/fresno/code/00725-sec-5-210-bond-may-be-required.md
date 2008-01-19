@@ -1,0 +1,5 @@
+# SEC. 5-210. BOND MAY BE REQUIRED.
+
+The Manager may require any person applying for a Concession Contract, Lease, License, Permit, Special Use License, Supplemental License Agreement or Temporary Use Permit to furnish a bond satisfactory to Manager, in cash or issued by a corporate surety, guaranteeing that applicant, if granted a Concession Contract, Lease, License, Permit, Special Use License, Supplemental License Agreement or Temporary Use Permit, will well and faithfully perform each and every term and condition thereof and will abide by and observe all applicable federal, state and local laws, rules and regulations including, without limitation, the rules and regulations governing the management of the Center as established by the Manager. Every such bond issued by a corporate surety shall be subject to the approval of the City Attorney as to form.
+
+(Added Ord. 6783, 1966; Am. Ord. 2000-83, §§ 1, 2, eff. 2-2-01; Am. Ord. 2002-22, § 9, eff. 5-30-02; Am. Ord. 2007-96, § 4, eff. 1-19-08).
