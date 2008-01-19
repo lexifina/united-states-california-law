@@ -1,0 +1,5 @@
+# SEC. 4-307. RETURN OF PROPERTY TO FINDER.
+
+Notwithstanding any other provision of this article, if the true owner does not appear during the three-month period and claim the property, it may be delivered back to the person who delivered it to the Police Department if at the time of delivery or prior to disposition of the property such person has indicated in writing that he or she wishes to assert a claim to the property as a finder, provided that no property delivered to the Police Department by an employee or an officer of the city shall be returned to said officer or employee. If the finder does not collect the property within ten days of notification of the end of the holding period, the property shall be treated as other property under this article. This section shall not affect the disposition of the articles mentioned in Section 4-304 of this article.
+
+(Rep. and Added Ord. 6913, 1966, based on former Sec. 3-308; Am. Ord. 87-7, § 1, eff. 2-13-87; Am. Ord. 2007-96, § 3, eff. 1-19-08).
