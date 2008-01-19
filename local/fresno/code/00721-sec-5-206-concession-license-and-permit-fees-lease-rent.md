@@ -1,0 +1,14 @@
+# SEC. 5-206. CONCESSION, LICENSE AND PERMIT FEES; LEASE RENT.
+
+(a) As a condition to the issuance of a Concession Contract, License, Permit, Special Use License or Supplemental License Agreement, a concessionaire, licensee or permittee shall agree to pay, and shall pay, to the city the concession, license or permit fees and charges set forth therein, provided that such total fees and charges shall not in any event be less than a sum determined in accordance with the provisions of this subsection, together with such extra charges as are determined in accordance with Section 5-207.
+
+(1) Rates. The rates for any use of the Center by a concessionaire, licensee or permittee shall be as provided in the Master Fee Resolution, subject to subdivisions (2), (3) and (4) of this subsection.
+
+(2) Manager’s Discretion. The Manager shall have the authority to negotiate concession, license or permit fees in his or her discretion to serve the best interests of the Center and the city, provided that in no event shall any concession, license or permit fee be less than the fee determined by applying the base rate provided in the Master Fee Resolution.
+
+(3) Exhibition Rates. The rate for space for exhibit purposes shall be as designated in the Master Fee Resolution.
+
+(4) Rehearsals. Subject to the availability of facilities, and subject to cancellation upon 24 hours’ notice by Manager or licensee, rehearsals, practices and drills may be permitted in such portions of the Center, and at such times, as the Manager may designate, at such charges as may be prescribed in the Schedule of Extra Charges or as otherwise agreed to by Manager. In the event that licensee cancels a scheduled rehearsal, practice or drill and fails to provide Manager at least 24 hours notice of such cancellation, the prescribed or agreed upon charge shall be assessed by Manager for such scheduled rehearsal, practice or drill.
+(b) As a condition to the issuance of a Lease or Temporary Use Permit, a lessee or permittee thereunder shall agree to pay, and shall pay, to the city the proportionate cost of all utilities and the rent or permit fees and charges set forth therein, provided that such total fees and charges shall not in any event be less than a sum determined in accordance with the provisions of this subsection, together with such extra charges as are determined in accordance with Section 5-207. The Manager shall have the authority to negotiate rent or permit fees in his or her discretion to serve the best interests of the Center and the city, provided that in no event shall any rent or permit fee be less than the minimum rates as provided in the Master Fee Resolution.
+
+(Added Ord. 6783, 1966; Am. Ord. 70-44, 1970; Am. Ord. 79-147, § 1, eff. 10-5-79; Am. Ord. 80-115, §§ 13—16, eff. 8-8-80; Am. Ord. 90-18, § 1, eff. 3-23-90; Am. Ord. 2000-83, §§ 1, 2, eff. 2-2-01; Am. Ord. 2002-22, § 5, eff. 5-30-02; Am. Ord. 2007-96, § 4, eff. 1-19-08).
