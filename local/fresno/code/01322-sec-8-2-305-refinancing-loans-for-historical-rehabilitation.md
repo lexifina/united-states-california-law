@@ -1,0 +1,5 @@
+# SEC. 8-2-305. REFINANCING LOANS FOR HISTORICAL REHABILITATION.
+
+The city may make, purchase or otherwise contract for the making of a mortgage or other secured or unsecured loan, upon such terms and conditions as the city shall deem proper, to any participating party to refund or refinance outstanding obligations of such participating party incurred to finance the costs of historical rehabilitation or to finance the purchase of the property to be rehabilitated, including expenses incident to paying or otherwise discharging the obligations to be refunded or refinanced, whether such obligations were incurred prior to or after the enactment of this article, if the city finds that such refunding or refinancing is in the public interest and either alleviates a financial or operating hardship of such participating party or is necessary or appropriate in connection with other financing by the city for such participating party.
+
+(Added Ord. 81-61, § 1, eff. 6-26-81; Am. Ord. 2007-97, § 2, eff. 1-19-08).
