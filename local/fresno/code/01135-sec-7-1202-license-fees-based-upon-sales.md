@@ -1,0 +1,7 @@
+# SEC. 7-1202. LICENSE FEES BASED UPON SALES.
+
+(a) Every person conducting, carrying on or managing any business or profession, not otherwise specifically licensed by or exempted by other sections of this chapter, shall pay a quarterly license fee based on the applicable gross receipts schedule(s) designated in the Master Fee Resolution, whether retail, wholesale or both. License fees shall be based upon the total [gross] sales and service from business transactions within the city as recorded on the records of the business.
+
+(b) The maximum retail and wholesale license fees shall escalate on November 1, 1990; and thereafter shall escalate annually, on July 1 of each year commencing on July 1, 1991, automatically without further action by this Council, by the percentage increase in the Consumer Price Index (Los Angeles-Anaheim-Riverside City Average for urban wage earners and clerical workers—all items, as published by the Bureau of Labor Statistics of the United States of America) between March of said year and March of the preceding year, whichever is greater, unless the Council shall determine prior to July 1 of any year that all or part of the increase shall be deferred.
+
+(Orig. Ord. 4603; Am. Ord. 5247, 1958; Am. Ord. 5284, 1958; Am. Ord. 5358, 1958; Am. Ord. 5868, 1961; Am. Ord. 6645, 1965; Am. Ord. 68-110, 1968; Am. Ord. 69-58, 1969; Am. Ord. 75-80, § 1, eff. 8-31-75; Am. Ord. 80-115, § 24, eff. 8-8-80; Am. Ord. 90-119, § 1, eff. 10-30-90; Am. Ord. 2008-13, § 2, eff. 3-14-08).
