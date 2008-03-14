@@ -1,0 +1,3 @@
+# SEC. 7-1002. LICENSE PROCUREMENT AND COMPLIANCE WITH REGULATION.
+
+Except as otherwise expressly provided in this chapter, no person, whether as principal or agent, clerk or employee either for himself or for any other person or for any body corporate, or as an officer of any corporation, or otherwise, shall commence or carry on any trade, calling, profession or occupation in the city, in this chapter specified, without first having procured a license so to do, and without complying with any and all regulations of such trade, calling, profession or occupation contained in this chapter. (Orig. Ord. 4603; Am. Ord. 2008-13, § 1, eff. 3-14-08).
