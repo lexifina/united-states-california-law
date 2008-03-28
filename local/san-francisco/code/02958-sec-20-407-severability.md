@@ -1,0 +1,7 @@
+# SEC. 20.407. SEVERABILITY.
+
+If any section, subsection, clause, phrase or portion of this Article is for any reason held invalid or unconstitutional by any court or federal or State agency of competent jurisdiction, such portion shall be deemed a separate, distinct and independent provision and such holding shall not affect the validity of the remaining portions thereof.
+
+- (Added by Ord. 50-08, File No. 071518, App. 3/28/2008)
+
+---
