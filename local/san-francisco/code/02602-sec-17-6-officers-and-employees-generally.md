@@ -1,0 +1,7 @@
+# SEC. 17.6. OFFICERS AND EMPLOYEES GENERALLY.
+
+The powers of the Parking Authority under California Streets and Highways Code Section 32801(c) to select and appoint or remove such permanent and temporary officers, agents, counsel and employees as it may require, and to determine their qualifications, duties and compensation, shall be subject to all limitations, rights and benefits applicable to similar employment by the City and County except that the positions of Director and Assistant Director of the Parking Authority shall be exempt from civil service requirements.
+
+> (Amended by Ord. 287-08, File No. 081340, App. 12/5/2008)
+
+---
