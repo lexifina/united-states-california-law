@@ -1,0 +1,5 @@
+# 4.52.360 Authority to perform compliance audits.
+
+The director shall have the authority to conduct audits of service suppliers including inspection, auditing, and copying relevant records and material, including but not limited to, electronic records, during the service supplier's regular business hours, upon written request and not less than five (5) business days notice in order to review compliance with this chapter. The director shall notify said person of the initiation of an audit in writing. Upon completion of the audit, the director may make a deficiency determination pursuant to Section 4.52.370 of this chapter for all taxes (and applicable penalties and interest) owed and not paid, as evidenced by information provided by such person to the director. If said person is unable or unwilling to provide sufficient records to enable the director to verify compliance with this chapter, the director is authorized to make a reasonable estimate of the deficiency. Said reasonable estimate shall be entitled to a rebuttable presumption of correctness.
+
+(Measure J (Ord. 2008.1), adopted by electorate, 12-9-08)
