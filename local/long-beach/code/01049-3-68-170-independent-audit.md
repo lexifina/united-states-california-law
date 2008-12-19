@@ -1,0 +1,3 @@
+# 3.68.170 Independent audit.
+
+The City shall annually verify that the taxes owed under this Chapter have been properly applied, exempted, collected, and remitted in accordance with this Chapter, and properly expended according to applicable law. The annual verification shall be performed by a qualified independent third party and the review shall employ reasonable, cost-effective steps to assure compliance, including the use of sampling audits. The verification shall not be required of as to a service supplier where the cost of the verification is expected to exceed the tax revenues to be reviewed. (Measure G, 11-4-2008, eff. 12-19-2008)
