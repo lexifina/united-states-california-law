@@ -1,0 +1,3 @@
+# 3.68.065 Segregation of nontaxable charges.
+
+As used in this Chapter, the term "charges" shall include the value of all consideration provided by the service user in exchange for utility services. If a nontaxable service and a taxable service are billed together under a single charge, the entire charge shall be deemed taxable unless the service supplier identifies, by verifiable data, based upon its books and records that are kept in the regular course of business, in a manner that is consistent with generally accepted accounting principles, the nontaxable component of the charge. The service supplier has the burden of proving the proper apportionment of taxable and nontaxable charges. (Measure G, 11-4-2008, eff. 12-19-2008; ORD-06-0035 § 3, 2006)
