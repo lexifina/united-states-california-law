@@ -1,0 +1,5 @@
+# SEC. 7.20. DISASTER SERVICE WORKER TRAINING, REPORTING AND CONTACT UPDATE.
+
+All City departments shall ensure that their staffs have completed personal preparedness training by December 31, 2008. All City departments shall ensure that their staffs have completed both the Department of Human Resources Disaster Service Worker (DSW) and any federally required National Incident Management System (NIMS) and Incident Command Systems (ICS) training no later than December 31, 2008. All City Departments shall annually update the contact information of all employees including home phone, personal cell phone, work phone(s), home address, work address and worker skill sets. Further, departments shall ensure that employee contact information, skill sets, required NIMS/ICS compliance and DSW training compliance data is entered into the designated Citywide Human Resource Management System each year no later than June 30. Departments shall report compliance with this section annually as part of the Performance Goals Reporting and Evaluation required by Administrative Code Chapter 88.
+
+> (Added by Ord. 189-08, File No. 080774, App. 8/7/2008)
