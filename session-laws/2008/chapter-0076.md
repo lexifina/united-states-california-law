@@ -1,0 +1,3 @@
+# An act to add Section 3524.5 to the Business and Professions Code, relating to physician assistants.
+
+The committee may require a licensee to complete continuing education as a condition of license renewal under Section 3523 or 3524. The committee shall not require more than 50 hours of continuing education every two years. The committee shall, as it deems appropriate, accept certification by the National Commission on Certification of Physician Assistants (NCCPA), or another qualified certifying body, as determined by the committee, as evidence of compliance with continuing education requirements.
