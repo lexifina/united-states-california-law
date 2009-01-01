@@ -1,0 +1,5 @@
+# An act to add Section 379 to the Penal Code, relating to crimes.
+
+Every person who sells, dispenses, distributes, furnishes, administers, gives, or offers to sell, dispense, distribute, furnish, administer, or give Salvia divinorum or Salvinorin A, or any substance or material containing Salvia divinorum or Salvinorin A, to any person who is less than 18 years of age, is guilty of a misdemeanor punishable by imprisonment in a county jail not exceeding six months, or by a fine not exceeding one thousand dollars ($1,000), or by both that fine and imprisonment.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
