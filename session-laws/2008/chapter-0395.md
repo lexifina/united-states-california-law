@@ -1,0 +1,5 @@
+# An act to add Section 25611.3 to the Business and Professions Code, relating to alcoholic beverages.
+
+A beer wholesaler may sell or rent exterior signs advertising beer for use at any on-sale or off-sale retail premises. Exterior signs include, but are not limited to, signs, inflatables, and banners used to advertise a beer manufacturer’s product. Exterior signs must be sold or rented at not less than cost, as defined in Section 17026. An exterior sign that is customized for a retailer must be sold, and may not be rented.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIII B of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIII B of the California Constitution.
