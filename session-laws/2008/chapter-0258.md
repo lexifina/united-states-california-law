@@ -1,0 +1,7 @@
+# An act to add Section 1670.7 to the Civil Code, and to add Section 784.8 to the Penal Code, relating to human trafficking.
+
+Any provision of a contract that purports to allow a deduction from a person’s wages for the cost of emigrating and transporting that person to the United Sates is void as against public policy.
+
+When charges alleging multiple violations of Section 236.1 that involve the same victim or victims in multiple territorial jurisdictions are filed in one county pursuant to this section, the court shall hold a hearing to consider whether the matter should proceed in the county of filing, or whether one or more counts should be severed. The district attorney filing the complaint shall present evidence to the court that the district attorney in each county where any of the charges could have been filed has agreed that the matter should proceed in the county of filing. In determining whether all counts in the complaint should be joined in one county for prosecution, the court shall consider the location and complexity of the likely evidence, where the majority of the offenses occurred, the rights of the defendant and the people, and the convenience of, or hardship to, the victim or victims and witnesses.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
