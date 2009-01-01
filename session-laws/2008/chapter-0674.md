@@ -1,0 +1,3 @@
+# An act to add Section 13002.1 to the Vehicle Code, relating to identification cards.
+
+(a)The director shall establish by January 1, 2011, a program that permits the renewal of identification cards by mail or through the department’s Internet Web site.(b)The initial application for the identification card shall be pursuant to Section 13000. The first renewal for a person 62 years of age or older shall be for a 10-year period with a maximum of one renewal by mail or through the department’s Internet Web site. All other renewals shall be for a six-year period with a maximum of two renewals by mail or through the department’s Internet Web site.
