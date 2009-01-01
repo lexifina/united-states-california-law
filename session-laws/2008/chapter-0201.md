@@ -1,0 +1,3 @@
+# An act to add Section 75.24 to the Revenue and Taxation Code, relating to taxation.
+
+(a)Notwithstanding Section 75.22, a property shall be eligible for exemption from the supplemental assessment if the organization claiming the exemption is a qualified organization and meets the qualifications for the exemption established by this part no later than 180 days after the date of the change in ownership or the completion of new construction.(b)For purposes of this section, “qualified organization” means an organization that qualifies as an exempt organization under Section 501(c)(3) of the Internal Revenue Code.
