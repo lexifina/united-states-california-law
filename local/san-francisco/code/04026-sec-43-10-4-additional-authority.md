@@ -1,0 +1,5 @@
+# SEC. 43.10.4. ADDITIONAL AUTHORITY.
+
+This Article is adopted pursuant to Section 1.01 of the Charter of the City, in proceedings had pursuant to this Article, which are a municipal affair, any general laws referred to in this Article are deemed a part of this Article. The provisions of this Article shall not affect or limit any other provisions of law authorizing or providing for the furnishing of public and private capital facilities or services, or the raising of revenue for these purposes. The City and County may use the provisions of this Article instead of or in conjunction with any other method of financing a part or all of the cost of providing the authorized kinds of public and private capital facilities and municipal services.
+
+> (Ord. 216-09, File No. 090938, App. 10/29/2009)
