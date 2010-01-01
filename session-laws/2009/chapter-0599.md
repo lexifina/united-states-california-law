@@ -1,0 +1,7 @@
+# An act to add and repeal Section 21080.23.5 of the Public Resources Code, relating to the environment.
+
+(a)For purposes of Section 21080.23, “pipeline” also means a pipeline located in Fresno, Kern, Kings, or Tulare County, that is used to transport biogas, and meeting the requirements of Section 21080.23 and all local, state, and federal laws.(b)For purposes of this section, “biogas” means natural gas that meets the requirements of Section 2292.5 of Title 13 of the California Code of Regulations and is derived from anaerobic digestion of dairy animal waste.(c)This section shall remain in effect only until January 1, 2013, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2013, deletes or extends that date.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique circumstances concerning dealing with biogas in Fresno, Kern, Kings, and Tulare Counties.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because a local agency or school district has the authority to levy service charges, fees, or assessments sufficient to pay for the program or level of service mandated by this act, within the meaning of Section 17556 of the Government Code.
