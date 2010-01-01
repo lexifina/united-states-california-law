@@ -1,0 +1,3 @@
+# An act to add Section 60422.1 to the Education Code, relating to instructional materials.
+
+Notwithstanding any other provision of law, a local governing board may use funding received pursuant to this chapter to purchase state-adopted instructional materials for kindergarten and grades 1 to 8, inclusive, and state standards-aligned materials for grades 9 to 12, inclusive, in an electronic or hardbound format if it can ensure that each pupil will be provided with a copy of the instructional materials to use at school and at home. However, providing access to the materials at school and at home does not require the local educational agency to purchase two sets of materials.
