@@ -1,0 +1,5 @@
+# An act to amend Section 487h of the Penal Code, relating to theft.
+
+(a)Every person who steals, takes, or carries away cargo of another, if the cargo taken is of a value exceeding nine hundred fifty dollars ($950), except as provided in Sections 487, 487a, and 487d, is guilty of grand theft.(b)For the purposes of this section, “cargo” means any goods, wares, products, or manufactured merchandise that has been loaded into a trailer, railcar, or cargo container, awaiting or in transit.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
