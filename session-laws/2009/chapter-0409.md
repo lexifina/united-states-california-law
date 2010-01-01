@@ -1,0 +1,7 @@
+# An act to amend Section 5028 of, and to add Section 5058.2 to, the Business and Professions Code, relating to accountants.
+
+The board may, in accordance with the intent of this article, make exceptions from continuing education requirements for licensees not engaged in public practice, or for reasons of health, military service, or other good cause; provided, however, that if the licensee returns to the practice of public accounting he or she shall meet such continuing education requirements as the board may determine.
+
+The holder of an inactive license issued by the board pursuant to Section 462, when lawfully using the title “certified public accountant,” the CPA designation, or any other reference that would suggest that the person is licensed by the board on materials such as correspondence, Internet Web sites, business cards, nameplates, or name plaques, shall place the term “inactive” immediately after that designation.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
