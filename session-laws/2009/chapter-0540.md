@@ -1,0 +1,3 @@
+# An act to add Section 4450.5 to the Vehicle Code, relating to vehicles.
+
+(a)On or before January 1, 2012, the director shall develop an Electronic Lien and Title (ELT) Program, in consultation with lienholders, licensed dealers, and other stakeholders, to require that all lienholders’ title information be held in an electronic format, if the department determines that the program is cost effective compared to the current paper title and registration system.(b)The director may establish an auto loan business volume threshold below which a lienholder is not required to participate in the program developed pursuant to subdivision (a).
