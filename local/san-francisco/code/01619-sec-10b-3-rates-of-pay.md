@@ -1,0 +1,9 @@
+# SEC. 10B.3. RATES OF PAY.
+
+For services performed in excess of the basic week, Police Department members shall be compensated on the basis of time and one-half in accordance with the ratio which said excess service bears to the basic week of service and the annual compensation provided therefor in Section A8.451 of the City Charter and applicable memoranda of understanding.
+
+For services performed in excess of the basic work week, Department of Emergency Management personnel shall be compensated on the basis of time and one-half in accordance with the ratio which said excess service bears to the basic week of service and the annual compensation provided therefor in applicable memoranda of understanding.
+
+(Amended by Ord. 571-83, App. 12/2/83; Ord. 158-02, File No. 021082, App. 7/12/2002; Ord. 69-10, File No. 100112, App. 4/8/2010)
+
+---
