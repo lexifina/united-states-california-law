@@ -1,0 +1,15 @@
+# SEC. 6-303. SEWER CONNECTION REQUIRED.
+
+(a) Every building or structure in which plumbing fixtures are installed, and every premises having piping thereon, which conveys sewage or other liquid wastes to an approved point of disposal, shall be connected to the regional sewer system if it is available, except that:
+
+(i) In the R-A, AE-5, and AE-20 zone districts, on a lot at least two net acres in size, and provided the lot, if not served by a community water system, contains one dwelling unit or septic system per 2.0 acres, such connection may be deferred until the use of the land changes either through district amendment or special permit.
+
+(b) The regional sewer system is available, for the purposes of this section, if a sewer main has been constructed and is available for use in any public street, alley or right-of-way within 100 feet for the first unit plus 50 feet for each additional unit, to be measured along such public street, alley or right-of-way from the nearest property line to the sewer main. For the purpose of this section, the number of units computed shall include all units developed on contiguous property held under one ownership.
+
+(c) Notwithstanding any provision to the contrary, buildings or structures, connected to a septic tank or cesspool at the time the regional sewer system becomes available, shall be connected to the regional sewer system within three years after the regional sewer system becomes available or, if the property has previously been subject to an earlier connection date by reason of requirements of a jurisdiction other than the city, then said connection shall be made on or before said earlier date, provided that if the Director determines the continued use of the septic tank or cesspool will create an immediate health menace, the property shall be connected within the time specified by the Director. Buildings or structures not connected as required by this section are public nuisances.
+
+(d) No person shall cause, suffer or permit the disposal of sewage, or other liquid wastes into any drainage system on any lot which is not connected the regional sewer system when such connection is required by this section except for one-or two-family dwellings that have graywater connected to a graywater system in accordance with the requirements set forth in the current edition of the California Plumbing Code as amended and adopted by the City of Fresno.
+
+(e) Cemeteries will not be subject to the requirements of Section 6-303, except that any facilities used for other than cemetery purposes and separate major maintenance facilities fronting a public street shall be required to connect to the city sewer system subject to the availability of sewers as provided in Section 9-502.
+
+(Orig. Ord. 4726; Am. Ord. 5415, 1958; Am. Ord. 5777, 1960; Am. Ord. 6466, 1964; Am. Ord. 6882, 1966; Am. Ord. 6889, 1966; Am. Ord. 82-100, § 1, eff. 10-15-82; Am. Ord. 85-22, § 1, eff. 3-22-85; Am. Ord. 98-97, §§ 4, 5, 1-9-99; Am. Ord. 2010-10, § 1, eff. 5-16-10)
