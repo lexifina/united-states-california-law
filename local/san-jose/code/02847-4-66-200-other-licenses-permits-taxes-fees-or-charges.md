@@ -1,0 +1,5 @@
+# 4.66.200 Other licenses, permits, taxes, fees or charges.
+
+Nothing contained in this Chapter 4.66 shall be deemed to repeal, amend, be in lieu of, replace or in any way affect any requirements for any license or permit required by, under or by virtue of any provision of any other title or chapter of this code or any other ordinance or resolution of the city or of its council, nor be deemed to repeal, amend, be in lieu of, replace or in any way affect any tax, fee or other charge imposed, assessed or required by, under or by virtue of any other title or chapter of this code, including, but not limited to, the business tax imposed by and the requirements set forth in Chapter 4.76, or any other ordinance or resolution of the city or of its council. Any references made or contained in any other title or chapter of this code to any licenses, license taxes, fees or charges, or to any schedule of license fees, shall be deemed to refer to the licenses, license taxes, fees or charges, or schedule of license fees, provided for in other titles or chapters of this code.
+
+(Measure U (Ord. 2010.2), adopted by electorate, 11-2-10)
