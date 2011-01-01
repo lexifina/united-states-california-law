@@ -1,0 +1,5 @@
+# An act to add Section 41344.6 to the Education Code, and to repeal Section 11 of Chapter 53 of the Statutes of 2004, relating to education finance.
+
+(a)Notwithstanding Sections 17456, 17457, 17462, and 17463, or any other law, from June 1, 2004, to June 30, 2015, inclusive, the Vallejo City Unified School District may sell property owned by the district and use the proceeds from the sale to reduce or retire the emergency loan provided in Section 9 of Chapter 53 of the Statutes of 2004. The sale only of property pursuant to this subdivision is not subject to Section 17459 or 17464.(b)Notwithstanding any other provision of law, from June 1, 2004, to June 30, 2015, inclusive, the Vallejo City Unified School District is not eligible for hardship assistance pursuant to Article 8 (commencing with Section 17075.10) of Chapter 12.5 of Part 10 of Division 1 of Title 1.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique fiscal circumstances of the Vallejo City Unified School District.
