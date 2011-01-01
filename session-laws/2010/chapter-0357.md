@@ -1,0 +1,5 @@
+# An act to amend Section 67951 of the Government Code, relating to transportation.
+
+The agency shall be composed of four members appointed by the county board of supervisors and two members appointed by the city council of each incorporated city in that portion of the county described in Section 67950, unless there is only one incorporated city, in which case that city shall have three appointed members. The appointing authority, for each regular member it appoints, may appoint an alternate member to serve in place of the regular member when the regular member is absent or disqualified from participating in a meeting of the agency.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district are the result of a program for which legislative authority was requested by that local agency or school district, within the meaning of Section 17556 of the Government Code and Section 6 of Article XIIIB of the California Constitution.
