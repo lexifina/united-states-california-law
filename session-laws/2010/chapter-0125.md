@@ -1,0 +1,5 @@
+# An act to amend Section 153 of, and to add Section 153.5 to, the Water Code, relating to the California Water Commission.
+
+(a)The terms of the members of the California Water Commission in office as of January 1, 1958, shall expire as follows:(1)One member on January 15, 1958.(2)Two members on January 15, 1959.(3)Two members on January 15, 1960.(4)Two members on January 15, 1961.(b)The terms of the two additional members of the commission provided for by Chapter 2112 of the Statutes of 1959 shall expire as follows:(1)One member on January 15, 1962.(2)One member on January 15, 1963.(c)The terms of the successors to the members shall be for four years.
+
+(a)Notwithstanding Sections 153 and 154, the term of any member of the California Water Commission, whose appointment has been confirmed by the Senate and who is serving a term that is unexpired as of January 1, 2011, shall expire on May 14, 2014.(b)Commencing May 14, 2014, members shall be appointed to the unexpired terms succeeding to the terms specified in Section 153.
