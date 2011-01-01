@@ -1,0 +1,5 @@
+# An act to add Section 400.1 to the Family Code, relating to marriage and declaring the urgency thereof, to take effect immediately.
+
+In addition to the persons specified in Section 400, marriage may also be solemnized by a mayor of a city elected in accordance with Article 3 (commencing with Section 34900) of Chapter 4 of Part 1 of Division 2 of Title 4 of the Government Code, while that person holds office. The mayor shall obtain and review from the county clerk all available instructions for marriage solemnization before the mayor first solemnizes a marriage.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to relieve the workloads of county clerks who currently deputize mayors as deputy commissioners of civil marriage prior to the solemnization of a marriage, and to provide citizens with more options as they choose their wedding officiants, it is necessary that this act take effect immediately.
