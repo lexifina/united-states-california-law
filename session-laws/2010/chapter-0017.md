@@ -1,0 +1,5 @@
+# An act relating to pest control, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+The Department of Food and Agriculture is authorized to spend any funds collected pursuant to, and for the purposes described in, Article 2 (commencing with Section 5911) of Chapter 9 of Part 1 of Division 4 of the Food and Agricultural Code through June 30, 2010.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order for the California Citrus Pest and Disease Prevention Committee and the Department of Food and Agriculture to fulfill their statutory obligations to develop and implement a workplan to deal with the introduction of Asian citrus psyllids, a tiny insect that often carries citrus green disease, a pathogen that has destroyed groves in Florida and wiped out much of the citrus industries in China, India, Saudi Arabia, Egypt, and Brazil, at the earliest possible time, it is necessary for this act to take effect immediately.
