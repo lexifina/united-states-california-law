@@ -1,0 +1,3 @@
+# An act to add Section 8484.1 to the Education Code, relating to the After School Education and Safety Program.
+
+To the extent consistent with federal and state privacy laws, local educational agency grantees funded pursuant to this article and Article 22.6 (commencing with Section 8484.7) may submit the following pupil data to an operator of an after school program with which the local educational agency has a contract:(a)Schoolday attendance data.(b)Standardized Testing and Reporting (STAR) Program test scores, and scores on individual California Standards Tests.(c)High school exit examination scores.(d)English language development test placement or reclassification scores.(e)California Healthy Kids Survey results in aggregate form.
