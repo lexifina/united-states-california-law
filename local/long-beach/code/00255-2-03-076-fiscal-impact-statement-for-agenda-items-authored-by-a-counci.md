@@ -1,0 +1,3 @@
+# 2.03.076 Fiscal impact statement for agenda items authored by a Councilmember.
+
+Any agenda item authored and submitted by any Councilmember shall state the fiscal impacts of the requested action. The item shall contain a fiscal impact statement prepared by such Councilmember, indicating whether approval of the requested action is anticipated to have a significant fiscal impact, no significant fiscal impact, or no fiscal impact. For fiscal impacts of a determinate nature, the fiscal impact statement shall include such Councilmember’s estimate of increases or decreases in City expenditures or revenues that would result if the requested action was to be approved by the City Council. (ORD-11-0006, § 1, 2-15-2011)
