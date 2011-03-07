@@ -1,0 +1,69 @@
+# SEC. 3-346. INTERNAL REVENUE CODE SECTION 415 ELECTION.
+
+(a) Notwithstanding any other provision of this Code, the retirement rights conferred upon any member of the First Tier and Second Tier of the City of Fresno Fire and Police Retirement System shall be subject to, and such a person shall not have any retirement right or benefit which exceeds, and no retirement right or benefit shall accrue to or vest in such a person which exceeds, the limitations upon public retirement systems contained in Section 415 of the Internal Revenue Code to the extent necessary to preserve the tax-qualified status of the system. Amendments to this Section 3-346 by Ordinance No. 2011-1 shall be effective for retirements on or after January 1, 2008.
+
+(b) Notwithstanding subsection (a), the city, pursuant to Internal Revenue Code Section-415(b)(10)(C), hereby makes the election set forth in that section.
+
+(c) Participation in Other Qualified Plans: Aggregation of Limits. The 415(b) limit with respect to any member who at any time has been a member in any other defined benefit plan as defined in Section 414(j) of the Internal Revenue Code maintained by the member's employer in this plan shall apply as if the total benefits payable under all such defined benefit plans in which the member has been a member were payable from one (1) plan.
+
+(d) Basic 415(b) Limitation.
+
+(1) Before January 1, 1995, a member may not receive an annual benefit that exceeds the limits specified in Section 415(b) of the Internal Revenue Code, subject to the applicable adjustments in that section. On and after January 1, 1995, a member may not receive an annual benefit that exceeds the dollar amount specified in Section 415(b)(1)(A) of the Internal Revenue Code, subject to the applicable adjustments in Section 415(b) of the Internal Revenue Code and subject to any additional limits that may be specified in the retirement system. In no event shall a member's benefit payable under the plan in any limitation year be greater than the limit applicable at the annuity starting date, as increased in subsequent years pursuant to Section 415(d) of the Internal Revenue Code and the regulations thereunder.
+
+(2) For purposes of Section 415(b) of the Internal Revenue Code, the "annual benefit" means a benefit payable annually in the form of a straight life annuity (with no ancillary benefits) without regard to the benefit attributable to after-tax employee contributions (except pursuant to Section 415(n) of the Internal Revenue Code) and to rollover contributions (as defined in Section 415(b)(2)(A) of the Internal Revenue Code). The "benefit attributable" shall be determined in accordance with Treasury Regulations.
+
+(e) Adjustments to Basic 415(b) Limitation for Form of Benefit. If the benefit under the plan is other than the form specified in subsection (e)(2), then the benefit shall be adjusted so that it is the equivalent of the annual benefit, using factors prescribed in Treasury Regulations.
+
+(1) If the form of benefit without regard to the automatic benefit increase feature is not a straight life annuity or a qualified joint and survivor annuity, then the preceding sentence is applied by either reducing the Section 415(b) of the Internal Revenue Code
+limit applicable at the annuity starting date under (4) or adjusting the form of benefit to an actuarially equivalent amount (determined using the assumptions specified in Treasury Regulation Section 1.415(b)-1(c)(2)(ii)) that takes into account the additional benefits under the form of benefit under (2) and (3) as follows:
+
+(2) For a benefit paid in a form to which Section 417(e)(3) of the Internal Revenue Code does not apply (a monthly benefit), the actuarially equivalent straight life annuity benefit that is the greater of:
+
+(A) The annual amount of the straight life annuity (if any) payable to the member under the plan commencing at the same annuity starting date as the form of benefit to the member, or
+
+(B) The annual amount of the straight life annuity commencing at the same annuity starting date that has the same actuarial present value as the form of benefit payable to the member, computed using a 5% interest assumption (or the applicable statutory interest assumption) and (i) for limitation years prior to January 1, 2009, the applicable mortality tables described in Treasury Regulation Section 1.417(e)-1(d)(2) (Revenue Ruling 2001-62 or any subsequent Revenue Ruling modifying the applicable provisions of Revenue Rulings 2001-62), and (ii) for limitation years after December 31, 2008, the applicable mortality tables described in Section 417(e)(3)(B) of the Internal Revenue Code (Notice 2008-85 or any subsequent Internal Revenue Service guidance implementing Section 417(e)(3)(B) of the Internal Revenue Code); or
+
+(3) For a benefit paid in a form to which Section 417(e)(3) of the Internal Revenue Code applies (a lump sum benefit), the actuarially equivalent straight life annuity benefit that is the greatest of:
+
+(A) The annual amount of the straight life annuity commencing at the annuity starting date that has the same actuarial present value as the particular form of benefit payable, computed using the interest rate and mortality table, or tabular factor, specified in the plan for actuarial experience;
+
+(B) The annual amount of the straight life annuity commencing at the annuity starting date that has the same actuarial present value as the particular form of benefit payable, computed using a 5.5 percent interest assumption (or the applicable statutory interest assumption) and (i) for limitation years prior to January 1, 2009, the applicable mortality table for the distribution under Treasury Regulation Section 1.417(e)-1(d)(2) (the mortality table specified in Revenue Ruling 2001-62 or any subsequent Revenue Ruling modifying the applicable provisions of Revenue Ruling 2001-62), and (ii) for limitation years after December 31, 2008, the applicable mortality tables described in Section 417(e)(3)(B) of the Internal Revenue Code (Notice 2008-85 or any subsequent Internal Revenue Service guidance implementing Section 417(e)(3)(B) of the Internal Revenue Code); or
+(C) The annual amount of the straight life annuity commencing at the annuity starting date that has the same actuarial present value as the particular form of benefit payable (computed using the applicable interest rate for the distribution under Treasury Regulation Section 1.417(e)-1(d)(3) (the 30-year Treasury rate (using the rate in effect for the month immediately prior to the first day of the plan year with a one-year stabilization period)) and (i) for limitation years prior to January 1, 2009, the applicable mortality rate for the distribution under Treasury Regulation Section 1.417(e)-1(d)(2) (the mortality table specified in Revenue Ruling 2001-62 or any subsequent Revenue Ruling modifying the applicable provisions of Revenue Ruling 2001 62), and (ii) for limitation years after December 31, 2008, the applicable mortality tables described in Section 417(e)(3)(B) of the Internal Revenue Code (Notice 2008-85 or any subsequent Internal Revenue Service guidance implementing Section 417(e)(3)(B) of the Internal Revenue Code), divided by 1.05.
+
+(4) The actuary may adjust the 415(b) limit at the annuity starting date in accordance with the above.
+
+(f) Benefits For Which No Adjustment of 415(b) Limit is Required. For purposes of this Section, the following benefits shall not be taken into account in adjusting these limits:
+
+(1) Any ancillary benefit which is not directly related to retirement income benefits;
+
+(2) That portion of any joint and survivor annuity that constitutes a qualified joint and survivor annuity;
+
+(3) Any other benefit not required under Section 415(b)(2) of the Internal Revenue Code and Treasury Regulations thereunder to be taken into account for purposes of the limitation of Section 415(b)(1) of the Internal Revenue Code.
+
+(g) Other Adjustments in 415(b) Limitation.
+
+(1) In the event the member's retirement benefits become payable before age sixty-two (62), the limit prescribed by this Section shall be reduced in accordance with Treasury Regulations pursuant to the provisions of Section 415(b) of the Internal Revenue Code, so that such limit (as so reduced) equals an annual straight life benefit (when such retirement income benefit begins) which is equivalent to a one hundred sixty thousand dollar ($160,000) (as adjusted) annual benefit beginning at age sixty-two (62).
+
+(2) In the event the member's benefit is based on at least fifteen (15) years of service as a full-time employee of any police or fire department or on fifteen (15) years of military service, the adjustments provided for in (1) above shall not apply.
+
+(3) The reductions provided for in (1) above shall not be applicable to pre-retirement disability benefits or pre-retirement death benefits.
+
+(h) Less than Ten (10) Years of Service Adjustment for 415(b) Limitations. The maximum retirement benefits payable to any member who has completed less than ten (10) years of Service or City Service (as defined in Article 5) in all plans of the City shall be the amount
+determined under subsection (d) multiplied by a fraction, the numerator of which is the number of the member's years of service and the denominator of which is ten (10). The reduction provided by this subsection cannot reduce the maximum benefit below 10%. The reduction provided for in this subsection shall not be applicable to pre-retirement disability benefits or pre-retirement death benefits.
+
+(i) Ten Thousand Dollar ($10,000) Limit. Notwithstanding the foregoing, the retirement benefit payable with respect to a member shall be deemed not to exceed the 415 limit if the benefits payable, with respect to such member under this plan and under all other qualified defined benefit pension plans to which the member's employer contributes, do not exceed ten thousand dollars ($10,000) for the applicable limitation year and for any prior limitation year and the employer has not any time maintained a qualified defined contribution plan in which the member participated.
+
+(j) Effect of COLA on 415(b) Testing. Effective on and after January 1, 2008, for purposes of applying the limits under Section 415(b) of the Internal Revenue Code (the "Limit") to a member, the following shall apply:
+
+(1) a member's applicable Limit shall be applied to the member's annual benefit in the member's first limitation year without regard to any cost of living adjustments under Section 3-553;
+
+(2) to the extent that the member's annual benefit equals or exceeds the Limit, the member shall no longer be eligible for cost of living increases until such time as the benefit plus the accumulated increases are less than the Limit; and
+
+(3) thereafter, in any subsequent limitation year, a member's annual benefit, including any cost of living increases under this Article and Article 4, shall be tested under the then applicable benefit Limit including any adjustment to the Section 415(b)(1)(A) of the Internal Revenue Code dollar limit under Section 415(d) of the Internal Revenue Code, and the regulations thereunder.
+
+(k) Section 415(c) limitations on contributions and other additions. After-tax member contributions or other annual additions with respect to a member may not exceed the lesser of $40,000 (as adjusted pursuant to Section 415(d) of the Internal Revenue Code) or 100% of the member's compensation. Annual additions are defined to mean the sum (for any year) of employer contributions to a defined contribution plan, member contributions (determined without regard to picked-up employee contributions that are paid to a defined benefit plan), and forfeitures credited to a member's individual account. "Compensation" for purposes of this Section, subject to annual limits under Section 401(a)(17) of the Internal Revenue Code, shall be as defined under Treasury Regulation Section 1.415(c)-2(d)(4) and shall exclude member contributions that are picked up by the employer under Internal Revenue Code Section 414(h). Amounts described in Treasury Regulation Section 1.415(c)-2(e)(3)(iii) are included in compensation if paid within the limitations prescribed under Treasury Regulation Section 1.415(c)-2(e)(3)(i)(A) and (B).
+(l) Redeposit of Withdrawn Contributions. Any redeposit of withdrawn contributions (including interest thereon) to the retirement system with respect to an amount previously refunded upon a forfeiture of service credit under the retirement system or another governmental plan maintained by the retirement system shall not be taken into account for purposes of Section 415 of the Internal Revenue Code, in accordance with applicable Treasury Regulations.
+
+(m) Reduction of Benefits Priority. Reduction of benefits and/or contributions to all plans, where required, shall be accomplished by first reducing the member's benefit under any defined benefit plans in which the member participated, such reduction to be made first with respect to the plan in which the member most recently accrued benefits and thereafter in such priority as shall be determined by the plan and the plan administrator of such other plans, and next, by reducing or allocating excess forfeitures for defined contribution plans in which the member participated, such reduction to be made first with respect to the plan in which the member most recently accrued benefits and thereafter in such priority as shall be established by the plan and the plan administrator for such other plans provided, however, that necessary reductions may be made in a different manner and priority pursuant to the agreement of the plan and the plan administrator of all other plans covering such member.
+
+(Added Ord. 91-58, § 1, eff. 6-29-91; Am. Ord. 2011-1, § 9, eff. 3-7-11).
