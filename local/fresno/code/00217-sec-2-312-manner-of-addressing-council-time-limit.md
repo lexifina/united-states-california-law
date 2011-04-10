@@ -1,0 +1,5 @@
+# SEC. 2-312. MANNER OF ADDRESSING COUNCIL—TIME LIMIT.
+
+Each person addressing the Council shall step up to the microphone. A person addressing the Council will be asked, but not required, to give his or her name and address in an audible tone of voice for the city’s records. Unless further time is granted by the Council, speakers will be limited to three minutes. All remarks shall be addressed to the Council as a body and not to any member thereof. Consistent with the American with Disabilities Act, alternative methods of addressing the Council shall be allowed for persons with disabilities. No person, other than the Council and the person having the floor, shall be permitted to enter into any discussion, either directly or through a member of the Council, without the permission of the presiding officer. No question shall be asked a Councilmember except through the presiding officer.
+
+(Added Ord. 6033, 1961; Am. Ord. 73-132, § 1, eff. 10-7-73; Am. Ord. 96-67, § 1, eff. 11-22-96; Am. Ord. 2007-55, § 4, eff. 9-4-07; Am. Ord. 2011-6, § 3, eff. 4-10-11).
