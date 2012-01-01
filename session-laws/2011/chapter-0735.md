@@ -1,0 +1,5 @@
+# An act to add Section 10752.7 to the Revenue and Taxation Code, relating to taxation.
+
+Designated vehicle license fee revenues shall not, for purposes of an ordinance of the County of Nevada that requires that any revenues derived under this part be expended for any specified purpose, be deemed vehicle license fee revenues as defined in subdivision (a) of Section 15 of Article XI of the California Constitution or this part. For purposes of this section, “designated vehicle license fee revenues” means vehicle license revenues that are collected under this part and are required by this part to be deposited into the Local Law Enforcement Services Account in the Local Revenue Fund 2011.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique circumstances relating to a local ordinance governing the expenditure of Vehicle License Fee funds received by Nevada County.
