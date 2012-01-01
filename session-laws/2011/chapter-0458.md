@@ -1,0 +1,5 @@
+# An act to add and repeal Section 66025.9 of the Education Code, relating to postsecondary education.
+
+(a)The California State University and each community college district shall, and the University of California is requested to, with respect to each campus in their respective jurisdictions that administers a priority enrollment system, grant priority in that system for registration for enrollment to a foster youth or former foster youth.(b)For purposes of this section, “foster youth” means a person who is currently in foster care, and “former foster youth” means a person who is an emancipated foster youth and who is up to 24 years of age.(c)This section shall remain in effect only until January 1, 2017, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2017, deletes or extends that date.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
