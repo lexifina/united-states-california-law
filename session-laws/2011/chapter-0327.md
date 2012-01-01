@@ -1,0 +1,7 @@
+# An act to add and repeal Chapter 3.7 (commencing with Section 7291) of Part 1.7 of Division 2 of the Revenue and Taxation Code, relating to taxation.
+
+Notwithstanding any other law, the County of Alameda may impose a transactions and use tax for the support of countywide transportation programs at a rate of no more than 0.5 percent that would, in combination with all taxes imposed in accordance with Part 1.6 (commencing with Section 7251), exceed the limit established in Section 7251.1, if all of the following requirements are met:(a)The County of Alameda adopts an ordinance proposing the transactions and use tax by any applicable voting approval requirement.(b)The ordinance proposing the transactions and use tax is submitted to the electorate on the November 6, 2012, general election ballot and is approved by the voters voting on the ordinance in accordance with Article XIIIC of the California Constitution.(c)The transactions and use tax conforms to the Transactions and Use Tax Law, Part 1.6 (commencing with Section 7251), other than Section 7251.1.
+
+If the ordinance proposing the transactions and use tax is not approved as required by subdivision (b) of Section 7291, this chapter shall be repealed as of January 1, 2014.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique fiscal pressures experienced in the County of Alameda in providing essential transportation programs.
