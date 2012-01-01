@@ -1,0 +1,3 @@
+# An act to add Section 99155 to the Education Code, relating to postsecondary education.
+
+(a)A test sponsor shall provide alternative methods to verify the identity of those test subjects who are unable to provide the required identification for purposes of admitting a test subject to take a standardized test administered by the sponsor.(b)A test sponsor shall clearly post on the test sponsor’s Internet Web site contact information for test subjects who are unable to provide the required identification and who need further assistance.(c)Test sponsors may require test subjects to obtain approval from the test sponsor in advance of the test registration deadline in order to be admitted to the test with an alternative form of identification.
