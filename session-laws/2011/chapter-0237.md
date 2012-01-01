@@ -1,0 +1,3 @@
+# An act to amend Section 15286 of the Education Code, relating to school facilities.
+
+Consistent with the provisions contained in subparagraphs (C) and (D) of paragraph (3) of subdivision (b) of Section 1 of Article XIIIA of the California Constitution, the required annual, independent financial and performance audits for the preceding fiscal year shall be submitted to the citizens’ oversight committee established pursuant to Section 15278 by March 31 of each year. These audits shall be conducted in accordance with the Government Auditing Standards issued by the Comptroller General of the United States for financial and performance audits.
