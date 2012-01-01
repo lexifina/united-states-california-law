@@ -1,0 +1,7 @@
+# An act to amend Section 26802.5 of the Government Code, relating to local government officials, and declaring the urgency thereof, to take effect immediately.
+
+In the Counties of El Dorado, Imperial, Kings, Lake, Marin, Merced, Monterey, Napa, Riverside, San Joaquin, Solano, and Tulare, a registrar of voters may be appointed by the board of supervisors in the same manner as other county officers are appointed. In those counties, the county clerk is not ex officio registrar of voters, and the registrar of voters shall discharge all duties vested by law in the county elections official that relate to and are a part of the election procedure.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique circumstances of Imperial County. The facts constituting the special circumstances include the need to reorganize the structure and duties of county officers to reduce costs and increase productivity within the county government.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to fill a vacancy of an important government position in a timely, cost-effective manner, it is necessary for this bill to take effect immediately.
