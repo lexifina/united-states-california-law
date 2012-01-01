@@ -1,0 +1,11 @@
+# An act to amend Section 23701i of, and to add Sections 17131.7 and 17201.1 to, the Revenue and Taxation Code, and to add Section 938.4 to the Unemployment Insurance Code, relating to taxation, to take effect immediately, tax levy.
+
+(a)Section 105(b) of the Internal Revenue Code, relating to amounts expended for medical care, as amended by Section 1004(d)(1) of the Health Care and Education Reconciliation Act of 2010 (Public Law 111-152), shall apply, except as otherwise provided.(b)This section shall apply in the same manner and to the same periods as the federal amendments referred to in subdivision (a) apply for federal purposes, except as otherwise provided.
+
+(a)Section 162(l)(1) of the Internal Revenue Code, relating to allowance of deduction, as amended by Section 1004(d)(2) of the Health Care and Education Reconciliation Act of 2010 (Public Law 111-152), shall apply, except as otherwise provided.(b)Section 162(l)(2)(B) of the Internal Revenue Code, relating to other coverage, as amended by Section 1004(d)(3) of the Health Care and Education Reconciliation Act of 2010 (Public Law 111-152), shall apply, except as otherwise provided.(c)This section shall apply in the same manner and to the same periods as the federal amendments referred to in subdivision (a) or subdivision (b), respectively, apply for federal purposes, except as otherwise provided.
+
+(a)A voluntary employees’ beneficiary association described in Section 501(c)(9) of the Internal Revenue Code, as amended by Section 1004(d)(4) of the Health Care and Education Reconciliation Act of 2010 (Public Law 111-152).(b)The amendments made to this section by the act adding this subdivision shall apply in the same manner and to the same periods as the federal amendments referred to in subdivision (a) apply for federal purposes.
+
+“Wages” does not include any payment made, or benefit furnished to, or for the benefit of, an employee under Section 105(b) of the Internal Revenue Code, relating to amounts expended for medical care, as amended by Section 1004(d)(1) of the Health Care and Education Reconciliation Act of 2010 (Public Law 111-152).
+
+This act provides for a tax levy within the meaning of Article IV of the Constitution and shall go into immediate effect.
