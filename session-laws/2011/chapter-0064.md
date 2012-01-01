@@ -1,0 +1,5 @@
+# An act to amend and repeal Section 116.221 of, and to add and repeal Section 116.224 of, the Code of Civil Procedure, relating to small claims court.
+
+In addition to the jurisdiction conferred by Section 116.220, the small claims court has jurisdiction in an action brought by a natural person, if the amount of the demand does not exceed ten thousand dollars ($10,000), except for actions specified in Section 116.224, or otherwise prohibited by subdivision (c) of Section 116.220 or subdivision (a) of Section 116.231.
+
+(a)Notwithstanding Section 116.221, the small claims court has jurisdiction in an action brought by a natural person for damages for bodily injuries resulting from an automobile accident if the amount of the demand does not exceed seven thousand five hundred dollars ($7,500).(b)This section shall apply only if a defendant is covered by an automobile insurance policy that includes a duty to defend.(c)This section shall remain in effect only until January 1, 2015, and as of that date is repealed, unless a later enacted statute, that is enacted before January 1, 2015, deletes or extends that date.
