@@ -1,0 +1,7 @@
+# An act to add Section 67051 to the Government Code, relating to the Tahoe Regional Planning Agency.
+
+(a)Each California member of the Tahoe Regional Planning Agency who represents the state in matters officially coming before the agency shall comply with the requirements of the Political Reform Act of 1974 (Title 9 (commencing with Section 81000)) and shall file with the Fair Political Practices Commission a statement of economic interests.(b)A court shall not invalidate, and the commission shall not seek to invalidate, an action of the Tahoe Regional Planning Agency as a remedy for a violation of the requirements of this chapter by a California member of the agency, as specified in subdivision (a).
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
+
+The Legislature finds and declares that this bill furthers the purposes of the Political Reform Act of 1974 within the meaning of subdivision (a) of Section 81012 of the Government Code.
