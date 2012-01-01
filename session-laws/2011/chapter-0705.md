@@ -1,0 +1,3 @@
+# An act to add Section 69616 to the Government Code, relating to judges.
+
+(a)The Legislature hereby ratifies the authority of the Judicial Council to convert 10 subordinate judicial officer positions to judgeships in the 2011–12 fiscal year where the conversion will result in a judge being assigned to a family law or juvenile law assignment previously presided over by a subordinate judicial officer, pursuant to subparagraph (C) of paragraph (1) of subdivision (c) of Section 69615.(b)The action described in subdivision (a) shall be in addition to any action that may be taken pursuant to the authority described in subparagraph (B) of paragraph (1) of subdivision (c) of Section 69615 to convert up to 16 subordinate judicial officer positions to judgeships.
