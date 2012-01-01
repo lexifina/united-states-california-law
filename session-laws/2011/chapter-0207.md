@@ -1,0 +1,5 @@
+# An act to amend Section 162 of, and to add Section 162.1 to, the Revenue and Taxation Code, relating to taxation.
+
+The assessor, tax collector, and auditor shall, except where specifically prohibited by law, charge and collect a fee of one dollar ($1) for preparing each of the following documents:(a)A certified copy of a redemption certificate.(b)A certified copy of an installment redemption receipt.(c)A certified copy of an assessment as entered on the assessment roll.The fee for providing a copy of a record or document by photographic process shall be the actual cost thereof plus the sum of one dollar ($1). The fee shall be placed in the county general fund.
+
+(a)The assessor, tax collector, or auditor shall charge and collect a fee to cover the actual and reasonable costs incurred by the assessor, tax collector, or auditor to prepare a certificate of payment showing taxes paid.(b)The amount of the fee shall be established by the board of supervisors of the county and shall be subject to the requirements of Chapter 12.5 (commencing with Section 54985) of Part 1 of Division 2 of Title 5 of the Government Code.
