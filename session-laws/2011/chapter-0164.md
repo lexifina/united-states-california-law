@@ -1,0 +1,5 @@
+# An act to amend Section 11 of Chapter 14 of the Statutes of 2003, relating to education finance.
+
+(a)Notwithstanding Sections 17456, 17457, 17462, and 17463 of the Education Code, or any other law, from January 1, 2012, to June 30, 2016, inclusive, the Oakland Unified School District may sell property owned by the district and use the proceeds from the sale to reduce or retire the emergency loan provided in Section 9 of this act. The sale only of property pursuant to this subdivision is not subject to Section 17388, 17459, or 17464 of the Education Code.(b)Notwithstanding any other law, from January 1, 2012, to June 30, 2016, inclusive, the Oakland Unified School District is not eligible for financial hardship assistance pursuant to Article 8 (commencing with Section 17075.10) of Chapter 12.5 of Part 10 of the Education Code.
+
+The Legislature finds and declares that, due to the unique circumstances relating to the fiscal emergency in the Oakland Unified School District, a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution, and the enactment of this special statute is therefore necessary.
