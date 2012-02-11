@@ -1,0 +1,7 @@
+# SEC. 16.902. ADMINISTRATION BY THE SAN FRANCISCO HEALTH SERVICE SYSTEM.
+
+The cafeteria plan established pursuant to this Article may be administered by the San Francisco Health Service System which may prescribe such forms, and adopt such rules and regulations as are necessary to carry out the purposes of the plan. The San Francisco Health Service System shall also have the authority to amend the plan to ensure compliance with applicable laws and regulations, to reflect changes in benefit offerings by the City and County of San Francisco or Participating Employers, and to make modifications for the reasonable administration of the plan. The San Francisco Health Service System may contract with a financially responsible independent contractor to administer and coordinate the plan.
+
+(Added by Ord. 175-88, App. 4/28/88; amended by Ord. 370-88, App. 8/10/88; Ord. 105-00, File No. 000536, App. 5/26/2000; Ord. 3-12, File No. 111246, App. 1/12/2012, Eff. 2/11/2012)
+
+---
