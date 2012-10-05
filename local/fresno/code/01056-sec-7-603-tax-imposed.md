@@ -1,0 +1,6 @@
+# SEC. 7-603. TAX IMPOSED.
+
+(a) Transient Occupancy Tax. For the privilege of occupancy in any hotel, each transient is subject to and shall pay a tax to be known as the "Transient Occupancy Tax" ("TOT") in the amount designated in the Master Fee Resolution. Said tax constitutes a debt owed by the transient to the city which is extinguished only by payment to the operator or to the city. The transient shall pay the tax to the operator of the hotel at the time the rent is paid. If the rent is paid in installments, a proportionate share of the tax shall be paid with each installment. Any unpaid tax shall be due upon the transient's ceasing to occupy space in the hotel. If for any reason the tax due is not paid to the operator of the hotel, the Tax Administrator may require that such tax shall be paid directly to him.
+(b) Tourism Business Improvement District. The provisions of this ordinance, as applicable, shall also apply to the collection of a duly authorized "Tourism Business Improvement District" ("TBID") assessment. All references to "tax" in this ordinance shall apply also to collection of the TBID assessment.
+
+(Rep. and Added Ord. 6457, 1964, based on former Secs. 4-602, 4-603; Am. Ord. 67-42, 1967; Am. Ord. 73-74, § 1, eff. 7-1-73; Am. Ord. 82-127, § 1, eff. 12-24-82; Am. Ord. 2012-17, § 1, eff. 10-5-12).
