@@ -182,13 +182,13 @@ If a local government divests itself of ownership of land without water rights a
 
 (f)Any taxable interest of any character, other than a lease for agricultural purposes and an interest of a local government, in any land owned by a local government that is subject to taxation pursuant to Section 11(a) of this Article shall be taxed in the same manner as other taxable interests. The aggregate value of all the interests subject to taxation pursuant to Section 11(a), however, shall not exceed the value of all interests in the land less the taxable value of the interest of any local government ascertained as provided in Sections 11(a) to 11(e), inclusive, of this Article.
 
-(g)Any assessment made pursuant to Sections 11(a) to 11(d), inclusive, of this Article shall be subject to review, equalization, and adjustment by the State Board of Equalization, but an adjustment shall conform to the provisions of these Sections.
+(g)Any assessment made pursuant to Section 11(a) to 11(d), inclusive, of this Article shall be subject to review, equalization, and adjustment by the State Board of Equalization, but an adjustment shall conform to the provisions of these Sections.
 
 *(Sec. 11 added Nov. 5, 1974, by Prop. 8. Res.Ch. 70, 1974.)*
 
 ## SEC. 12.
 
-(a)Except as provided in subdivision (b), taxes on personal property, possessory interests in land, and taxable improvements located on land exempt from taxation which are not a lien upon land sufficient in value to secure their payment shall be levied at the rates for the preceding tax year upon property of the same kind where the taxes were a lien upon land sufficient in value to secure their payment.
+(a)Except as provided in subdivision (b), taxes on personal property, possessory interest in land, and taxable improvements located on land exempt from taxation which are not a lien upon land sufficient in value to secure their payment shall be levied at the rates for the preceding tax year upon property of the same kind where the taxes were a lien upon land sufficient in value to secure their payment.
 
 (b)In any year in which the assessment ratio is changed, the Legislature shall adjust the rate described in subdivision (a) to maintain equality between property on the secured and unsecured rolls.
 
