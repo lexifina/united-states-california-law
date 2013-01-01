@@ -1,0 +1,3 @@
+# An act to amend Section 13302 of the Penal Code, relating to criminal history records.
+
+An employee of the local criminal justice agency who knowingly furnishes a record or information obtained from a record to a person who is not authorized by law to receive the record or information is guilty of a misdemeanor. Nothing in this section shall prohibit a public prosecutor from accessing and obtaining information from the public prosecutor’s case management database to respond to a request for publicly disclosable information pursuant to the California Public Records Act (Chapter 3.5 (commencing with Section 6250) of Division 7 of Title 1 of the Government Code).
