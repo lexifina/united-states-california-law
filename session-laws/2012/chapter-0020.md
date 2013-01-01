@@ -1,0 +1,7 @@
+# An act relating to the payment of claims against the state, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+The sum of one million three hundred thousand dollars ($1,300,000) is hereby appropriated from the General Fund to the Department of Justice to pay the settlements and accumulated interest in Darling v. Douglas, United States District Court, Northern District of California, Case No. 4:09-cv-03798-SBA. Any funds appropriated in excess of the amount required for the payment of this claim shall revert to the General Fund.
+
+The sum of one million three hundred thousand dollars ($1,300,000) is hereby appropriated from the Federal Trust Fund to the Department of Justice to pay the settlements and accumulated interest in Darling v. Douglas, United States District Court, Northern District of California, Case No. 4:09-cv-03798-SBA. Any funds appropriated in excess of the amount required for the payment of this claim shall revert to the Federal Trust Fund.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to pay claims against the state and end hardship to claimants as quickly as possible, it is necessary that this bill go into immediate effect.
