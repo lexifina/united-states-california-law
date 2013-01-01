@@ -1,0 +1,5 @@
+# An act to amend Sections 7011.4 and 7106.5 of the Business and Professions Code, relating to professions and vocations.
+
+(a)Notwithstanding Section 7011, there is in the Contractors’ State License Board, a separate enforcement division which shall rigorously enforce this chapter prohibiting all forms of unlicensed activity.(b)Persons employed as enforcement representatives in this division and designated by the Director of Consumer Affairs are not peace officers and are not entitled to safety member retirement benefits. They do not have the power of arrest. However, they may issue a written notice to appear in court pursuant to Chapter 5c (commencing with Section 853.5) of Title 3 of Part 2 of the Penal Code.
+
+The expiration, cancellation, forfeiture, revocation, or suspension of a license by operation of law or by order or decision of the registrar or a court of law, or the voluntary surrender of a license by a licensee, shall not deprive the registrar of jurisdiction to proceed with any investigation of or action or disciplinary proceeding against the license, or to render a decision suspending or revoking the license.
