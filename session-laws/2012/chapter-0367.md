@@ -1,0 +1,5 @@
+# An act to amend Sections 25504.5 and 25511 of the Business and Professions Code, relating to alcoholic beverages.
+
+The provisions of Sections 25500 to 25503, inclusive, and of Section 25600 do not apply to the occasional inspection and cleaning by manufacturers and wholesalers of taps and tapping equipment installed in retail on-sale premises.
+
+Notwithstanding any other provision of this division, a manufacturer or wholesaler, or any officer, director, or agent of any of those persons may furnish, give, rent, lend, or sell, directly or indirectly, any equipment, fixtures, or supplies, other than alcoholic beverages, to a retailer whose equipment, fixtures, or supplies were lost or damaged as a result of a natural disaster and whose premises are located in an area proclaimed to be in a state of disaster by the Governor.This section does not apply to transactions that occur three months or more after the Governor proclaims an area to be in a state of disaster.Nothing in this section is intended to affect or otherwise limit Section 23104.1, 23104.2, or 23104.3.
