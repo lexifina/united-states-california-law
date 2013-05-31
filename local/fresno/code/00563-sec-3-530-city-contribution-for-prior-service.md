@@ -1,0 +1,5 @@
+# SEC. 3-530. CITY CONTRIBUTION FOR PRIOR SERVICE.
+
+There shall be paid into the Retirement Fund, by contributions of the city, the amounts necessary to pay all pensions and all other benefits allowable under the Retirement System to members on account of prior service. The City shall contribute annually to the Retirement Fund for prior service at a rate determined by the System's actuary pursuant to the Board's actuarial funding policy, as it may be amended from time to time, that is in accord with Article 16, Section 17 of the California Constitution. The Controller shall transfer during each fiscal year to the Retirement Fund, from the budget appropriation for the then fiscal year, an amount equal to such annual contribution; provided, however, that any portion of such annual contribution which was payable on account of prior service of members rendered as employees of municipally-owned public utilities shall be paid from the funds of such public utility from which such prior service was rendered.
+
+(Added Ord. 5313, 1958, based on former Sec. 2-822; Am. Ord. 6697, 1965; Am. Ord. 2013-11, § 1, eff. 5-31-13).
