@@ -1,0 +1,7 @@
+# An act to add Sections 51210.5 and 51220.3 to the Education Code, relating to pupil instruction.
+
+The instruction in all areas of study specified in subdivisions (a) to (g), inclusive, of Section 51210 as deemed appropriate by the governing board and consistent with the adopted course of study for each subject area, may include grade-level appropriate instruction on violence awareness and prevention, which may include personal testimony in the form of oral or video histories that illustrate the economic and cultural effects of violence within a city, the state, and the country.
+
+The instruction in all areas of study specified in subdivisions (a) to (j), inclusive, of Section 51220 as deemed appropriate by the governing board and consistent with the adopted course of study for each subject area, may include grade-level appropriate instruction on violence awareness and prevention, which may include personal testimony in the form of oral or video histories that illustrate the economic and cultural effects of violence within a city, the state, and the country.
+
+It is the intent of the Legislature that this measure be carried out in a manner that does not result in new duties or programs being imposed on school districts. In this regard, the Legislature finds and declares that this measure does not mandate costs to local agencies or school districts, and that materials used to comply with the provisions of this bill shall be a part of materials purchased in a school district’s regular course of business and purchasing cycles.
