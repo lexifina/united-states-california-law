@@ -1,0 +1,3 @@
+# An act to add Section 11165.15 to the Penal Code, relating to child abuse.
+
+For the purposes of this article, the fact that a child is homeless or is classified as an unaccompanied minor, as defined in Section 11434a of the federal McKinney-Vento Homeless Assistance Act (42 U.S.C. Sec. 11301 et seq.), is not, in and of itself, a sufficient basis for reporting child abuse or neglect. Nothing in this section shall limit a mandated reporter, as defined in Section 11165.7, from making a report pursuant to Section 11166 whenever the mandated reporter has knowledge of or observes an unaccompanied minor whom the mandated reporter knows or reasonably suspects to be the victim of abuse or neglect.
