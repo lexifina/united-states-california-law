@@ -1,0 +1,3 @@
+# An act to repeal Section 35583 of the Education Code, relating to school district reorganization, and declaring the urgency thereof, to take effect immediately.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to begin the reorganization of the Wiseburn School District and the Centinela Valley Union High School District before January 1, 2014, it is necessary that this act take effect immediately.
