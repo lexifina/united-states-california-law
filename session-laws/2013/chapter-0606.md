@@ -1,0 +1,5 @@
+# An act to add and repeal Section 65302.11 of the Government Code, relating to land use.
+
+(a)Notwithstanding subdivision (b) of Section 65302.3, the general plan, and any applicable specific plan, for the City of Coronado shall be amended, as necessary, within 540 days of any amendment to the plan required under Section 21675 of the Public Utilities Code if the amendment is made prior to January 1, 2017.(b)This section shall remain in effect only until January 1, 2019, or 540 days after an amendment to the plan required under Section 21675 of the Public Utilities Code, whichever is earlier, and as of that date is repealed.
+
+The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique island location of the City of Coronado and its proximity to large military installations. In addition, the complexities of amending a general plan and a local coastal plan for the City of Coronado will take significantly longer than six months.
