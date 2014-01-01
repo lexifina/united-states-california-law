@@ -1,0 +1,5 @@
+# An act to amend, renumber, and add Section 8491 of, and to repeal Section 8490 of, the Fish and Game Code, relating to commercial fishing.
+
+The taking of crayfish shall be subject to regulations as prescribed by the commission.
+
+(a)Any allowance for the commercial taking of crayfish in Lake Tahoe or in the Lake Tahoe Basin shall be for the primary purpose of population reduction and control of the signal crayfish, an invasive species. The commercial taking of crayfish may be allowed only to the extent that it is consistent with state goals for management of invasive species and other environmental standards, including an environmental analysis conducted by the Tahoe Regional Planning Agency or another appropriate lead agency for each proposed individual harvest operation.(b)The commission shall ensure that, with respect to the taking of crayfish for commercial purposes in Lake Tahoe or in the Lake Tahoe Basin, the commission’s regulations are consistent with the Lake Tahoe Region Aquatic Invasive Species Management Plan, as amended.
