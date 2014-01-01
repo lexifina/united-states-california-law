@@ -1,0 +1,9 @@
+# An act to amend Sections 66.5 and 72 of, to add Section 73.4 to, and to repeal Section 69.5 of, the Military and Veterans Code, relating to veterans.
+
+The Legislature finds and declares all of the following:(a)It is the intent of the Legislature to make the California Veterans Board more responsive to California’s veterans by removing outdated language from the Military and Veterans Code, and by removing unnecessary professional requirements for board members, thereby increasing the number of veterans eligible for appointment by the Governor.(b)It is the intent of the Legislature that the changes to law made by this act have no impact or effect on the ability of a veteran to appeal any decision made by a division of the Department of Veterans Affairs to the California Veterans Board, as allowed by Section 86 of the Military and Veterans Code, including, but not limited to, an appeal regarding the denial of admission to a Veterans’ Home of California.
+
+(a)Every member of the board shall be a member in good standing with a congressionally chartered veteran service organization.(b)One member of the board shall have substantial training, professional knowledge, or experience in the issues faced by female veterans which may include, but are not limited to, the following issues:(1)Combat-related disorders.(2)Sexual trauma.(3)Homelessness.(c)Nothing in this section shall be construed to prohibit any member of the board from serving the remainder of his or her term.
+
+The California Veterans Board shall advise the department and secretary on policies for operations of the department. The department shall respond to all proposed policy changes offered by the California Veterans Board prior to the next scheduled meeting of the board.
+
+The secretary and the board shall each seek to confer with the California State Commanders Veterans Council at least twice per calendar year on issues affecting California veterans.
