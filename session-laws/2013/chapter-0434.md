@@ -1,0 +1,7 @@
+# An act to add Section 19502 to the Business and Professions Code, relating to horse racing, and declaring the urgency thereof, to take effect immediately.
+
+Notwithstanding any other law, the board shall not permit any portion of an entry, nomination, or other fee paid by an owner to be deducted from a jockey riding fee unless the entry, nomination, or other fee is paid exclusively by the owner and not reimbursed by any other person or entity.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to implement the necessary changes to the Horse Racing Law due to the 2013 Breeders’ Cup World Championships being held in California this year, it is necessary that this act take effect immediately.
