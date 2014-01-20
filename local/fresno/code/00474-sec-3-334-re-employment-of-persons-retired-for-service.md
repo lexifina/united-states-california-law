@@ -1,0 +1,8 @@
+# SEC. 3-334. RE-EMPLOYMENT OF PERSONS RETIRED FOR SERVICE.
+
+(a) A person who has been retired under this System for service may be reinstated from retirement by the Board as provided in this section, and thereafter may be employed by the city in accordance with the laws governing such employment, in the same manner as a person who has not been so retired. Such reinstatement shall be based upon:
+
+(1) The retired member's application to the Board for reinstatement.
+
+(b) When any such person is reinstated from retirement under this section, the member's retirement allowance shall be canceled forthwith, and the member shall become a member of this System as of the date of reinstatement. The member's individual account shall be credited with an amount which is the actuarial equivalent of the member's annuity at the
+date of reinstatement, not to exceed the amount of the member's accumulated contributions as it was at the date of the member's retirement. The member's future rate of contribution shall be determined in the same manner as if the member were re-entering the System and redepositing accumulated contributions. The member's allowance at subsequent service retirement shall be determined in accordance with the provisions of this article, including the use of the same percentages of the member's average compensation, for each year of service, which would have been used if the member had not been retired previously or with the provisions of article 4 for a member who commenced service on or after August 27, 1990. (Added Ord. 5313, 1958, based on former Sec. 2-728; Am. Ord. 5567, 1959; Am. Ord. 98-35, § 13, eff. 6-27-98; Am. Ord. 2012-5, § 1, eff. 3-15-12; Am. Ord. 2013-36, § 2, eff. 1-20-14).
