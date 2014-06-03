@@ -36,7 +36,9 @@ As used in this subdivision, “unpublished information” includes information 
 
 (6)Nothing in this subdivision repeals, nullifies, supersedes, or modifies protections for the confidentiality of proceedings and records of the Legislature, the Members of the Legislature, and its employees, committees, and caucuses provided by Section 7 of Article IV, state law, or legislative rules adopted in furtherance of those provisions; nor does it affect the scope of permitted discovery in judicial or administrative proceedings regarding deliberations of the Legislature, the Members of the Legislature, and its employees, committees, and caucuses.
 
-*(Sec. 3 amended Nov. 2, 2004, by Prop. 59. Res.Ch. 1, 2004.)*
+(7)In order to ensure public access to the meetings of public bodies and the writings of public officials and agencies, as specified in paragraph (1), each local agency is hereby required to comply with the California Public Records Act (Chapter 3.5 (commencing with Section 6250) of Division 7 of Title 1 of the Government Code) and the Ralph M. Brown Act (Chapter 9 (commencing with Section 54950) of Part 1 of Division 2 of Title 5 of the Government Code), and with any subsequent statutory enactment amending either act, enacting a successor act, or amending any successor act that contains findings demonstrating that the statutory enactment furthers the purposes of this section.
+
+*(Sec. 3 amended June 3, 2014, by Prop. 42. Res.Ch. 123, 2013.)*
 
 ## SEC. 4.
 
