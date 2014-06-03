@@ -66,6 +66,8 @@ Prudent State Reserve. The Legislature shall establish a prudent state reserve f
 
 (3)Legislative mandates enacted prior to January 1, 1975, or executive orders or regulations initially implementing legislation enacted prior to January 1, 1975.
 
+(4)Legislative mandates contained in statutes within the scope of paragraph (7) of subdivision (b) of Section 3 of Article I.
+
 (b)(1)Except as provided in paragraph (2), for the 2005–06 fiscal year and every subsequent fiscal year, for a mandate for which the costs of a local government claimant have been determined in a preceding fiscal year to be payable by the State pursuant to law, the Legislature shall either appropriate, in the annual Budget Act, the full payable amount that has not been previously paid, or suspend the operation of the mandate for the fiscal year for which the annual Budget Act is applicable in a manner prescribed by law.
 
 (2)Payable claims for costs incurred prior to the 2004–05 fiscal year that have not been paid prior to the 2005–06 fiscal year may be paid over a term of years, as prescribed by law.
@@ -78,7 +80,7 @@ Prudent State Reserve. The Legislature shall establish a prudent state reserve f
 
 (c)A mandated new program or higher level of service includes a transfer by the Legislature from the State to cities, counties, cities and counties, or special districts of complete or partial financial responsibility for a required program for which the State previously had complete or partial financial responsibility.
 
-*(Sec. 6 amended Nov. 2, 2004, by Prop. 1A. Res.Ch. 133, 2004.)*
+*(Sec. 6 amended June 3, 2014, by Prop. 42. Res.Ch. 123, 2013.)*
 
 ## SEC. 7.
 
@@ -154,7 +156,7 @@ For fiscal years beginning on or after July 1, 1990, the appropriations limit of
 
 ## SEC. 11.
 
-If any appropriation category shall be added to or removed from appropriations subject to limitation, pursuant to final judgment of any court of competent jurisdiction and any appeal therefrom, the appropriations limit shall be adjusted accordingly. If any section, part, clause of phrase in this Article is for any reason held invalid or unconstitutional, the remaining portions of this Article shall not be affected but shall remain in full force and effect.
+If any appropriation category shall be added to or removed from appropriations subject to limitation, pursuant to final judgment of any court of competent jurisdiction and any appeal therefrom, the appropriations limit shall be adjusted accordingly. If any section, part, clause or phrase in this Article is for any reason held invalid or unconstitutional, the remaining portions of this Article shall not be affected but shall remain in full force and effect.
 
 *(Sec. 11 added Nov. 6, 1979, by Prop. 4. Initiative measure.)*
 
