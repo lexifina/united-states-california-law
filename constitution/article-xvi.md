@@ -256,24 +256,154 @@ Nothing contained in this section shall require the legislative body of any such
 
 ## SEC. 20.
 
-(a)The Budget Stabilization Account is hereby created in the General Fund.
+(a)(1)The Budget Stabilization Account is hereby created in the General Fund.
 
-(b)In each fiscal year as specified in paragraphs (1) to (3), inclusive, the Controller shall transfer from the General Fund to the Budget Stabilization Account the following amounts:
+(2)For the 2015–16 fiscal year and each fiscal year thereafter, based on the Budget Act for the fiscal year, the Controller shall transfer from the General Fund to the Budget Stabilization Account, no later than October 1, a sum equal to 1.5 percent of the estimated amount of General Fund revenues for that fiscal year.
 
-(1)No later than September 30, 2006, a sum equal to 1 percent of the estimated amount of General Fund revenues for the 2006–07 fiscal year.
+(b)(1)For the 2015–16 fiscal year and each fiscal year thereafter, based on the Budget Act for the fiscal year, the Department of Finance shall provide to the Legislature all of the following information:
 
-(2)No later than September 30, 2007, a sum equal to 2 percent of the estimated amount of General Fund revenues for the 2007–08 fiscal year.
+(A)An estimate of the amount of General Fund proceeds of taxes that may be appropriated pursuant to Article XIIIB for that fiscal year.
 
-(3)No later than September 30, 2008, and annually thereafter, a sum equal to 3 percent of the estimated amount of General Fund revenues for the current fiscal year.
+(B)(i)An estimate of that portion of the General Fund proceeds of taxes identified in subparagraph (A) that is derived from personal income taxes paid on net capital gains.
 
-(c)The transfer of moneys shall not be required by subdivision (b) in any fiscal year to the extent that the resulting balance in the account would exceed 5 percent of the General Fund revenues estimate set forth in the budget bill for that fiscal year, as enacted, or eight billion dollars ($8,000,000,000), whichever is greater. The Legislature may, by statute, direct the Controller, for one or more fiscal years, to transfer into the account amounts in excess of the levels prescribed by this subdivision.
+(ii)The portion of the estimate in clause (i) that exceeds 8 percent of the estimate made under subparagraph (A).
 
-(d)Subject to any restriction imposed by this section, funds transferred to the Budget Stabilization Account shall be deemed to be General Fund revenues for all purposes of this Constitution.
+(C)That portion of the state’s funding obligation under Section 8 that results from including the amount calculated under clause (ii) of subparagraph (B), if any, as General Fund proceeds of taxes.
 
-(e)The transfer of moneys from the General Fund to the Budget Stabilization Account may be suspended or reduced for a fiscal year as specified by an executive order issued by the Governor no later than June 1 of the preceding fiscal year.
+(D)The amount of any appropriations described in clause (ii) of subparagraph (B) of paragraph (1) of, or subparagraph (C) of paragraph (2) of, subdivision (c), that are made from the revenues described in clause (ii) of subparagraph (B) of this paragraph.
 
-(f)(1)Of the moneys transferred to the account in each fiscal year, 50 percent, up to the aggregate amount of five billion dollars ($5,000,000,000) for all fiscal years, shall be deposited in the Deficit Recovery Bond Retirement Sinking Fund Subaccount, which is hereby created in the account for the purpose of retiring deficit recovery bonds authorized and issued as described in Section 1.3, in addition to any other payments provided for by law for the purpose of retiring those bonds. The moneys in the sinking fund subaccount are continuously appropriated to the Treasurer to be expended for that purpose in the amounts, at the times, and in the manner deemed appropriate by the Treasurer. Any funds remaining in the sinking fund subaccount after all of the deficit recovery bonds are retired shall be transferred to the account, and may be transferred to the General Fund pursuant to paragraph (2).
+(E)The amount resulting from subtracting the combined values calculated under subparagraphs (C) and (D) from the value calculated under clause (ii) of subparagraph (B). If less than zero, the amount shall be considered zero for this purpose.
 
-(2)All other funds transferred to the account in a fiscal year shall not be deposited in the sinking fund subaccount and may, by statute, be transferred to the General Fund.
+(F)The lesser of the amount calculated under subparagraph (E) or the amount of transfer resulting in the balance in the Budget Stabilization Account reaching the limit specified in subdivision (e).
 
-*(Sec. 20 added March 2, 2004, by Prop. 58. Res.Ch. 1, 2003-04 5th Ex. Sess.)*
+(2)In the 2016–17 fiscal year, with respect to the 2015–16 fiscal year only, and in the 2017–18 fiscal year and each fiscal year thereafter, separately with respect to each of the two next preceding fiscal years, the Department of Finance shall calculate all of the following, using the same methodology used for the relevant fiscal year, and provide those calculations to the Legislature:
+
+(A)An updated estimate of the amount of General Fund proceeds of taxes that may be appropriated pursuant to Article XIIIB.
+
+(B)(i)An updated estimate of that portion of the General Fund proceeds of taxes identified in subparagraph (A) that is derived from personal income taxes paid on net capital gains.
+
+(ii)That portion of the updated estimate in clause (i) that exceeds 8 percent of the updated estimate made under subparagraph (A).
+
+(C)The updated calculation of that portion of the state’s funding obligation under Section 8 that results from including the updated amount calculated under clause (ii) of subparagraph (B), if any, as General Fund proceeds of taxes.
+
+(D)The amount of any appropriations described in clause (ii) of subparagraph (B) of paragraph (1) of, or subparagraph (C) of paragraph (2) of, subdivision (c), that are made from the revenues described in clause (ii) of subparagraph (B) of paragraph (1).
+
+(E)The amount resulting from subtracting the combined values calculated under subparagraphs (C) and (D) from the value calculated under clause (ii) of subparagraph (B). If less than zero, the amount shall be considered zero for this purpose.
+
+(F)The amount previously transferred for the fiscal year by the Controller from the General Fund to the Budget Stabilization Account pursuant to subdivisions (c) and (d).
+
+(G)The lesser of (i) the amount, not less than zero, resulting from subtracting, from the amount calculated under subparagraph (E), the value of any suspension or reduction of transfer pursuant to paragraph (1) of subdivision (a) of Section 22 previously approved by the Legislature for the relevant fiscal year, and the amount previously transferred for that fiscal year by the Controller as described in subparagraph (F), or (ii) the amount of transfer resulting in the balance in the Budget Stabilization Account reaching the limit as specified in subdivision (e).
+
+(c)(1)(A)By October 1 of the 2015–16 fiscal year and each fiscal year thereafter to the 2029–30 fiscal year, inclusive, based on the estimates set forth in the annual Budget Act pursuant to paragraphs (2) and (3) of subdivision (h), and the sum identified in paragraph (2) of subdivision (a), the Controller shall transfer amounts from the General Fund and the Budget Stabilization Account, pursuant to a schedule provided by the Director of Finance, as provided in subparagraph (B).
+
+(B)Notwithstanding any other provision of this section, in the fiscal year to which the Budget Act identified in subparagraph (A) applies:
+
+(i)Fifty percent of both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.
+
+(ii)The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes:
+
+(I)Unfunded prior fiscal year General Fund obligations pursuant to Section 8 that existed on July 1, 2014.
+
+(II)Budgetary loans to the General Fund, from funds outside the General Fund, that had outstanding balances on January 1, 2014.
+
+(III)Payable claims for mandated costs incurred prior to the 2004–05 fiscal year that have not yet been paid, and that pursuant to paragraph (2) of subdivision (b) of Section 6 of Article XIIIB are permitted to be paid over a term of years, as prescribed by law.
+
+(IV)Unfunded liabilities for state-level pension plans and prefunding other postemployment benefits, in excess of current base amounts as established for the fiscal year in which the funds would otherwise be transferred to the Budget Stabilization Account. For the purpose of this subclause, current base amounts are those required to be paid pursuant to law, an approved memorandum of understanding, benefit schedules established by the employer or entity authorized to establish those contributions for employees excluded or exempted from collective bargaining, or any combination of these. To qualify under this subclause, the appropriation shall supplement and not supplant funding that would otherwise be made available to pay for the obligations described in this subclause for the fiscal year or the subsequent fiscal year.
+
+(2)(A)By October 1 of the 2030–31 fiscal year and each fiscal year thereafter, based on the estimates set forth in the annual Budget Act pursuant to paragraphs (2) and (3) of subdivision (h), the Controller shall transfer amounts from the General Fund to the Budget Stabilization Account, pursuant to a schedule provided by the Director of Finance, as provided in subparagraph (B).
+
+(B)In the fiscal year to which the Budget Act identified in subparagraph (A) applies, both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.
+
+(C)Notwithstanding any other provision of this section, the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).
+
+(3)The transfers described in this subdivision are subject to suspension or reduction pursuant to paragraph (1) of subdivision (a) of Section 22.
+
+(d)By October 1 of the 2016–17 fiscal year and each fiscal year thereafter, based on the estimates set forth in the annual Budget Act pursuant to paragraphs (4) and (5) of subdivision (h), the Controller shall transfer amounts between the General Fund and the Budget Stabilization Account pursuant to a schedule provided by the Director of Finance, as follows:
+
+(1)If the amount in subparagraph (G) of paragraph (2) of subdivision (b) is greater than zero, transfer that amount from the General Fund to the Budget Stabilization Account, subject to any suspension or reduction of this transfer pursuant to paragraph (1) of subdivision (a) of Section 22.
+
+(2)If the amount described in subparagraph (F) of paragraph (2) of subdivision (b) is greater than the amount calculated under subparagraph (E) of paragraph (2) of subdivision (b), transfer that excess amount from the Budget Stabilization Account back to the General Fund.
+
+(e)Notwithstanding any other provision of this section, the amount of a transfer to the Budget Stabilization Account pursuant to paragraph (2) of subdivision (a) and subdivisions (c) and (d) for any fiscal year shall not exceed an amount that would result in a balance in the account that, when the transfer is made, exceeds 10 percent of the amount of General Fund proceeds of taxes for the fiscal year estimated pursuant to subdivision (b). For any fiscal year, General Fund proceeds of taxes that, but for this paragraph, would have been transferred to the Budget Stabilization Account may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.
+
+(f)The funds described in subdivision (b) as General Fund proceeds of taxes are General Fund proceeds of taxes for purposes of Section 8 for the fiscal year to which those proceeds are attributed, but are not deemed to be additional General Fund proceeds of taxes on the basis that the funds are thereafter transferred from the Budget Stabilization Account to the General Fund.
+
+(g)The Controller may utilize funds in the Budget Stabilization Account, that he or she determines to currently be unnecessary for the purposes of this section, to help manage General Fund daily cash flow needs. Any use pursuant to this subdivision shall not interfere with the purposes of the Budget Stabilization Account.
+
+(h)The annual Budget Act shall include the estimates described in all of the following:
+
+(1)Paragraph (2) of subdivision (a).
+
+(2)Clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b).
+
+(3)Subparagraph (F) of paragraph (1) of subdivision (b).
+
+(4)Clause (ii) of subparagraph (B) of paragraph (2) of subdivision (b).
+
+(5)Subparagraph (G) of paragraph (2) of subdivision (b).
+
+*(Sec. 20 repealed and added Nov. 4, 2014, by Prop. 2. Res.Ch. 1, 2013-14 2nd Ex. Sess.)*
+
+## SEC. 21.
+
+(a)The Public School System Stabilization Account is hereby created in the General Fund.
+
+(b)On or before October 1 of each fiscal year, commencing with the 2015–16 fiscal year, based on the amounts identified in the annual Budget Act pursuant to subdivision (b) of Section 20, the Controller shall transfer, pursuant to a schedule provided by the Director of Finance, amounts from the General Fund to the Public School System Stabilization Account as follows:
+
+(1)(A)For the 2015–16 fiscal year, and for each fiscal year thereafter, any positive amount identified in subparagraph (C) of paragraph (1) of subdivision (b) of Section 20 shall be transferred from the General Fund to the Public School System Stabilization Account in the amount calculated under subparagraph (B), subject to any reduction or suspension of this transfer pursuant to any other provision of this section or paragraph (3) of subdivision (a) of Section 22.
+
+(B)The Director of Finance shall calculate the amount by which the positive amount identified in subparagraph (C) of paragraph (1) of subdivision (b) of Section 20, in combination with all other moneys required to be applied by the State for the support of school districts and community college districts for that fiscal year pursuant to Section 8, exceeds the sum of the total allocations to school districts and community college districts from General Fund proceeds of taxes appropriated pursuant to Article XIIIB and allocated local proceeds of taxes in the prior fiscal year, plus any allocations from the Public School System Stabilization Account in the prior fiscal year, less any transfers to the Public School System Stabilization Account pursuant to this section in the prior fiscal year and any revenues allocated pursuant to subdivision (a) of Section 8.5, adjusted for the percentage change in average daily attendance and adjusted for the higher of the change in the cost of living pursuant to paragraph (1) of subdivision (e) of Section 8 of Article XIIIB or the cost of living adjustment applied to school district and community college district general purpose apportionments.
+
+(2)(A)Commencing with the 2016–17 fiscal year, and for each fiscal year thereafter, to the extent the amount calculated under this paragraph exceeds the amounts previously transferred by the Controller from the General Fund to the Public School System Stabilization Account for a preceding fiscal year, any positive amount calculated pursuant to subparagraph (C) of paragraph (2) of subdivision (b) of Section 20 for that fiscal year shall be transferred from the General Fund to the Public School System Stabilization Account in the amount calculated under subparagraph (B), subject to any reduction or suspension of this transfer pursuant to any other provision of this section or paragraph (3) of subdivision (a) of Section 22.
+
+(B)The Director of Finance shall calculate the amount by which the positive amount identified in subparagraph (C) of paragraph (2) of subdivision (b) of Section 20, in combination with all other moneys required to be applied by the State for the support of school districts and community college districts for that fiscal year pursuant to Section 8, exceeds the sum of the total allocations to school districts and community college districts from General Fund proceeds of taxes appropriated pursuant to Article XIIIB and allocated local proceeds of taxes in the prior fiscal year, plus any allocations from the Public School System Stabilization Account in the prior fiscal year, less any transfers to the Public School System Stabilization Account pursuant to this section in the prior fiscal year and any revenues allocated pursuant to subdivision (a) of Section 8.5, adjusted for the percentage change in average daily attendance and adjusted for the higher of the change in the cost of living pursuant to the paragraph (1) of subdivision (e) of Section 8 of Article XIIIB or the cost of living adjustment applied to school district and community college district general purpose apportionments.
+
+(c)Commencing with the 2016–17 fiscal year, and for each fiscal year thereafter, if the amount calculated pursuant to subparagraph (C) of paragraph (2) of subdivision (b) of Section 20 for a fiscal year is less than the amounts previously transferred by the Controller from the General Fund to the Public School System Stabilization Account for that fiscal year, the amount of this difference shall be appropriated and allocated by the State from the Public School System Stabilization Account for the support of school districts and community college districts.
+
+(d)Notwithstanding any other provision of this section, the amount transferred to the Public School System Stabilization Account pursuant to subdivision (b) for a fiscal year shall not exceed the amount by which the amount of state support calculated pursuant to paragraph (1) of subdivision (b) of Section 8 exceeds the amount of state support calculated pursuant to paragraph (2) of subdivision (b) of Section 8 for that fiscal year. If the amount of state support calculated pursuant to paragraph (1) of subdivision (b) of Section 8 does not exceed the amount of state support calculated pursuant to paragraph (2) of subdivision (b) of Section 8 for a fiscal year, no amount shall be transferred to the Public School System Stabilization Account pursuant to subdivision (b) for that fiscal year.
+
+(e)Notwithstanding any other provision of this section, no amount shall be transferred to the Public School System Stabilization Account pursuant to subdivision (b) for a fiscal year for which a maintenance factor is determined pursuant to subdivision (d) of Section 8.
+
+(f)Notwithstanding any other provision of this section, no amount shall be transferred to the Public School System Stabilization Account pursuant to subdivision (b) until the maintenance factor determined pursuant to subdivisions (d) and (e) of Section 8 for fiscal years prior to the 2014–15 fiscal year has been fully allocated. Transfers may be made beginning in the fiscal year following the fiscal year in which it is determined, based on the Budget Act for that fiscal year, that this condition will be met. If a transfer is made for a fiscal year for which it is later determined that this condition has not been met, the amount of the transfer shall be appropriated and allocated from the Public School System Stabilization Account for the support of school districts and community college districts. No transfer shall be made for a year for which it was determined, based on the Budget Act for that fiscal year, that this condition would not be met but was subsequently determined to have been met in that year or a prior fiscal year.
+
+(g)Notwithstanding any other provision of this section, no amount shall be transferred to the Public School System Stabilization Account for any fiscal year for which any of the provisions of subdivision (b) of Section 8 are suspended pursuant to subdivision (h) of Section 8.
+
+(h)Notwithstanding any other provision of this section, for any fiscal year, the amount of a transfer to the Public School System Stabilization Account pursuant to subdivision (b) shall not exceed an amount that would result in a balance in the account that is in excess of 10 percent of the total allocations to school districts and community college districts from General Fund proceeds of taxes appropriated pursuant to Article XIIIB and allocated local proceeds of taxes for that fiscal year pursuant to Section 8. For any fiscal year, General Fund proceeds of taxes that, but for this subdivision, would have been transferred to the Public School System Stabilization Account shall be applied by the State for the support of school districts and community colleges.
+
+(i)In any fiscal year in which the amount required to be applied by the State for the support of school districts and community college districts for that fiscal year pursuant to Section 8 is less than the total allocations to school districts and community college districts from General Fund proceeds of taxes appropriated pursuant to Article XIIIB and allocated local proceeds of taxes in the prior fiscal year, plus any allocations from the Public School System Stabilization Account in the prior fiscal year, less any transfers to the Public School System Stabilization Account in the prior fiscal year and any revenues allocated pursuant to subdivision (a) of Section 8.5, adjusted for the percentage change in average daily attendance and adjusted for the higher of the change in the cost of living pursuant to paragraph (1) of subdivision (e) of Section 8 of Article XIIIB or the cost of living adjustment applied to school district and community college district general purpose apportionments, the amount of the deficiency shall be appropriated and allocated by the State from the Public School System Stabilization Account for the support of school districts and community college districts.
+
+(j)Funds transferred to the Public School System Stabilization Account shall be deemed, for purposes of Section 8, to be moneys applied by the State for the support of school districts and community college districts in the fiscal year for which the transfer is made, and not in the fiscal year in which moneys are appropriated from the account.
+
+(k)Nothing in this section shall be construed to reduce the amount of the moneys required to be applied by the State for the support of school districts and community college districts pursuant to Sections 8 and 8.5.
+
+(l)The Controller may utilize funds in the Public School System Stabilization Account, that he or she determines to currently be unnecessary for the purposes of this section, to help manage General Fund daily cashflow needs. Any use of funds by the Controller pursuant to this subdivision shall not interfere with the purposes of the Public School System Stabilization Account.
+
+*(Sec. 21 added Nov. 4, 2014, by Prop. 2. Res.Ch. 1, 2013-14 2nd Ex. Sess.)*
+
+## SEC. 22.
+
+(a)Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following:
+
+(1)Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Budget Stabilization Account required by Section 20.
+
+(2)(A)Returns funds that have been transferred to the Budget Stabilization Account pursuant to Section 20 to the General Fund for appropriation to address the budget emergency.
+
+(B)Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.
+
+(3)Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Public School System Stabilization Account required by Section 21.
+
+(4)Appropriates funds transferred to the Public School System Stabilization Account pursuant to Section 21 and allocates those funds for the support of school districts and community college districts.
+
+(b)For purposes of this section, “budget emergency” means any of the following:
+
+(1)An emergency declared by the Governor, within the meaning of paragraph (2) of subdivision (c) of Section 3 of Article XIIIB.
+
+(2)(A)A determination by the Governor that estimated resources are inadequate to fund General Fund expenditures for the current or ensuing fiscal year, after setting aside funds for the reserve for liquidation of encumbrances, at a level equal to the highest amount of total General Fund expenditures estimated at the time of enactment of any of the three most recent Budget Acts, adjusted for both of the following:
+
+(i)The annual percentage change in the cost of living for the State, as measured by the California Consumer Price Index.
+
+(ii)The annual percentage growth in the civilian population of the State pursuant to subdivision (b) of Section 7901 of the Government Code.
+
+(B)The maximum amount that may be withdrawn for a budget emergency determined under this paragraph shall not exceed either an amount that would result in a total General Fund expenditure level for a fiscal year that is greater than the highest amount of total General Fund expenditures estimated at the time of enactment of any of the three most recent Budget Acts, as calculated pursuant to subparagraph (A), or any limit imposed by subparagraph (B) of paragraph (2) of subdivision (a).
+
+*(Sec. 22 added Nov. 4, 2014, by Prop. 2. Res.Ch. 1, 2013-14 2nd Ex. Sess.)*
