@@ -206,6 +206,16 @@ The Legislature or either house may by resolution provide for the selection of c
 
 *(Sec. 12 amended Nov. 2, 2010, by Prop. 25. Initiative measure.)*
 
+## SEC. 12.5.
+
+Within 10 days following the submission of a budget pursuant to subdivision (a) of Section 12, following the proposed adjustments to the Governor’s Budget required by subdivision (e) of Section 13308 of the Government Code or a successor statute, and following the enactment of the budget bill, or as soon as feasible thereafter, the Director of Finance shall submit to the Legislature both of the following:
+
+(a)Estimates of General Fund revenues for the ensuing fiscal year and for the three fiscal years thereafter.
+
+(b)Estimates of General Fund expenditures for the ensuing fiscal year and for the three fiscal years thereafter.
+
+*(Sec. 12.5 added Nov. 4, 2014, by Prop. 2. Res.Ch. 1, 2013-14 2nd Ex. Sess.)*
+
 ## SEC. 13.
 
 A member of the Legislature may not, during the term for which the member is elected, hold any office or employment under the State other than an elective office.
