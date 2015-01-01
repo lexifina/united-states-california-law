@@ -1,0 +1,5 @@
+# An act to add Section 410 to the Fox Canyon Groundwater Management Agency Act (Chapter 1023 of the Statutes of 1982), relating to the Fox Canyon Groundwater Management Agency.
+
+For the purpose of investigating compliance with or enforcing any provisions of this act or any agency ordinance, the agency may inspect any extraction facility within the boundaries of the agency. The inspection shall be made with the consent of the operator of the extraction facility or, if consent is refused, with a warrant duly issued pursuant to Title 13 (commencing with Section 1822.50) of Part 3 of the Code of Civil Procedure.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
