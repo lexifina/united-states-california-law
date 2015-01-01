@@ -1,0 +1,3 @@
+# An act to add Section 101.13 to the Streets and Highways Code, relating to highways.
+
+The department shall erect, at appropriate locations on highways in the state highway system, generic directional signs to each Veterans’ Home of California authorized pursuant to Chapter 1 (commencing with Section 1010) or Chapter 2 (commencing with Section 1100) of Division 5 of the Military and Veterans Code, upon receiving funds from nonstate sources sufficient to cover the cost.Placement of the signs shall be consistent with criteria for signing to federal or state hospitals as set forth in the California Manual on Uniform Traffic Control Devices, adopted pursuant to Section 21400 of the Vehicle Code.
