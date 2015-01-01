@@ -1,0 +1,3 @@
+# An act to amend Section 18000 of the Business and Professions Code, relating to small business regulations.
+
+(a)For purposes of this part, “microenterprise” means a sole proprietorship, partnership, limited liability company, or corporation that meets both of the following requirements:(1)Has five or fewer employees, including the owner, who may be part time or full time.(2)Generally lacks sufficient access to loans, equity, or other financial capital.(b)For purposes of this part, “microenterprise development provider” means a nonprofit organization or public agency that provides self-employment training, technical assistance, and access to microloans to individuals seeking to become self-employed or to a microenterprise seeking to expand its current business.
