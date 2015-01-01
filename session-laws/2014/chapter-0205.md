@@ -1,0 +1,5 @@
+# An act to add Section 1569.605 to the Health and Safety Code, relating to residential care facilities for the elderly.
+
+On and after July 1, 2015, all residential care facilities for the elderly, except those facilities that are an integral part of a continuing care retirement community, shall maintain liability insurance covering injury to residents and guests in the amount of at least one million dollars ($1,000,000) per occurrence and three million dollars ($3,000,000) in the total annual aggregate, caused by the negligent acts or omissions to act of, or neglect by, the licensee or its employees.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
