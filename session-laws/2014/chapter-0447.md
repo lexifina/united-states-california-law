@@ -1,0 +1,3 @@
+# An act to add Section 12801.2 to the Vehicle Code, relating to driver’s licenses.
+
+(a)A person shall not receive financial compensation for the sole purpose of filling out an original driver’s license application for another person.(b)A person in violation of this section is subject to a civil penalty of not more than two thousand five hundred dollars ($2,500) for each offense. Actions for relief pursuant to this section may be commenced in a court of competent jurisdiction by the Attorney General, or by the district attorney, county counsel, or city attorney of the location in which the violation occurred.(c)Section 40000.1 does not apply to a violation of this section.
