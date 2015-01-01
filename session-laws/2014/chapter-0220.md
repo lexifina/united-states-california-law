@@ -1,0 +1,3 @@
+# An act to add Section 6268.5 to the Government Code, relating to public records.
+
+The Secretary of State may appraise and manage new or existing records that are subject to Section 6268 to determine whether the records are appropriate for preservation in the State Archives. For purposes of this section, the Secretary of State shall use professional archival practices, including, but not limited to, appraising the historic value of the records, arranging and describing the records, rehousing the records in appropriate storage containers, or providing any conservation treatment that the records require.
