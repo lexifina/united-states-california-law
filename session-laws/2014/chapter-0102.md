@@ -1,0 +1,3 @@
+# An act to add Section 8753.6 to the Government Code, relating to state government, and making an appropriation therefor.
+
+(a)The California Arts Council Contribution and Donations Fund is hereby created in the State Treasury to receive funds pursuant to subdivision (m) of Section 8753. Notwithstanding Government Code Section 13340, the moneys in the fund are continuously appropriated, without regard to fiscal years, to the Arts Council for the purposes of this chapter.(b)Any moneys in the Art Council Donations Account in the Special Deposit Fund shall be transferred to the California Arts Council Contribution and Donations Fund.
