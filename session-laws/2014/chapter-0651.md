@@ -1,0 +1,5 @@
+# An act to amend Section 27337 of the Government Code, relating to veterans.
+
+(a)If any military veteran or any person authorized to receive a certified copy of a record pursuant to paragraph (2) of subdivision (b) of Section 6107 requests the recordation in any county in this state of any military discharge document, including a veteran’s service form DD214, the county recorder shall require the person requesting the recordation to sign a form stating the following: “I, the undersigned, hereby acknowledge that I am informed that by recording the attached military discharge document, all information referenced within it becomes part of the official record of this county, and that this information is open to inspection by any person.”Print NameSignatureDate(b)No copy of a recorded military discharge document may be issued except as provided by Section 6107.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
