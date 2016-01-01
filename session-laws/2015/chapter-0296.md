@@ -1,0 +1,5 @@
+# An act to add Part 0.5 (commencing with Section 135) to Division 1 of the Health and Safety Code, and to add Division 3.5 (commencing with Section 3500) to the Welfare and Institutions Code, relating to health and human services.
+
+If a department within the California Health and Human Services Agency has received approval of an operational state plan by a federal agency, or has applied and has been approved for a waiver from a federal law or federal regulation, the department shall make any and all approved plans and waivers available to the public by publishing a hyperlink to that information on the homepage of the department’s Internet Web site.
+
+If a department within the California Health and Human Services Agency has received approval of an operational state plan by a federal agency, or has applied and has been approved for a waiver from a federal law or federal regulation, the department shall make any and all approved plans and waivers available to the public by publishing a hyperlink to that information on the homepage of the department’s Internet Web site.
