@@ -1,0 +1,5 @@
+# An act to add Section 3051.1 to the Penal Code, relating to parole.
+
+(a)Notwithstanding subdivision (i) of Section 3051, the board shall complete all youth offender parole hearings for individuals who were sentenced to indeterminate life terms and who become entitled to have their parole suitability considered at a youth offender parole hearing on the effective date of the act that added subparagraph (A) of paragraph (2) of subdivision (i) of Section 3051 by January 1, 2018.(b)Notwithstanding subdivision (i) of Section 3051, the board shall complete all youth offender parole hearings for individuals who were sentenced to determinate terms and who become entitled to have their parole suitability considered at a youth offender parole hearing on the effective date of the act that added subparagraph (B) of paragraph (2) of subdivision (i) of Section 3051 by December 31, 2021. The board shall, for all individuals described in this subdivision, conduct the consultation described in subdivision (a) of Section 3041 before January 1, 2018.
+
+This act shall become operative only if Senate Bill 261 is enacted and takes effect on or before January 1, 2016.
