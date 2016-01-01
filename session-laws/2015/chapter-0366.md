@@ -1,0 +1,7 @@
+# An act to amend Section 81641 of, and to add Section 81646 to, the Education Code, and to add Section 20653.5 to the Public Contract Code, relating to postsecondary education.
+
+For the purpose of securing bids or proposals, the governing board of the community college district shall publish at least once a week for two weeks in some newspaper of general circulation published in the district, or if there is no such paper, then in some newspaper of general circulation, circulated in the county, and may post on the district’s Web site or through an electronic portal, a notice calling for bids or proposals, stating the work to be done or materials or supplies to be furnished and the time when and the place where bids or proposals will be opened. Whether or not bids or proposals are opened exactly at the time fixed in the public notice for opening bids or proposals, a bid or proposal shall not be received after that time.
+
+Nothing in this code shall preclude the governing board of a community college district from purchasing materials, equipment, supplies, or services under the same terms and conditions as are specified in a contract lawfully awarded by the University of California or the California State University.
+
+Nothing in this code shall preclude the governing board of a community college district from purchasing materials, equipment, supplies, or services under the same terms and conditions as are specified in a contract lawfully awarded by the University of California or the California State University.
