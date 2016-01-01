@@ -1,0 +1,3 @@
+# An act to amend Section 60200.9 of the Education Code, relating to instructional materials.
+
+On or before January 31, 2017, the state board shall consider the adoption of a revised curriculum framework and evaluation criteria for instructional materials in science. The revised curriculum framework shall be based on the science content standards adopted pursuant to former Section 60605.85, as that section read on June 30, 2014. In adopting the revised curriculum framework, the state board shall ensure both of the following:(a)Inclusion of English language development strategies that are aligned to the standards adopted pursuant to Section 60811.(b)Inclusion of strategies to address the needs of pupils with disabilities.
