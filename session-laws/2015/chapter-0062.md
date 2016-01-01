@@ -1,0 +1,5 @@
+# An act to add Section 8627.7 to the Government Code, relating to water.
+
+The Legislature finds and declares both of the following:(a)That this act is in furtherance of the policy contained in Section 2 of Article X of the California Constitution.(b)The prohibition on imposing fines for failing to water a lawn or for having a brown lawn during a period for which the Governor has issued a proclamation of a state of emergency based on drought conditions is a matter of statewide concern and not a municipal affair, as that term is used in Section 5 of Article XI of the California Constitution. Therefore, Section 2 of this act shall apply to charter cities.
+
+(a)During a period for which the Governor has issued a proclamation of a state of emergency under this chapter based on drought conditions, a city, county, or city and county shall not impose a fine under any ordinance for a failure to water a lawn or for having a brown lawn.(b)A violation of this section is not subject to the criminal penalties set forth in Section 8665.
