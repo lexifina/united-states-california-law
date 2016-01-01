@@ -1,0 +1,5 @@
+# An act to add Section 5444 to the Public Utilities Code, relating to transportation.
+
+Notwithstanding any limitations contained in Section 1808.1 of the Vehicle Code, a transportation network company is eligible to participate and shall participate in the pull-notice system established pursuant to Section 1808.1 of the Vehicle Code to regularly check the driving records of a participating driver regardless of whether the participating driver is an employee or an independent contractor of the transportation network company.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
