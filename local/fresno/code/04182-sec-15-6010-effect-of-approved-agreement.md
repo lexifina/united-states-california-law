@@ -1,0 +1,9 @@
+# SEC. 15-6010. EFFECT OF APPROVED AGREEMENT.
+
+A. Existing Rules and Regulations. Unless otherwise specified in the Development Agreement, the City's rules, regulations, and official policies governing permitted uses of the property, density, design, and improvement standards and specifications applicable to development of the property shall be those City rules, regulations, and official policies in force on the effective date of the Development Agreement, except as modified by the terms of the Development Agreement. The applicant shall not be exempt from otherwise applicable City codes or regulations pertaining to persons contracting with the City.
+
+B. Future Rules and Regulations. A Development Agreement shall not prevent the City, in subsequent actions applicable to the property, from applying new rules, regulations and policies that do not conflict with those set forth in the Development Agreement. A Development Agreement shall not prevent the City from denying or conditionally approving any subsequent land use permit or authorization for the project on the basis of such existing or new rules, regulations, and policies. Unless otherwise specified in the Development Agreement, a Development Agreement shall not exempt the applicant from obtaining future discretionary land use approvals.
+
+C. State and Federal Rules and Regulations. In the event that any regulation or law of the State of California or the United States, enacted or interpreted after a Development Agreement has been entered into prevents or precludes compliance with one or more
+provisions of the Development Agreement, then the Development Agreement may be modified or suspended in the manner and pursuant to the procedures specified in the Development Agreement, as may be necessary to comply with such regulation or law.
+(Added Ord. 2015-39, § 1, eff. 1-9-16).
