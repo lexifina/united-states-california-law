@@ -66,6 +66,32 @@ An accurate statement of the receipts and expenditures of public moneys shall be
 
 *(Sec. 3 added Nov. 5, 1974, by Prop. 8. Res.Ch. 70, 1974.)*
 
+## SEC. 3.5.
+
+(a)No statute amending or adding to the provisions of the Medi-Cal Hospital Reimbursement Improvement Act of 2013 shall become effective unless approved by the electors in the same manner as statutes amending initiative statutes pursuant to subdivision (c) of Section 10 of Article II, except that the Legislature may, by statute passed in each house by roll call vote entered into the journal, two-thirds of the membership concurring, amend or add provisions that further the purposes of the act.
+
+(b)For purposes of this section:
+
+(1)“Act” means the Medi-Cal Hospital Reimbursement Improvement Act of 2013 (enacted by Senate Bill 239 of the 2013–14 Regular Session of the Legislature, and any nonsubstantive amendments to the act enacted by a later bill in the same session of the Legislature).
+
+(2)“Nonsubstantive amendments” shall only mean minor, technical, grammatical, or clarifying amendments.
+
+(3)“Provisions that further the purposes of the act” shall only mean:
+
+(A)Amendments or additions necessary to obtain or maintain federal approval of the implementation of the act, including the fee imposed and related quality assurance payments to hospitals made pursuant to the act;
+
+(B)Amendments or additions to the methodology used for the development of the fee and quality assurance payments to hospitals made pursuant to the act.
+
+(c)Nothing in this section shall prohibit the Legislature from repealing the act in its entirety by statute passed in each house by roll call vote entered into the journal, two-thirds of the membership concurring, except that the Legislature shall not be permitted to repeal the act and replace it with a similar statute imposing a tax, fee, or assessment unless that similar statute is either:
+
+(1)A provision that furthers the purposes of the act as defined herein;
+
+(2)Is approved by the electors in the same manner as statutes amending initiative statutes pursuant to subdivision (c) of Section 10 of Article II.
+
+(d)The proceeds of the fee imposed by the act and all interest earned on such proceeds shall not be considered revenues, General Fund revenues, General Fund proceeds of taxes, or allocated local proceeds of taxes, for purposes of Sections 8 and 8.5 of this article or for the purposes of Article XIIIB. The appropriation of the proceeds in the trust fund referred to in the act for hospital services to Medi-Cal beneficiaries or other beneficiaries in any other similar federal program shall not be subject to the prohibitions or restrictions in Sections 3 or 5 of this article.
+
+*(Sec. 3.5 added Nov. 8, 2016, by Prop. 52. Initiative measure.)*
+
 ## SEC. 4.
 
 The Legislature shall have the power to insure or guarantee loans made by private or public lenders to nonprofit corporations and public agencies, the proceeds of which are to be used for the construction, expansion, enlargement, improvement, renovation or repair of any public or nonprofit hospital, hospital facility, or extended care facility, facility for the treatment of mental illness, or all of them, including any outpatient facility and any other facility useful and convenient in the operation of the hospital and any original equipment for any such hospital or facility, or both.
@@ -230,7 +256,7 @@ Notwithstanding any other provisions of law or this Constitution to the contrary
 
 (g)The Legislature may by statute continue to prohibit certain investments by a retirement board where it is in the public interest to do so, and provided that the prohibition satisfies the standards of fiduciary care and loyalty required of a retirement board pursuant to this section.
 
-(h)As used in this section, the term ‛retirement board‛ shall mean the board of administration, board of trustees, board of directors, or other governing body or board of a public employees’ pension or retirement system; provided, however, that the term ‛retirement board‛ shall not be interpreted to mean or include a governing body or board created after July 1, 1991 which does not administer pension or retirement benefits, or the elected legislative body of a jurisdiction which employs participants in a public employees’ pension or retirement system.
+(h)As used in this section, the term “retirement board” shall mean the board of administration, board of trustees, board of directors, or other governing body or board of a public employees’ pension or retirement system; provided, however, that the term “retirement board” shall not be interpreted to mean or include a governing body or board created after July 1, 1991 which does not administer pension or retirement benefits, or the elected legislative body of a jurisdiction which employs participants in a public employees’ pension or retirement system.
 
 *(Sec. 17 amended Nov. 3, 1992, by Prop. 162. Initiative measure.)*
 
@@ -328,7 +354,7 @@ Nothing contained in this section shall require the legislative body of any such
 
 (f)The funds described in subdivision (b) as General Fund proceeds of taxes are General Fund proceeds of taxes for purposes of Section 8 for the fiscal year to which those proceeds are attributed, but are not deemed to be additional General Fund proceeds of taxes on the basis that the funds are thereafter transferred from the Budget Stabilization Account to the General Fund.
 
-(g)The Controller may utilize funds in the Budget Stabilization Account, that he or she determines to currently be unnecessary for the purposes of this section, to help manage General Fund daily cash flow needs. Any use pursuant to this subdivision shall not interfere with the purposes of the Budget Stabilization Account.
+(g)The Controller may utilize funds in the Budget Stabilization Account, that he or she determines to currently be unnecessary for the purposes of this section, to help manage General Fund daily cashflow needs. Any use pursuant to this subdivision shall not interfere with the purposes of the Budget Stabilization Account.
 
 (h)The annual Budget Act shall include the estimates described in all of the following:
 
@@ -407,3 +433,9 @@ Nothing contained in this section shall require the legislative body of any such
 (B)The maximum amount that may be withdrawn for a budget emergency determined under this paragraph shall not exceed either an amount that would result in a total General Fund expenditure level for a fiscal year that is greater than the highest amount of total General Fund expenditures estimated at the time of enactment of any of the three most recent Budget Acts, as calculated pursuant to subparagraph (A), or any limit imposed by subparagraph (B) of paragraph (2) of subdivision (a).
 
 *(Sec. 22 added Nov. 4, 2014, by Prop. 2. Res.Ch. 1, 2013-14 2nd Ex. Sess.)*
+
+## SEC. 23.
+
+The tax imposed by the California Healthcare, Research and Prevention Tobacco Tax Act of 2016 and the revenue derived therefrom, including investment interest, shall not be considered General Fund revenues for purposes of Section 8 and its implementing statutes, and shall not be considered “General Fund revenues,” “state revenues,” or “General Fund proceeds of taxes” for purposes of subdivisions (a) and (b) of Section 8 and its implementing statutes.
+
+*(Sec. 23 added Nov. 8, 2016, by Prop. 56. Initiative measure.)*
