@@ -171,3 +171,9 @@ If any appropriation category shall be added to or removed from appropriations s
 “Appropriations subject to limitation” of each entity of government shall not include appropriations of revenue from the California Children and Families First Trust Fund created by the California Children and Families First Act of 1998. No adjustment in the appropriations limit of any entity of government shall be required pursuant to Section 3 as a result of revenue being deposited in or appropriated from the California Children and Families First Trust Fund. The surtax created by the California Children and Families First Act of 1998 shall not be considered General Fund revenues for the purposes of Section 8 of Article XVI.
 
 *(Sec. 13 added Nov. 3, 1998, by Prop. 10. Initiative measure.)*
+
+## SEC. 14.
+
+“Appropriations subject to limitation” of each entity of government shall not include appropriations of revenue from the California Healthcare, Research and Prevention Tobacco Tax Act of 2016 Fund created by the California Healthcare, Research and Prevention Tobacco Tax Act of 2016. No adjustment in the appropriations limit of any entity of government shall be required pursuant to Section 3 as a result of revenue being deposited in or appropriated from the California Healthcare, Research and Prevention Tobacco Tax Act of 2016 Fund.
+
+*(Sec. 14 added Nov. 8, 2016, by Prop. 56. Initiative measure.)*
