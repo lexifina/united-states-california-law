@@ -74,13 +74,13 @@ In amending this subdivision, the Legislature and people of the State of Califor
 
 (b)A citizen or class of citizens may not be granted privileges or immunities not granted on the same terms to all citizens. Privileges or immunities granted by the Legislature may be altered or revoked.
 
-*(Subd. (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979.   Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.)*
+*(Subdivision (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979.   Other Source:  Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.)*
 
 ## SEC. 7.5.
 
 Only marriage between a man and a woman is valid or recognized in California.
 
-*(Sec. 7.5 added Nov. 4, 2008, by Prop. 8. Initiative measure.)*
+*(Sec. 7.5 added Nov. 4, 2008, by Prop. 8. Initiative measure.   Note: Ruled unconstitutional per Perry v. Schwarzenegger (N.D.Cal. 2010) 704 F.Supp.2d 921.)*
 
 ## SEC. 8.
 
@@ -383,3 +383,17 @@ In a criminal case, the people of the State of California have the right to due 
 (h)This section shall be self-executing. If any part or parts of this section are found to be in conflict with federal law or the United States Constitution, the section shall be implemented to the maximum extent that federal law and the United States Constitution permit. Any provision held invalid shall be severable from the remaining portions of this section.
 
 *(Sec. 31 added Nov. 5, 1996, by Prop. 209. Initiative measure.)*
+
+## SEC. 32.
+
+(a)The following provisions are hereby enacted to enhance public safety, improve rehabilitation, and avoid the release of prisoners by federal court order, notwithstanding anything in this article or any other provision of law:
+
+(1)Parole Consideration: Any person convicted of a nonviolent felony offense and sentenced to state prison shall be eligible for parole consideration after completing the full term for his or her primary offense.
+
+(A)For purposes of this section only, the full term for the primary offense means the longest term of imprisonment imposed by the court for any offense, excluding the imposition of an enhancement, consecutive sentence, or alternative sentence.
+
+(2)Credit Earning: The Department of Corrections and Rehabilitation shall have authority to award credits earned for good behavior and approved rehabilitative or educational achievements.
+
+(b)The Department of Corrections and Rehabilitation shall adopt regulations in furtherance of these provisions, and the Secretary of the Department of Corrections and Rehabilitation shall certify that these regulations protect and enhance public safety.
+
+*(Sec. 32 added Nov. 8, 2016, by Prop. 57. Initiative measure.)*
