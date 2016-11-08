@@ -1,0 +1,3 @@
+# 5.90.130 Reporting requirements.
+
+A Medical Marijuana Business holding a Business License Permit shall report to the City Manager or his or her designee each of the following within the time specified; provided that if no time is specified, such a report shall be provided within fifteen (15) days of the triggering event: (1) The transfer or change of ownership interest, business manager, or in the permit application at least thirty (30) days before the transfer or change; (2) Sales and taxable transactions and file sales and use tax reports to the City quarterly; (3) A conviction of any disqualifying crime by any applicant of a Medical Marijuana Business. (Measure MM § 4, 11-8-2016)
