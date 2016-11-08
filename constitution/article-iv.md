@@ -64,19 +64,25 @@ Notwithstanding any other provision of this Constitution or existing law, a pers
 
 ## SEC. 5.
 
-(a)Each house shall judge the qualifications and elections of its Members and, by rollcall vote entered in the journal, two thirds of the membership concurring, may expel a Member.
+(a)(1)Each house of the Legislature shall judge the qualifications and elections of its Members and, by rollcall vote entered in the journal, two-thirds of the membership concurring, may expel a Member.
+
+(2)(A)Each house may suspend a Member by motion or resolution adopted by rollcall vote entered in the journal, two-thirds of the membership concurring. The motion or resolution shall contain findings and declarations setting forth the basis for the suspension. Notwithstanding any other provision of this Constitution, the house may deem the salary and benefits of the Member to be forfeited for all or part of the period of the suspension by express provision of the motion or resolution.
+
+(B)A Member suspended pursuant to this paragraph shall not exercise any of the rights, privileges, duties, or powers of his or her office, or utilize any resources of the Legislature, during the period the suspension is in effect.
+
+(C)The suspension of a Member pursuant to this paragraph shall remain in effect until the date specified in the motion or resolution or, if no date is specified, the date a subsequent motion or resolution terminating the suspension is adopted by rollcall vote entered in the journal, two-thirds of the membership of the house concurring.
 
 (b)No Member of the Legislature may accept any honorarium. The Legislature shall enact laws that implement this subdivision.
 
 (c)The Legislature shall enact laws that ban or strictly limit the acceptance of a gift by a Member of the Legislature from any source if the acceptance of the gift might create a conflict of interest.
 
-(d)No Member of the Legislature may knowingly accept any compensation for appearing, agreeing to appear, or taking any other action on behalf of another person before any state government board or agency. If a Member knowingly accepts any compensation for appearing, agreeing to appear, or taking any other action on behalf of another person before any local government board or agency, the Member may not, for a period of one year following the acceptance of the compensation, vote upon or make, participate in making, or in any way attempt to use his or her official position to influence an action or decision before the Legislature, other than an action or decision involving a bill described in subdivision (c) of Section 12 of this article, which he or she knows, or has reason to know, would have a direct and significant financial impact on that person and would not impact the public generally or a significant segment of the public in a similar manner. As used in this subdivision, “public generally” includes an industry, trade, or profession. However, a Member may engage in activities involving a board or agency which are strictly on his or her own behalf, appear in the capacity of an attorney before any court or the Workers’ Compensation Appeals Board, or act as an advocate without compensation or make an inquiry for information on behalf of a person before a board or agency. This subdivision does not prohibit any action of a partnership or firm of which the Member is a member if the Member does not share directly or indirectly in the fee, less any expenses attributable to that fee, resulting from that action.
+(d)No Member of the Legislature may knowingly accept any compensation for appearing, agreeing to appear, or taking any other action on behalf of another person before any state government board or agency. If a Member knowingly accepts any compensation for appearing, agreeing to appear, or taking any other action on behalf of another person before any local government board or agency, the Member may not, for a period of one year following the acceptance of the compensation, vote upon or make, participate in making, or in any way attempt to use his or her official position to influence an action or decision before the Legislature, other than an action or decision involving a bill described in subdivision (c) of Section 12, which he or she knows, or has reason to know, would have a direct and significant financial impact on that person and would not impact the public generally or a significant segment of the public in a similar manner. As used in this subdivision, “public generally” includes an industry, trade, or profession. However, a Member may engage in activities involving a board or agency which are strictly on his or her own behalf, appear in the capacity of an attorney before any court or the Workers’ Compensation Appeals Board, or act as an advocate without compensation or make an inquiry for information on behalf of a person before a board or agency. This subdivision does not prohibit any action of a partnership or firm of which the Member is a member if the Member does not share directly or indirectly in the fee, less any expenses attributable to that fee, resulting from that action.
 
 (e)The Legislature shall enact laws that prohibit a Member of the Legislature whose term of office commences on or after December 3, 1990, from lobbying, for compensation, as governed by the Political Reform Act of 1974, before the Legislature for 12 months after leaving office.
 
 (f)The Legislature shall enact new laws, and strengthen the enforcement of existing laws, prohibiting Members of the Legislature from engaging in activities or having interests which conflict with the proper discharge of their duties and responsibilities. However, the people reserve to themselves the power to implement this requirement pursuant to Article II.
 
-*(Sec. 5 amended June 5, 1990, by Prop. 112. Res.Ch. 167, 1989.   Subd. (b) operative Dec. 3, 1990.)*
+*(Sec. 5 amended June 7, 2016, by Prop. 50. Res.Ch. 127, 2014.)*
 
 ## SEC. 6.
 
@@ -90,7 +96,11 @@ For the purpose of choosing members of the Legislature, the State shall be divid
 
 (b)Each house shall keep and publish a journal of its proceedings. The rollcall vote of the members on a question shall be taken and entered in the journal at the request of 3 members present.
 
-(c)(1)The proceedings of each house and the committees thereof shall be open and public. However, closed sessions may be held solely for any of the following purposes:
+(c)(1)Except as provided in paragraph (3), the proceedings of each house and the committees thereof shall be open and public. The right to attend open and public proceedings includes the right of any person to record by audio or video means any and all parts of the proceedings and to broadcast or otherwise transmit them; provided that the Legislature may adopt reasonable rules pursuant to paragraph (5) regulating the placement and use of the equipment for recording or broadcasting the proceedings for the sole purpose of minimizing disruption of the proceedings. Any aggrieved party shall have standing to challenge said rules in an action for declaratory and injunctive relief, and the Legislature shall have the burden of demonstrating that the rule is reasonable.
+
+(2)Commencing on January 1 of the second calendar year following the adoption of this paragraph, the Legislature shall also cause audiovisual recordings to be made of all proceedings subject to paragraph (1) in their entirety, shall make such recordings public through the Internet within 24 hours after the proceedings have been recessed or adjourned for the day, and shall maintain an archive of said recordings, which shall be accessible to the public through the Internet and downloadable for a period of no less than 20 years as specified by statute.
+
+(3)Notwithstanding paragraphs (1) and (2), closed sessions may be held solely for any of the following purposes:
 
 (A)To consider the appointment, employment, evaluation of performance, or dismissal of a public officer or employee, to consider or hear complaints or charges brought against a Member of the Legislature or other public officer or employee, or to establish the classification or compensation of an employee of the Legislature.
 
@@ -98,13 +108,13 @@ For the purpose of choosing members of the Legislature, the State shall be divid
 
 (C)To confer with, or receive advice from, its legal counsel regarding pending or reasonably anticipated, or whether to initiate, litigation when discussion in open session would not protect the interests of the house or committee regarding the litigation.
 
-(2)A caucus of the Members of the Senate, the Members of the Assembly, or the Members of both houses, which is composed of the members of the same political party, may meet in closed session.
+(4)A caucus of the Members of the Senate, the Members of the Assembly, or the Members of both houses, which is composed of the members of the same political party, may meet in closed session.
 
-(3)The Legislature shall implement this subdivision by concurrent resolution adopted by rollcall vote entered in the journal, two-thirds of the membership of each house concurring, or by statute, and shall prescribe that, when a closed session is held pursuant to paragraph (1), reasonable notice of the closed session and the purpose of the closed session shall be provided to the public. If there is a conflict between a concurrent resolution and statute, the last adopted or enacted shall prevail.
+(5)The Legislature shall implement this subdivision by concurrent resolution adopted by rollcall vote entered in the journal, two-thirds of the membership of each house concurring, or by statute, and in the case of a closed session held pursuant to paragraph (3), shall prescribe that reasonable notice of the closed session and the purpose of the closed session shall be provided to the public. If there is a conflict between a concurrent resolution and statute, the last adopted or enacted shall prevail.
 
 (d)Neither house without the consent of the other may recess for more than 10 days or to any other place.
 
-*(Subd. (c) amended June 5, 1990, by Prop. 112. Res.Ch. 167, 1989.    Operative Dec. 3, 1990.    Entire Sec. 7 was last amended June 8, 1976, by Prop. 14; Res.Ch. 5, 1976.)*
+*(Sec. 7 amended Nov. 8, 2016, by Prop. 54. Initiative measure.)*
 
 ## SEC. 7.5.
 
@@ -116,7 +126,11 @@ In the fiscal year immediately following the adoption of this Act, the total agg
 
 (a)At regular sessions no bill other than the budget bill may be heard or acted on by committee or either house until the 31st day after the bill is introduced unless the house dispenses with this requirement by rollcall vote entered in the journal, three fourths of the membership concurring.
 
-(b)The Legislature may make no law except by statute and may enact no statute except by bill. No bill may be passed unless it is read by title on 3 days in each house except that the house may dispense with this requirement by rollcall vote entered in the journal, two thirds of the membership concurring. No bill may be passed until the bill with amendments has been printed and distributed to the members. No bill may be passed unless, by rollcall vote entered in the journal, a majority of the membership of each house concurs.
+(b)(1)The Legislature may make no law except by statute and may enact no statute except by bill. No bill may be passed unless it is read by title on 3 days in each house except that the house may dispense with this requirement by rollcall vote entered in the journal, two thirds of the membership concurring.
+
+(2)No bill may be passed or ultimately become a statute unless the bill with any amendments has been printed, distributed to the members, and published on the Internet, in its final form, for at least 72 hours before the vote, except that this notice period may be waived if the Governor has submitted to the Legislature a written statement that dispensing with this notice period for that bill is necessary to address a state of emergency, as defined in paragraph (2) of subdivision (c) of Section 3 of Article XIIIB, that has been declared by the Governor, and the house considering the bill thereafter dispenses with the notice period for that bill by a separate rollcall vote entered in the journal, two thirds of the membership concurring, prior to the vote on the bill.
+
+(3)No bill may be passed unless, by rollcall vote entered in the journal, a majority of the membership of each house concurs.
 
 (c)(1)Except as provided in paragraphs (2) and (3) of this subdivision, a statute enacted at a regular session shall go into effect on January 1 next following a 90-day period from the date of enactment of the statute and a statute enacted at a special session shall go into effect on the 91st day after adjournment of the special session at which the bill was passed.
 
@@ -126,7 +140,7 @@ In the fiscal year immediately following the adoption of this Act, the total agg
 
 (d)Urgency statutes are those necessary for immediate preservation of the public peace, health, or safety. A statement of facts constituting the necessity shall be set forth in one section of the bill. In each house the section and the bill shall be passed separately, each by rollcall vote entered in the journal, two thirds of the membership concurring. An urgency statute may not create or abolish any office or change the salary, term, or duties of any office, or grant any franchise or special privilege, or create any vested right or interest.
 
-*(Sec. 8 amended June 5, 1990, by Prop. 109. Res.Ch. 74, 1988.)*
+*(Sec. 8 amended Nov. 8, 2016, by Prop. 54. Initiative measure.)*
 
 ## SEC. 8.5.
 
