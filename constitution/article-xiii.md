@@ -272,18 +272,6 @@ If state boundaries change, the Legislature shall determine how property affecte
 
 *(Sec. 23 added Nov. 5, 1974, by Prop. 8. Res.Ch. 70, 1974.)*
 
-## SEC. 24.
-
-(a)The Legislature may not impose taxes for local purposes but may authorize local governments to impose them.
-
-(b)The Legislature may not reallocate, transfer, borrow, appropriate, restrict the use of, or otherwise use the proceeds of any tax imposed or levied by a local government solely for the local government’s purposes.
-
-(c)Money appropriated from state funds to a local government for its local purposes may be used as provided by law.
-
-(d)Money subvened to a local government under Section 25 may be used for state or local purposes.
-
-*(Sec. 24 amended Nov. 2, 2010, by Prop. 22. Initiative measure.)*
-
 ## SEC. 25.
 
 The Legislature shall provide, in the same fiscal year, reimbursements to each local government for revenue lost because of Section 3(k).
@@ -448,7 +436,7 @@ The Legislature shall pass all laws necessary to carry out the provisions of thi
 
 Neither the State of California nor any of its political subdivisions shall levy or collect a sales or use tax on the sale of, or the storage, use or other consumption in this State of food products for human consumption except as provided by statute as of the effective date of this section.
 
-*(Sec. 34 added Nov. 3, 1992, by Prop. 163.  Initiative measure.   Effective Jan. 1, 1993.)*
+*(Sec. 34 added Nov. 3, 1992, by Prop. 162. Initiative measure.   Effective Jan. 1, 1993.)*
 
 ## SEC. 35.
 
@@ -625,3 +613,15 @@ Neither the State of California nor any of its political subdivisions shall levy
 (2)The Attorney General or local district attorney shall expeditiously investigate, and may seek civil or criminal penalties for, any misuse of moneys from the County Local Revenue Fund 2011 or the Education Protection Account.
 
 *(Sec. 36 amended Nov. 8, 2016, by Prop. 55. Initiative measure.)*
+
+## [SEC. 24.]
+
+(a)The Legislature may not impose taxes for local purposes but may authorize local governments to impose them.
+
+(b)The Legislature may not reallocate, transfer, borrow, appropriate, restrict the use of, or otherwise use the proceeds of any tax imposed or levied by a local government solely for the local government’s purposes.
+
+(c)Money appropriated from state funds to a local government for its local purposes may be used as provided by law.
+
+(d)Money subvened to a local government under Section 25 may be used for state or local purposes.
+
+*(Sec. 24 amended Nov. 2, 2010, by Prop. 22. Initiative measure.)*
