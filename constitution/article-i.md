@@ -74,7 +74,7 @@ In amending this subdivision, the Legislature and people of the State of Califor
 
 (b)A citizen or class of citizens may not be granted privileges or immunities not granted on the same terms to all citizens. Privileges or immunities granted by the Legislature may be altered or revoked.
 
-*(Subdivision (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979.   Other Source:  Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.)*
+*(Subd. (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979.   Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.)*
 
 ## SEC. 7.5.
 
