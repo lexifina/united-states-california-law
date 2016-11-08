@@ -96,7 +96,7 @@ An unmarried person who owns property valued at $5,000 or more, or a married per
 
 (r)No individual residing in the State on the effective date of this amendment who would have been eligible for the exemption provided by the previous section 114 of this article had it not been repealed shall lose eligibility for the exemption as a result of this amendment.
 
-*(Subdivisions (o), (p), and (q) amended Nov. 8, 1988, by Prop. 93. Res.Ch. 68, 1988.   Other Sources:  Entire Sec. 3 (except subdivision (k)) was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974. Subdivision (k) was added Nov. 5, 1974, by Prop. 6; Res.Ch. 77, 1974, third resolved clause.)*
+*(Subds. (o), (p), and (q) amended Nov. 8, 1988, by Prop. 93. Res.Ch. 68, 1988.   Entire Sec. 3 (except subd. (k)) was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974. Subd. (k) was added Nov. 5, 1974, by Prop. 6; Res.Ch. 77, 1974, third resolved clause.)*
 
 ## SEC. 3.5.
 
@@ -116,7 +116,7 @@ The Legislature may exempt from property taxation in whole or in part:
 
 (d)Real property not used for commercial purposes that is reasonably and necessarily required for parking vehicles of persons worshipping on land exempt by Section 3(f).
 
-*(Subdivision (a) amended Nov. 3, 1992, by Prop. 160. Res.Ch. 49, 1992.   Other Source:  Entire Sec. 4 was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974.)*
+*(Subd. (a) amended Nov. 3, 1992, by Prop. 160. Res.Ch. 49, 1992.   Entire Sec. 4 was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974.)*
 
 ## SEC. 5.
 
@@ -142,7 +142,7 @@ To promote the conservation, preservation and continued existence of open space 
 
 To promote the preservation of property of historical significance, the Legislature may define such property and shall provide that when it is enforceably restricted, in a manner specified by the Legislature, it shall be valued for property tax purposes only on a basis that is consistent with its restrictions and uses.
 
-*(Second paragraph added June 8, 1976, by Prop. 7. Res.Ch. 198, 1974.   Other Source:  Entire Sec. 8 was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974.)*
+*(Second paragraph added June 8, 1976, by Prop. 7. Res.Ch. 198, 1974.   Entire Sec. 8 was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974.)*
 
 ## SEC. 8.5.
 
@@ -410,7 +410,7 @@ A corporate or other attorney in fact of each exchange shall annually compute th
 
 (j)This section is not intended to and does not change the law as it has previously existed with respect to the meaning of the words “gross premiums, less return premiums, received” as used in this article.
 
-*(Subdivision (e) repealed and subdivision (g) amended June 8, 1976, by Prop. 6; Res.Ch. 116, 1975. Subdivision (i) amended June 8, 1976, by Prop. 5; Res.Ch. 126, 1975.   Other Source:  Entire Sec. 28 was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974.)*
+*(Subd. (e) repealed and subd. (g) amended June 8, 1976, by Prop. 6; Res.Ch. 116, 1975. Subd. (i) amended June 8, 1976, by Prop. 5; Res.Ch. 126, 1975.   Entire Sec. 28 was added Nov. 5, 1974, by Prop. 8; Res.Ch. 70, 1974.)*
 
 ## SEC. 29.
 
