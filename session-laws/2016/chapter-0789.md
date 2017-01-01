@@ -1,0 +1,3 @@
+# An act to amend Section 18.5 of the Penal Code, relating to sentencing.
+
+(a)Every offense which is prescribed by any law of the state to be punishable by imprisonment in a county jail up to or not exceeding one year shall be punishable by imprisonment in a county jail for a period not to exceed 364 days. This section shall apply retroactively, whether or not the case was final as of January 1, 2015.(b)A person who was sentenced to a term of one year in county jail prior to January 1, 2015, may submit an application before the trial court that entered the judgment of conviction in the case to have the term of the sentence modified to the maximum term specified in subdivision (a).
