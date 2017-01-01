@@ -1,0 +1,5 @@
+# An act to amend Section 8506.2 of the Business and Professions Code, relating to structural pest control.
+
+A “qualifying manager” is the licensed operator or operators designated by a registered company to supervise the daily business of the company and to be physically present at the principal office or branch office location for a minimum of nine days every three consecutive calendar months to supervise and assist the company’s employees. These days shall be documented and provided to the board upon request.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
