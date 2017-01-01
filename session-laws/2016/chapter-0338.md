@@ -1,0 +1,7 @@
+# An act relating to water resources, and making an appropriation therefor, to take effect immediately, bill related to the budget.
+
+Ten million dollars ($10,000,000) from the General Fund is hereby appropriated to the Department of Water Resources for the purposes of a water conveyance tunnel between Lake Nacimiento and Lake San Antonio and spillway modifications at Lake San Antonio to increase storage by approximately 60,000 acre-feet.
+
+The Department of Water Resources shall provide a grant of the ten million dollars ($10,000,000) appropriated for the purposes of a water conveyance tunnel between Lake Nacimiento and Lake San Antonio and spillway modifications at Lake San Antonio to the Monterey County Water Resources Agency for the purposes of constructing, in accordance with the design-build process authorized by Section 11.1 of the Monterey County Water Resources Agency Act (Chapter 1159 of the Statutes of 1990, as amended by Chapter 865 of the Statutes of 2014), the water conveyance tunnel and spillway modifications in order to maximize water storage, water supply, flood management, and groundwater recharge at Lake Nacimiento and Lake San Antonio, within the Salinas River groundwater basin, and the Salinas Valley.
+
+This act is a bill providing for appropriations related to the Budget Bill within the meaning of subdivision (e) of Section 12 of Article IV of the California Constitution, has been identified as related to the budget in the Budget Bill, and shall take effect immediately.
