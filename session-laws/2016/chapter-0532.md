@@ -1,0 +1,3 @@
+# An act relating to transportation.
+
+(a)Notwithstanding subdivision (f) of Section 7104.2 of the Revenue and Taxation Code or any other provision of law, the City of El Monte shall have until June 30, 2021, to meet the maintenance of effort requirement applicable to cities in order to receive a streets and roads allocation from the Transportation Investment Fund for any fiscal year between 2006–07 and 2010–11, inclusive.(b)The Legislature finds and declares that a special law is necessary and that a general law cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique transportation funding needs in the City of El Monte.
