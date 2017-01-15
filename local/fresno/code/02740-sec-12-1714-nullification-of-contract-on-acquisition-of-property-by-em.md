@@ -1,0 +1,3 @@
+# SEC. 12-1714. NULLIFICATION OF CONTRACT ON ACQUISITION OF PROPERTY BY EMINENT DOMAIN.
+
+In the event that property subject to contract under this article is acquired in whole or in part by eminent domain or other acquisition by any entity authorized to exercise the power of eminent domain, and the acquisition is determined by the city to frustrate the purpose of the contract, such contract shall be canceled and no fee shall be imposed under Section 12-1712. Such contract shall be deemed null and void for all purposes of determining the value of the property so acquired. (Added Ord. 2016-51, § 1, eff. 1-15-17).
