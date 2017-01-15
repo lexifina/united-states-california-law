@@ -1,0 +1,18 @@
+# Chap 15 Art 12 Div 01, Mid-City Communities - General Rules
+
+Ch. Art. Div.  
+15 12 1 1 
+ 
+San Diego Municipal Code                                           Chapter 15: Planned Districts   
+(2-2017) 
+ 
+ 
+ 
+Article 12:  Mid-City Communities Planned District 
+(“Mid-City Communities Planned District” added 3-27-2007 by O-19598 N.S.) 
+(Repealed 12-16-2016 by O-20768 N.S.; effective 1-15-2017.) 
+ 
+ 
+Division 1:  General Rules 
+(“General Rules” added 3-27-2007 by O-19598 N.S.) 
+(Repealed 12-16-2016 by O-20768 N.S.; effective 1-15-2017.)
