@@ -1,0 +1,22 @@
+# SEC. 6-305. PAYMENT OF SEWER CHARGES AND LOANS.
+
+(a) The amount of any sewer connection charges or sewer facility charges prescribed under the provisions of this article shall be deemed a debt owing to the city which, until paid, shall be a continuing obligation of the owner of such property for connection to the regional sewer system. Any person who makes a connection to the regional sewer system without having paid such charges in full or having accomplished the execution, acceptance and recording of an agreement to pay therefor as herein provided, shall be liable in an action in the name of the city in any court of competent jurisdiction for the amount of such charge. The conviction or punishment of any person for connecting to the regional sewer system without obtaining a permit shall not relieve such person from paying the charges due and unpaid at the time of such conviction.
+
+(b) This section shall neither apply to the construction or payment for sewers which have been provided for under procedures regulating the division of land or the connection of sewers to property owned by a government or governmental agency, nor whenever the Council or Board of Supervisors of the county, whichever is applicable, has adopted a resolution of intention to construct improvements by special assessments within a district which includes said lot.
+
+(c) Payment of sewer connection charges or sewer facility charges together with interest on the unpaid balance, payable because of connection of existing single-family residences anywhere in the City's service area, and commercial or industrial development in the Enterprise Zone, may be deferred by an agreement between the property owner and the city, to pay such charges together with interest on the unpaid balance, over a period of not more than fifteen years, in accordance with the following provisions:
+
+(1) The agreement shall provide for substantially equal monthly installments amortized over a period of not more than fifteen years, at a rate of interest as periodically established by the Controller and adopted by the Council in the Master Fee Resolution.
+(2) The sewer connection charges which may be deferred, and limitations, if any, on the amounts that may be deferred, shall be as established in the Master Fee Resolution.
+
+(3) The agreement shall be of a form and content prescribed by the Controller and approved by the City Attorney.
+
+(4) The agreement shall be signed by all persons having a record title interest in the real property being served by the city sewer system, to which connection is requested, and shall include the legal description of the property.
+
+(5) The agreement shall provide that the whole, or any part of the balance of charges due at any time under the agreement may be accelerated and paid at any time, at the option of the payer.
+
+(d) The agreement provided for in subdivision (c) above shall be in the form of a covenant running with the land, and shall establish a lien against the property in favor of the city in the amount of all deferred charges, and shall be recorded in the office of the Fresno County Recorder.
+
+(e) The agreement and lien shall be enforceable by the city in any manner available at law or in equity, including but not limited to private foreclosure and sale of the property in the manner provided by Section 2924 of the California Civil Code.
+
+(f) Notwithstanding subsections (a) through (e) of this section and in addition thereto, Council may establish by resolution a program, policies and procedures loaning annually allocated and available funds, not to exceed specified dollar caps, for the cost to abandon existing single family residential septic tanks and cesspools, and install and connect a privately owned sewer line/house branch from the single family residence to the City sewer. (Orig. Ord. 4726; Am. Ord. 5777, 1960; Am. Ord. 5834, 1960; Am. Ord. 6261, 1963; Am. Ord. 6466, 1964; Am. Ord. 6821, 1966; Am. Ord. 6882, 1966; Added Ord. 67-48, 1967; Am. Ord. 67—49, 1967; Am. Ord. 72-140, 1972; Am. Ord. 75-69, § 5, eff. 7-27-75; Am. Ord. 80-115, § 100, Eff. 8-8-80; Am. Ord. 82-22, § 2, eff. 3-19-82; Am. Ord. 90-61, § 1, eff. 7-27-90; Am. Ord. 91-51, § 1, eff. 6-14-91; Am. Ord. 98-87, §§ 8, 9, 1-9-99; Am. Ord. 2003-35, § 1, eff. 5-30-03; Am. Ord. 2003-75, § 1, eff. 10-5-03; Am. Ord. 2011-14, § 1, eff. 6-11-11; Am. Ord. 2016-52, § 1, eff. 1-16-17).
