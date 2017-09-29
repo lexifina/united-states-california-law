@@ -1,0 +1,7 @@
+# SEC. 10-1704. PERMIT FOR SPECIAL EVENTS REQUIRED.
+
+The City Manager may, in his or her discretion, issue a permit to establish, maintain and operate a camp or a camp facility in connection with a special event. A special event is intended to include, but not be limited to, programs operated by the departments of the city, youth or school events, marathons or other sporting events and scouting activities. The City Manager may consult with various city departments, the health officer and the public prior to issuing any temporary permit. Each department or person consulted may provide comments regarding any health, safety or public welfare concerns and provide recommendations pertaining to the issuance, denial or conditioning of the permit. The City may establish a reasonable fee, to be paid in advance by the applicant. The fee shall be returned if the application is denied. In exercising his or her discretion to issue a temporary permit, the City Manager may consider any facts or evidence bearing on the sanitary, health, safety and welfare conditions on or surrounding the area or tract of land upon which the proposed temporary camp or camp facility is to be located.
+
+Any person who establishes, maintains or operates a camp or camp facility without a permit is guilty of a misdemeanor and constitutes a public nuisance. In addition to remedies provided in Penal Code section 370 et seq., the City Attorney may institute civil actions to abate a public nuisance under this article.
+
+(Added Ord. 2017-40, § 1, eff. 9-29-17)
