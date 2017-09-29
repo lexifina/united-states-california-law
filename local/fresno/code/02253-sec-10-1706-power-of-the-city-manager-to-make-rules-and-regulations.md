@@ -1,0 +1,5 @@
+# SEC. 10-1706. POWER OF THE CITY MANAGER TO MAKE RULES AND REGULATIONS.
+
+The City Manager is further empowered to ascertain that the operation or maintenance of any camp or camp facilities to which a temporary permit shall apply will in no way jeopardize the public health, safety or welfare and for this purpose may make additional rules and regulations pertaining to their establishment, operation or conduct. The City Manager may also impose conditions on the establishment, maintenance and operation of the camp or camp facility, including, but not limited to, security, sanitation facilities, the number of occupants, posting of bonds or deposits, insurance, quiet hours, duration of the permit, and permitted activities on the premises. When the City Manager shall issue any permit under the terms of section 10-1704 of this article, the same may be revoked at any time thereafter by the City Manager if the City Manager becomes satisfied that the maintenance or continuing operation of the camp or camp facilities is adverse to the public health, safety and welfare.
+
+(Added Ord. 2017-40, § 1, eff. 9-29-17)
