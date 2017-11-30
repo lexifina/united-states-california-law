@@ -1,0 +1,7 @@
+# SEC. 9-3205. INDEMNIFICATION AND INSURANCE REQUIREMENTS.
+
+(a) Prior to the issuance of a pedicab owner permit, the permit applicant and authorized officer of the sponsoring organization (if any), must sign an agreement to reimburse the city for any costs incurred by it in repairing damage to city property occurring in connection with the operation of permittee’s pedicabs proximately caused by the actions of the permittee, its officers, employees, agents, customers, or any person who was under the permittee’s control insofar as permitted by law. The agreement shall also provide that the permittee shall hold harmless, indemnify, and defend the city, its officials, members, agents, and employees against any claims, costs, damages, demands, liability and notices, or any of these, arising or resulting from any damage or injury proximately caused by actions of the permittee in connection with the operation of permittee’s pedicabs, regardless of whether the city is actively negligent or passively negligent, except for those claims, costs, damages, demands, liability and notices, or any of these, caused solely by the negligence or willful misconduct of the city.
+
+(b) During the term of a pedicab owner permit, the pedicab owner shall maintain in full force and effect, at no cost to the city, insurance as required and determined by the City of Fresno Risk Manager, or designee, at the time of application.
+
+(Added Ord. 2017-58, eff. 11-30-17).
