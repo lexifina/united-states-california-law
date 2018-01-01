@@ -1,0 +1,5 @@
+# An act to add Section 50466 to the Health and Safety Code, relating to housing.
+
+This act shall be known, and may be cited, as the Pet Friendly Housing Act of 2017.
+
+(a)The department shall require each housing development that is financed on or after January 1, 2018, pursuant to this division, to authorize a resident of the housing development to own or otherwise maintain one or more common household pets within the resident’s dwelling unit, subject to applicable state laws and local government ordinances related to public health, animal control, and animal anticruelty.(b)For purposes of this section, “common household pet” means a domesticated animal, such as a dog or cat, that is commonly kept in the home for pleasure rather than for commercial purposes.(c)Nothing in this section shall be construed to limit or otherwise affect other statutes or laws that require reasonable accommodations to be made for an individual with a disability who maintains an animal to provide assistance, service, or support.
