@@ -1,0 +1,5 @@
+# An act to add Section 35292.6 to the Education Code, relating to feminine hygiene products.
+
+(a)A public school maintaining any combination of classes from grade 6 to grade 12, inclusive, that meets the 40-percent pupil poverty threshold required to operate a schoolwide program pursuant to Section 6314(a)(1)(A) of Title 20 of the United States Code shall stock at least 50 percent of the school’s restrooms with feminine hygiene products at all times.(b)A public school described in subdivision (a) shall not charge for any menstrual products provided to pupils, including, but not limited to, feminine hygiene products.(c)For purposes of this section, “feminine hygiene products” means tampons and sanitary napkins for use in connection with the menstrual cycle.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
