@@ -1,0 +1,5 @@
+# An act to amend Section 612 of, and to add Section 21118 to, the Vehicle Code, relating to tour buses.
+
+(a)“Tour bus” means a bus, which is operated by or for a charter-party carrier of passengers, as defined in Section 5360 of the Public Utilities Code, or a passenger stage corporation, as defined in Section 226 of the Public Utilities Code.(b)“Tour bus” includes a bus described in subdivision (a) that has had its roof substantially structurally modified or removed.
+
+(a)A local authority may adopt rules and regulations by ordinance or resolution to restrict the routes or streets upon which a tour bus described in subdivision (b) of Section 612 may be operated, if the local authority determines that it is unsafe to operate those vehicles on those routes or streets.(b)A local authority may adopt rules and regulations by ordinance or resolution to prohibit the use of loudspeakers or public address systems by a tour bus described in subdivision (b) of Section 612, and instead require the use of headphones or similar devices by passengers for any information or presentation provided for the passengers.
