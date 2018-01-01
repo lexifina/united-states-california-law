@@ -1,0 +1,3 @@
+# An act to add Section 106.5 to the Fish and Game Code, relating to fish and wildlife.
+
+The commission shall form a tribal committee from its membership consisting of at least one commissioner. The committee shall report to the commission from time to time on its activities and shall make recommendations on all tribal matters considered by the commission. The committee or its designee shall, to the extent practicable, attend meetings of the department staff, including meetings of the department staff with interested parties, in which significant tribal management documents are being developed.
