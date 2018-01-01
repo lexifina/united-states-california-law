@@ -1,0 +1,5 @@
+# An act to add Section 41514.1 to the Health and Safety Code, relating to nonvehicular air pollution.
+
+(a)For purposes of this section, “health facility” has the same meaning as defined in Section 1250, but includes only those facilities described in subdivision (a), (b), (c), (d), (f), (g), or (k) of that section.(b)A health facility shall test and maintain each of its diesel backup generators and standby systems in conformance with the edition of the National Fire Protection Association 110: Standard for Emergency and Standby Power Systems adopted by the Life Safety Code and the federal Centers for Medicare and Medicaid Services.(c)Nothing in this section affects the authority of the state board or a district to regulate diesel backup generators owned by a health facility.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because a local agency or school district has the authority to levy service charges, fees, or assessments sufficient to pay for the program or level of service mandated by this act, within the meaning of Section 17556 of the Government Code.
