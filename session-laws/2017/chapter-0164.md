@@ -1,0 +1,3 @@
+# An act to add Section 2191.10 to the Revenue and Taxation Code, relating to taxation.
+
+Notwithstanding any other law, the board of supervisors of a county may adopt an ordinance or resolution to provide that a tax on real or personal property is not a lien against the property assessed or the assessee and shall not be recorded by the tax collector if the amount of the tax assessed against the property or the assessee is less than an amount set by that ordinance or resolution, up to two hundred dollars ($200), excluding any interest, penalties, or other fees. This section does not authorize a county to exempt any property from taxation, and does not relieve the taxpayer from the obligation to pay any tax.
