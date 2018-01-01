@@ -1,0 +1,3 @@
+# An act to amend Section 10 of the Elections Code, relating to elections.
+
+(a)The Secretary of State is the chief elections officer of the state, and has the powers and duties specified in this code and Section 12172.5 of the Government Code.(b)(1)The Secretary of State shall make reasonable efforts to do all of the following:(A)Promote voter registration to eligible voters.(B)Encourage eligible voters to vote.(C)Promote pre-registration to eligible citizens.(D)Promote civic learning and engagement to prepare students and new citizens to register to vote and to vote.(2)In undertaking these efforts, the Secretary of State shall prioritize communities that have been historically underrepresented in voter registration or voting.
