@@ -1,0 +1,7 @@
+# An act to amend Section 29321 of, and to add Section 29322 to, the Food and Agricultural Code, relating to bees.
+
+Any hive or comparable apparatus that is not occupied by a live bee colony, and that is accessible to bees, is a public nuisance. The hive or apparatus shall be subject to abatement in the manner provided for in Article 14 (commencing with Section 29200).
+
+(a)The governing board of a city, county, or city and county may, by ordinance, establish procedures for the abatement of a hive or comparable apparatus where Africanized or overly defensive honey bees are present.(b)In the absence of a local ordinance adopted pursuant to subdivision (a), if a commissioner determines that the presence of Africanized or overly defensive honey bees in a hive is a public nuisance or if Africanized or overly defensive honey bees from a hive are entering land other than the land upon which the hive is located so as to endanger the public health, safety, or welfare or so as to create an unreasonable interference with the use of the property of others, the commissioner may take any action necessary to abate the public nuisance, including, but not limited to, moving, selling, destroying, or otherwise disposing of the infested hive in accordance with local administrative procedures.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
