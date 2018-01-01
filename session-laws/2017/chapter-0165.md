@@ -1,0 +1,7 @@
+# An act to amend Section 68074 of the Education Code, relating to public postsecondary education.
+
+(a)A student who is a natural or adopted child, stepchild, or spouse who is a dependent of a member of the Armed Forces of the United States stationed in this state on active duty is entitled to resident classification only for the purpose of determining the amount of tuition and fees.(b)If that member of the Armed Forces of the United States, whose dependent natural or adopted child, stepchild, or spouse is in attendance at, or has been admitted to, a public postsecondary institution, (1) is thereafter transferred on military orders to a place outside this state where the member continues to serve in the Armed Forces of the United States, or (2) is thereafter retired as an active member of the Armed Forces of the United States, the student dependent shall not lose his or her resident classification so long as he or she remains continuously enrolled at that institution.
+
+The Legislature hereby requests the Regents of the University of California to establish the same residency benefits for students enrolled at the University of California as those enacted by Section 1 of this act.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
