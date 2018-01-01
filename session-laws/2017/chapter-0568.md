@@ -1,0 +1,3 @@
+# An act to add and repeal Section 54238.9 of the Government Code, relating to highways.
+
+(a)The Department of Transportation shall not increase the rent of a tenant who resides in a surplus residential property located within the State Route 710 corridor in the County of Los Angeles and who participates in the Affordable Rent Program administered by the department pursuant to Article 1 of Chapter 24 of Division 2 of Title 21 of the California Code of Regulations, Sections 2653 to 2658, inclusive.(b)This section shall remain in effect only until January 1, 2020, and as of that date is repealed.
