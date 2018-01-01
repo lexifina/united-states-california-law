@@ -1,0 +1,5 @@
+# An act to add Section 36.5 to the Revenue and Taxation Code, relating to taxation.
+
+(a)Whenever this code requires the tax collector to publish a notice in a newspaper, the tax collector shall also provide notice on the tax collector’s regularly maintained Internet Web site.(b)Any notice provided on the tax collector’s Internet Web site pursuant to this section shall be available for at least the same amount of time as the notice is required to be published in a newspaper.(c)The notice required pursuant to subdivision (a) shall be provided using either of the following methods:(1)By posting a copy of the newspaper containing the notice in a format that is downloaded in PDF format.(2)By providing a link to the Internet Web site of the newspaper containing the notice.(d)For purposes of this section, “newspaper” means a newspaper of general circulation.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
