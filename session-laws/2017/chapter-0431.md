@@ -1,0 +1,5 @@
+# An act to add Section 454.54 to the Public Utilities Code, relating to electricity.
+
+In addition to the requirements of Section 454.52, the integrated resource plan of each load-serving entity shall contribute to a diverse and balanced portfolio of resources needed to ensure a reliable electricity supply that provides optimal integration of renewable energy resources in a cost-effective manner, meets the emissions reduction targets for greenhouse gases described in subparagraph (A) of paragraph (1) of subdivision (a) of Section 454.52, and prevents cost shifting among load-serving entities.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
