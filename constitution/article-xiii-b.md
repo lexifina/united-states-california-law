@@ -36,7 +36,7 @@ The appropriations limit for any fiscal year pursuant to Sec. 1 shall be adjuste
 
 (2)In the event an emergency is declared by the Governor, appropriations approved by a two-thirds vote of the legislative body of an affected entity of government to an emergency account for expenditures relating to that emergency shall not constitute appropriations subject to limitation. As used in this paragraph, “emergency” means the existence, as declared by the Governor, of conditions of disaster or of extreme peril to the safety of persons and property within the State, or parts thereof, caused by such conditions as attack or probable or imminent attack by an enemy of the United States, fire, flood, drought, storm, civil disorder, earthquake, or volcanic eruption.
 
-*(Subdivision (c) amended June 5, 1990, by Prop. 111. Res.Ch. 66, 1989.   Effective July 1, 1990.   Other Source:  Entire Sec. 3 was added Nov. 6, 1979, by Prop. 4; initiative measure.)*
+*(Subd. (c) amended June 5, 1990, by Prop. 111. Res.Ch. 66, 1989.   Effective July 1, 1990.   Entire Sec. 3 was added Nov. 6, 1979, by Prop. 4; initiative measure.)*
 
 ## SEC. 4.
 
