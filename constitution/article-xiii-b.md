@@ -36,7 +36,7 @@ The appropriations limit for any fiscal year pursuant to Sec. 1 shall be adjuste
 
 (2)In the event an emergency is declared by the Governor, appropriations approved by a two-thirds vote of the legislative body of an affected entity of government to an emergency account for expenditures relating to that emergency shall not constitute appropriations subject to limitation. As used in this paragraph, “emergency” means the existence, as declared by the Governor, of conditions of disaster or of extreme peril to the safety of persons and property within the State, or parts thereof, caused by such conditions as attack or probable or imminent attack by an enemy of the United States, fire, flood, drought, storm, civil disorder, earthquake, or volcanic eruption.
 
-*(Subd. (c) amended June 5, 1990, by Prop. 111. Res.Ch. 66, 1989.   Effective July 1, 1990.   Entire Sec. 3 was added Nov. 6, 1979, by Prop. 4; initiative measure.)*
+*(Subdivision (c) amended June 5, 1990, by Prop. 111. Res.Ch. 66, 1989.   Effective July 1, 1990.   Other Source:  Entire Sec. 3 was added Nov. 6, 1979, by Prop. 4; initiative measure.)*
 
 ## SEC. 4.
 
@@ -170,10 +170,16 @@ If any appropriation category shall be added to or removed from appropriations s
 
 “Appropriations subject to limitation” of each entity of government shall not include appropriations of revenue from the California Children and Families First Trust Fund created by the California Children and Families First Act of 1998. No adjustment in the appropriations limit of any entity of government shall be required pursuant to Section 3 as a result of revenue being deposited in or appropriated from the California Children and Families First Trust Fund. The surtax created by the California Children and Families First Act of 1998 shall not be considered General Fund revenues for the purposes of Section 8 of Article XVI.
 
-*(Sec. 13 added Nov. 3, 1998, by Prop. 10. Initiative measure.)*
+*(Sec. 13 added Nov. 3, 1998, by Prop. 10. Initiative measure.   Effective on date election results were certified.)*
 
 ## SEC. 14.
 
 “Appropriations subject to limitation” of each entity of government shall not include appropriations of revenue from the California Healthcare, Research and Prevention Tobacco Tax Act of 2016 Fund created by the California Healthcare, Research and Prevention Tobacco Tax Act of 2016. No adjustment in the appropriations limit of any entity of government shall be required pursuant to Section 3 as a result of revenue being deposited in or appropriated from the California Healthcare, Research and Prevention Tobacco Tax Act of 2016 Fund.
 
 *(Sec. 14 added Nov. 8, 2016, by Prop. 56. Initiative measure.)*
+
+## SEC. 15.
+
+“Appropriations subject to limitation” of each entity of government shall not include appropriations of revenues from the Road Maintenance and Rehabilitation Account created by the Road Repair and Accountability Act of 2017, or any other revenues deposited into any other funds pursuant to the act. No adjustment in the appropriations limit of any entity of government shall be required pursuant to Section 3 as a result of revenues being deposited in or appropriated from the Road Maintenance and Rehabilitation Account created by the Road Repair and Accountability Act of 2017 or any other account pursuant to the act.
+
+*(Sec. 15 added June 5, 2018, by Prop. 69. Res.Ch. 30, 2017.)*
