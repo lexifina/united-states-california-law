@@ -1,0 +1,6 @@
+# SEC. 14-2412. INDEMNIFICATION AGREEMENT.
+
+Prior to the issuance of a special event permit, the permit applicant and authorized officer of the sponsoring organization (if any), must sign an agreement to reimburse the City of Fresno for any costs incurred by it in repairing damage to city property occurring in connection with the permitted event proximately caused by the actions of the permittee/sponsoring organization, its officers, employees, or agents, or any person who was, under the permittee's/sponsoring organization's control insofar as permitted by law. The agreement shall also provide that the permittee/sponsoring organization shall hold harmless, indemnify and defend the City of Fresno, its officials, members, agents and employees against any claims, costs, damages, demands, liability and notices, or any of these, arising or resulting
+from any damage or injury proximately caused by actions of the permittee/sponsoring organization in connection with the permitted event. Persons who merely join in a parade or event are not considered by that reason alone to be "under the control" of the permittee/sponsoring organization.
+
+(Added Ord. 87-76, § 3, eff. 6-16-87; Am. Ord. 2018-39, § 9, eff. 7-27-18).
