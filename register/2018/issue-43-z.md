@@ -1,0 +1,702 @@
+# California Regulatory Notice Register 2018, No. 43-Z — Summary of Regulatory Actions Filed with the Secretary of State
+
+Summary of Regulatory Actions lists regulations filed with the Secretary of State on the dates indicated. Copies of the regulations may be obtained by
+contacting the agency or from the Secretary of State,
+Archives, 1020 O Street, Sacramento, CA 95814, (916)
+653−7715. Please have the agency name and the date
+filed (see below) when making a request.
+File# 2018−1003−01
+BOARD OF EDUCATION
+Conflict−of−Interest Code
+This is a Conflict−of−Interest code filing that has
+been approved by the Fair Political Practices Commission and is being submitted for filing with the Secretary
+of State and Printing only.
+Title 5
+AMEND: 18600
+Filed 10/17/2018
+Effective 11/16/2018
+Agency Contact: Donna Neville (916) 319−0827
+File# 2018−0831−01
+BOARD OF FORESTRY AND FIRE PROTECTION
+Cumulative Impacts Assessment Checklist Technical
+Rule Addendum No. 2 and Appendix Amendments
+This action amends the Technical Rule Addendum
+No. 2 and Appendix guidelines used by Registered Professional Foresters to aid in the assessment of potential
+timber management plan impacts under the California
+Environmental Quality Act (CEQA), particularly with
+respect to greenhouse gas emissions and cumulative
+impacts resulting from timber harvesting.
+Title 14
+AMEND: 895, 895.1, 912.9, 932.9, 952.9
+Filed 10/15/2018
+Effective 01/01/2019
+Agency Contact: Eric Hedge (916) 653−9633
+File# 2018−1010−03
+BOARD OF FORESTRY AND FIRE PROTECTION
+Emergency Rulemaking to Facilitate Post Fire
+Recovery (Napa, Sonoma, Mendocino)
+In this second emergency readopt rulemaking, the
+Board of Forestry and Fire Protection (the “Board”) is
+providing an exemption from the plan preparation and
+submission requirements and from the completion report and stocking report requirements of the Z’berg−
+Nejedly Forest Practice Act of 1973 (Public Resources
+Code section 4511, et seq.) (the “Act”) to persons engaging in specified forest management activities. This
+exemption includes cutting or removing dead or dying
+trees when the trees are within 300 feet of an Approved
+and Legally Permitted Structure that was damaged or
+destroyed by wildfire during the October 2017 Northern California wildfires in Mendocino, Napa, and Sonoma Counties.
+Title 14
+AMEND: 1038
+Filed 10/16/2018
+Effective 10/24/2018
+Agency Contact: Eric Hedge (916) 653−9633
+File# 2018−0907−05
+BOARD OF REGISTERED NURSING
+Fees Increase
+In this regular rulemaking, the Board of Registered
+Nursing is revising fees charged for initial licensure and
+certification applications, temporary licenses, interim
+permits, license and certificate renewals, delinquent renewals, returned checks, and other services.
+Title 16
+AMEND: 1417
+Filed 10/15/2018
+Effective 10/15/2018
+Agency Contact: Dean Fairbanks (916) 574−7684
+File# 2018−0905−02
+DEPARTMENT OF CORRECTIONS AND
+REHABILITATION
+Inmate Work/Privilege Groups and Computation of
+Term and Credit
+
+This timely Certificate of Compliance filing by the
+Department of Corrections and Rehabilitation makes
+permanent OAL File Nos. 2017−1212−02EON and
+2018−0518−03EON. This action (1) clarifies procedures for assigning inmates to work groups, privilege
+groups and special assignments; (2) clarifies how hospitalizations and unassigned statuses impact assignments; (3) specifies credit earning eligibility of inmates
+placed in segregated housing; (4) implements processes
+for awarding Good Conduct Credit; and (5) adopts definitions and guidelines related to the computation of
+term and credits.
+Title 15
+ADOPT: 3371.1
+AMEND: 3043.7, 3044
+REPEAL: 3371.1
+Filed 10/17/2018
+Effective 10/17/2018
+Agency Contact: Laura Lomonaco (916) 445−2217
+File# 2018−0924−03
+DEPARTMENT OF FORESTRY AND FIRE
+PROTECTION
+Amendment to CAL FIRE Conflict−of−Interest Code
+This is a Conflict−of−Interest code filing that has
+been approved by the Fair Political Practices Commission and is being submitted for filing with the Secretary
+of State and Printing only.
+Title 14
+AMEND: 890
+Filed 10/16/2018
+Effective 11/15/2018
+Agency Contact: Toby A. McCartt (916) 657−0561
+File# 2018−0905−01
+DEPARTMENT OF MOTOR VEHICLES
+Appendix of Approved Identity Documents
+This change without regulatory effect filing by the
+Department of Motor Vehicles adds the Republic of Fiji
+passport to the list of documents that have been deemed
+to provide satisfactory proof of an applicant’s identity
+for purposes of subdivision (b) of section 16.04.
+Title 13
+AMEND: Appendix (Article 2.0)
+Filed 10/10/2018
+Agency Contact: Randi Calkins (916) 657−8898
+File# 2018−0830−03
+DEPARTMENT OF PUBLIC HEALTH
+CLPP $12 Fee Increase (Section 100)
+The Department of Public Health submitted this action without regulatory effect, pursuant to California
+Code of Regulations, title 1, section 100, to amend the
+fee for the application of lead−related construction certifications from $75.00 to $87.00 in a regulation that establishes these fees and in a corresponding incorporated
+by reference application form. The change in these fees
+is authorized in Health and Safety Code section
+105250.1, as amended in A.B. 1810 (Stats.2018, c. 34).
+Additional, non−regulatory amendments are also proposed for the subject regulation of this action.
+Title 17
+AMEND: 35095
+Filed 10/10/2018
+Agency Contact: Linda M. Cortez (916) 440−7807
+File# 2018−0829−01
+OCCUPATIONAL SAFETY AND HEALTH (CAL−
+OSHA) DIVISION
+Portable Amusement Ride Fees
+This action establishes the hourly rate for Division
+engineers to perform certain specified services for owners and operators of portable amusement rides. This action effectively makes permanent the identical language proposed as an emergency regulation in OAL no.
+2017−0623−03EFP (later readopted in OAL nos.
+2017−1215−03EFP and 2018−0309−01EFP), which
+lapsed and expired by operation of law on June 19,
+2018.
+Title 8
+AMEND: 344.18
+Filed 10/10/2018
+Effective 10/10/2018
+Agency Contact:
+Christopher Grossgart (510) 286−7348
+File# 2018−1005−04
+STATE ALLOCATION BOARD
+Leroy F. Greene School Facilities Act of 1998; New
+Construction (NC) Application Processing
+The State Allocation Board submitted this emergency readoption action to keep in effect emergency
+amendments to a regulation relating to the processing of
+new construction funding applications submitted by
+California school districts.
+Title 2
+AMEND: 1859.51(e)
+Filed 10/11/2018
+Effective 10/16/2018
+Agency Contact: Lisa Jones (916) 376−1753
+File# 2018−1010−04
+VETERINARY MEDICAL BOARD
+Fee Schedule
+This action readopts the prior emergency rulemaking
+that increased various types of examination and licensure fees for veterinarians, registered veterinary technicians, and veterinary premises. (See OAL file nos.
+2018−0221−03E, 2018−0726−03EE.)
+Title 16
+AMEND: 2070, 2071
+Filed 10/16/2018
+Effective 12/05/2018
+Agency Contact:
+Amanda Drummond (916) 515−5238
+CCR CHANGES FILED
+WITH THE SECRETARY OF STATE
+WITHIN May 16, 2018 TO
+October 17, 2018
+All regulatory actions filed by OAL during this period are listed below by California Code of Regulations
+titles, then by date filed with the Secretary of State, with
+the Manual of Policies and Procedures changes adopted
+by the Department of Social Services listed last. For further information on a particular file, contact the person
+listed in the Summary of Regulatory Actions section of
+the Notice Register published on the first Friday more
+than nine days after the date filed.
+Title 1
+05/21/18 AMEND: 44
+Title 2
+10/11/18 AMEND: 1859.51(e)
+09/27/18 AMEND: 43000, 43001, 43002, 43003,
+43004, 43005, 43006, 43007, 43008,
+43009
+09/26/18 AMEND: 1859.2, 1859.51(j), 1859.70,
+1859.82, 1859.93.1
+09/26/18 AMEND: 59760
+09/24/18 AMEND: 18700.2
+09/20/18 AMEND: 559.885
+09/20/18 ADOPT: 211.2 AMEND: 211
+09/13/18 ADOPT: 21902, 21903.6 AMEND:
+21902 (renumbered to 21901), 21903,
+21904, 21905, 21905.5
+09/11/18 AMEND: 1859.77.3
+08/02/18 ADOPT: 59830
+08/01/18 AMEND: 58200
+07/17/18 REPEAL: 2600, 2601, 2602, 2603, 2604,
+2605, 2606, 2700, 2701, 2702, 2703,
+2704, 2705
+07/03/18 ADOPT: 18308, 18308.1, 18308.2,
+18308.3
+06/21/18 AMEND: 1859.190, 1859.194,
+1859.195, 1859.198
+06/19/18 AMEND: 554.7
+05/17/18 ADOPT: 11027.1 AMEND: 11028
+05/16/18 ADOPT: 20150, 20151, 20152, 20153,
+20154, 20155, 20156, 20157, 20158,
+20159, 20160, 20161, 20162, 20163,
+20164, 20165
+Title 3
+10/08/18 AMEND: 3591.12
+10/02/18 AMEND: 3591.12
+09/13/18 AMEND: 6502
+09/12/18 AMEND: 3591.13
+09/12/18 AMEND: 3591.12
+09/06/18 AMEND: 3601
+08/22/18 AMEND: 3591.2
+08/16/18 ADOPT: 5000, 5001, 5002, 5003, 5004,
+5005, 5006, 5007, 5008, 5009, 5010,
+5011, 5012, 5013, 5014, 5015
+08/10/18 AMEND: 1380.19, 1430.10, 1430.12,
+1430.13, 1430.50, 1430.51, 1430.53
+08/02/18 AMEND: 3591.2
+07/31/18 AMEND: 3
+07/19/18 AMEND: 3591.2
+06/28/18 AMEND: 3435(b)
+06/21/18 AMEND: 3439(b)
+06/21/18 AMEND: 3591.5
+06/18/18 AMEND: 1280.11
+06/04/18 ADOPT: 8000, 8100, 8101, 8102, 8103,
+8104, 8105, 8106, 8107, 8108, 8109,
+8110, 8111, 8112, 8113, 8114, 8115,
+8200, 8201, 8202, 8203, 8204, 8205,
+8206, 8207, 8208, 8209, 8210, 8211,
+8212, 8213, 8214, 8215, 8216, 8300,
+8301, 8302, 8303, 8304, 8305, 8306,
+8307, 8308, 8400, 8401, 8402, 8403,
+8404, 8405, 8406, 8407, 8408, 8409,
+8500, 8501, 8600, 8601, 8602, 8603,
+8604, 8605, 8606, 8607, 8608
+05/30/18 AMEND: 3439(b)
+05/24/18 AMEND: 3439(b)
+05/24/18 AMEND: 6502
+05/18/18 AMEND: 3439(b)
+Title 4
+09/26/18 AMEND: 12205.1
+09/21/18 ADOPT: 5700, 5710, 5711, 5720, 5721,
+5722, 5730, 5731 AMEND: 5000, 5020,
+5033, 5035, 5037, 5054, 5060, 5100,
+5101, 5102, 5120, 5144, 5170, 5191,
+5212, 5230, 5240, 5250, 5540 REPEAL:
+09/18/18 AMEND: 7051, 7054, 7055, 7056, 7063,
+09/17/18 AMEND: 10091.1, 10091.2, 10091.3,
+10091.4, 10091.5, 10091.6, 10091.7,
+10091.8, 10091.9, 10091.10, 10091.11,
+10091.12, 10091.13, 10091.14, 10091.15
+08/22/18 ADOPT: 7213, 7214, 7215, 7216, 7218,
+7219, 7220, 7221, 7222, 7223, 7224,
+7225, 7227, 7228, 7229
+
+07/26/18 AMEND: 10176, 10177, 10178, 10179,
+10180, 10181, 10182, 10183, 10184,
+10185, 10186, 10187, 10188, 10190
+07/18/18 AMEND: 2050
+07/09/18 AMEND: 10325, 10326
+07/03/18 AMEND: 10152, 10153, 10154, 10155,
+10158 (amended and renumbered),
+10159 (amended and renumbered),
+10160 (amended and renumbered).
+REPEAL: 10156, 10157
+07/02/18 ADOPT: 5700, 5710, 5711, 5720, 5721,
+5722, 5730, 5731 AMEND: 5000, 5020,
+05/30/18 AMEND: 10091.1, 10091.2, 10091.3,
+10091.4, 10091.5, 10091.6, 10091.7,
+10091.8, 10091.9, 10091.10, 10091.12,
+10091.13, 10091.14, 10091.15
+05/25/18 AMEND: 5000, 5033, 5035, 5037, 5054,
+5060, 5101, 5102, 5120, 5144, 5170,
+5191, 5212, 5230, 5240, 5250, 5540
+REPEAL: 5259
+05/17/18 AMEND: 12590
+Title 5
+10/17/18 AMEND: 18600
+08/03/18 AMEND: 11517.6, 11518, 11518.15,
+11518.20, 11518.25, 11518.30,
+11518.35, 11518.40, 11518.45,
+11518.50, 11518.70, 11518.75, 11519.5
+07/23/18 AMEND: 40050.2, 40100.1, 40513,
+40514, 41021
+07/03/18 ADOPT: 71396, 71397, 71398, 71399
+06/21/18 AMEND: 19810
+06/07/18 AMEND: 19810
+05/18/18 ADOPT: 11301, 11309, 11310, 11311,
+11312 AMEND: 11300, 11316 REPEAL:
+11301, 11309, 11310
+Title 8
+10/10/18 AMEND: 344.18
+10/08/18 ADOPT: 13850, 13851, 13853, 13855,
+13856, 13857, 13858, 13859, 13860,
+13861, 13862, 13863, 13864, 13865,
+13866, 13867, 13868, 13870, 13871,
+13872, 13873, 13874
+05/30/18 AMEND: 1618.1
+05/17/18 ADOPT: 11770, 11771, 11771.1,
+11771.2, 11772, 11773
+Title 9
+10/04/18 AMEND: 4350
+08/20/18 ADOPT: 4020, 4020.1
+06/21/18 AMEND: 4350
+05/17/18 AMEND: 3850, 3850.010
+Title 10
+09/25/18 AMEND: 2498.4.9
+09/25/18 AMEND: 2498.5
+09/25/18 AMEND: 2498.6
+09/24/18 ADOPT: 6408, 6410, 6450, 6452, 6454,
+6470, 6472, 6474, 6476, 6478, 6480,
+6482, 6484, 6486, 6490, 6492, 6494,
+6496, 6498, 6500, 6502, 6504, 6506,
+6508, 6510, 6600, 6602, 6604, 6606,
+6608, 6610, 6612, 6614, 6616, 6618,
+6620, 6622
+09/17/18 ADOPT: 6520, 6522, 6524, 6526, 6528,
+6530, 6532, 6534, 6536, 6538
+08/31/18 ADOPT: 2218.80, 2218.81, 2218.82,
+2218.83
+06/13/18 AMEND: 2498.5
+05/31/18 AMEND: 2715, 2728.5, 2752
+05/22/18 AMEND: 2498.6
+Title 11
+09/26/18 AMEND: 44.2
+08/23/18 AMEND: 1004, 1005, 1081
+08/15/18 AMEND: 1005, 1015
+08/02/18 AMEND: 4002
+07/31/18 AMEND: 49.18
+06/21/18 AMEND: 1005
+06/18/18 AMEND: 1005, 1007, 1008, 1052
+06/13/18 ADOPT: 51.32
+06/05/18 AMEND: 1005, 1007, 1008
+06/05/18 ADOPT: 49.18
+05/21/18 ADOPT: 5505, 5506, 5507, 5508, 5509,
+5510, 5511, 5512, 5513, 5514, 5515,
+5516, 5517, 5518, 5519, 5520, 5521,
+Title 12
+09/27/18 AMEND: 500 (renumbered to 501), 501
+(renumbered to 505), 501.1 (renumbered
+to 501.3), 501.2 (renumbered to 505.2),
+501.3 (renumbered to 505.1), 501.4
+(renumbered to 505.11), 502
+(renumbered to 505.3), 502.1
+(renumbered to 505.6), 502.2
+(renumbered to 505.12), 502.3
+(renumbered to 505.4), 503 (renumbered
+to 501.2), 503.1 (renumbered to 505.7),
+504 (renumbered to 505.8), 504.1
+(renumbered to 505.9), 505 (renumbered
+to 510.1), 506 (renumbered to 500), 507
+(renumbered to 510.9), 508 (renumbered
+to 510.10), 509 (renumbered to 520.2)
+09/25/18 AMEND: 600
+07/05/18 AMEND: 451, 452, 453, 454, 455
+Title 13
+10/10/18 AMEND: Appendix (Article 2.0)
+09/24/18 AMEND: 2222
+09/24/18 ADOPT: 2461.1 AMEND: 2450, 2451,
+2452, 2453, 2455, 2456, 2458, 2459,
+
+2460, 2461, 2462, 2464, 93116.1,
+93116.2, 93116.3, 93116.4
+08/30/18 AMEND: 1213
+08/30/18 AMEND: 1239
+08/16/18 ADOPT: 25.23 AMEND: 25.06, 25.08,
+25.09, 25.10, 25.11, 25.14, 25.15, 25.16,
+25.17, 25.18, 25.19, 25.20, 25.21, 25.22
+07/23/18 ADOPT: 223.00. 223.02, 223.04, 223.06,
+223.08, 223.10, 223.12, 223.14, 223.16
+07/16/18 AMEND: 1151.1, 1152.4, 1152.4.1
+06/12/18 ADOPT: 1231.3 AMEND: 1212.5, 1218,
+1239, 1264
+05/30/18 ADOPT: 125.19 AMEND: 125.00,
+125.02 REPEAL: 127.06
+Title 14
+10/16/18 AMEND: 890
+10/16/18 AMEND: 1038
+10/15/18 AMEND: 895, 895.1, 912.9, 932.9, 952.9
+09/17/18 ADOPT: 18660.44, 18660.45, 18660.46
+AMEND: 18660.5, 18660.6, 18660.7,
+18660.8, 18660.9, 18660.10, 18660.12,
+18660.13, 18660.15, 18660.16,
+18660.17, 18660.18, 18660.19,
+18660.20, 18660.21, 18660.22,
+18660.24, 18660.25, 18660.30,
+18660.31, 18660.32, 18660.33,
+18660.35, 18660.36, 18660.37,
+18660.39, 18660.41 REPEAL: 18660.23
+09/06/18 AMEND: 1104.1
+08/13/18 AMEND: 7.50
+08/09/18 AMEND: 13055
+07/30/18 ADOPT: 798 AMEND: 791, 791.6,
+791.7, 792, 793, 794, 795, 796, 797
+07/30/18 ADOPT: 820.02
+07/30/18 ADOPT: 817.04 AMEND: 790
+07/30/18 AMEND: 819, 819.01, 819.02, 819.03,
+819.04, 819.05, 819.06, 819.07
+07/19/18 AMEND: 3805.1
+07/05/18 AMEND: 1038
+07/02/18 AMEND: 916.9, 936.9, 956.9
+06/28/18 ADOPT: 1726, 1726.1, 1726.2, 1726.3,
+1726.3.1, 1726.4, 1726.4.1, 1726.4.2,
+1726.4.3, 1726.5, 1726.6, 1726.6.1,
+1726.7, 1726.8, 1726.9, 1726.10
+REPEAL: 1724.9
+06/28/18 AMEND: 18660.25, 18660.34
+06/28/18 AMEND: 502
+06/25/18 AMEND: 7.50
+06/07/18 AMEND: 1760, 1774, 1774.1, 1774.2
+05/24/18 ADOPT: 3803.1, 3803.2, 3803.3
+AMEND: 3802, 3803
+05/16/18 AMEND: 131
+Title 15
+10/17/18 ADOPT: 3371.1 AMEND: 3043.7, 3044
+REPEAL: 3371.1
+10/08/18 AMEND: 3352.2, 3352.3, 3354, 3355.1
+10/03/18 ADOPT: 3378.9, 3378.10 AMEND:
+3000, 3023, 3043.8, 3044, 3084.9, 3269,
+3335, 3337, 3341, 3341.2, 3341.3,
+3341.5, 3341.6, 3341.8, 3341.9, 3375,
+3375.1, 3375.2, 3376, 3376.1, 3378,
+3378.1, 3378.2, 3378.3, 3378.4, 3378.5,
+3378.6, 3378.7, 3378.8 REPEAL: 3334
+10/03/18 ADOPT: 3378.9, 3378.10 AMEND:
+3000, 3023, 3043.8, 3044, 3084.9, 3269,
+3335, 3337, 3341, 3341.2, 3341.3,
+3341.5, 3341.6, 3341.8, 3341.9, 3375,
+3375.1, 3375.2, 3376, 3376.1, 3378,
+3378.1, 3378.2, 3378.3, 3378.4, 3378.5,
+3378.6, 3378.7, 3378.8 REPEAL: 3334
+09/13/18 AMEND: 1006, 1029, 1041, 1050, 1069,
+08/20/18 AMEND: 3294.5
+08/13/18 AMEND: 3000, 3190, 3213
+08/06/18 ADOPT: 3999.98, 3999.99, 3999.320
+AMEND: 3355, 3087 renumbered as
+3999.225, 3087.1 renumbered as
+3999.226, 3087.2 renumbered as
+3999.227, 3087.3 renumbered as
+3999.228, 3087.4 renumbered as
+3999.229, 3087.5 renumbered as
+3999.230, 3087.6 renumbered as
+3999.231, 3087.7 renumbered as
+3999.232, 3087.8 renumbered as
+3999.233, 3087.9 renumbered as
+3999.234, 3087.10 renumbered as
+3999.235, 3087.11 renumbered as
+3999.236, 3087.12 renumbered as
+3999.237, 3350 renumbered as
+3999.200(a), 3350.1 renumbered as
+3999.200(b), (c), and (d), 3350.2
+renumbered as 3999.200(f), (g), and (h),
+3351 renumbered as 3999.210, 3353
+renumbered as 3999.202, 3353.1
+renumbered as 3999.203, 3354.2
+renumbered as 3999.206, 3356
+renumbered as 3999.410, 3357
+renumbered as 3999.440, 3358
+renumbered as 3999.375, 3359
+renumbered as 3999.411, 3359.8
+renumbered as 3999.200(e)
+08/01/18 AMEND: 3350, 3350.1
+06/28/18 AMEND: 3043.3
+
+06/14/18 AMEND: 3000, 3075.1, 3075.2, 3075.3,
+3521.1, 3521.2, 3720, 3763 REPEAL:
+3800, 3800.1, 3800.2, 3800.3
+06/13/18 ADOPT: 3087, 3087.1, 3087.2, 3087.3,
+3087.4, 3087.5, 3087.6, 3087.7, 3087.8,
+3087.9, 3087.10, 3087.11, 3087.12
+06/07/18 ADOPT: 3371.1 AMEND: 3043.7, 3044
+REPEAL: 3371.1
+Title 16
+10/16/18 AMEND: 2070, 2071
+10/15/18 AMEND: 1417
+10/08/18 ADOPT: 1423.1, 1423.2 AMEND: 1418,
+1424, 1426, 1430
+09/17/18 AMEND: 1735.2
+09/13/18 ADOPT: 3353.1, 3353.2, 3354, 3355,
+3357 AMEND: 3303, 3352, 3353, 3356,
+3358, 3371 REPEAL: 3356.1, 3359,
+08/30/18 AMEND: 1399.573
+08/29/18 AMEND: 1805.01, 1816, 1816.1, 1820,
+1820.5, 1820.7, 1821, 1822, 1822.51,
+1822.52, 1829.2, 1829.3, 1833, 1833.1,
+1845, 1846, 1870, 1874, 1886
+08/08/18 REPEAL: 1399.531, 1399.532
+08/02/18 AMEND: 3340.17, 3340.41, 3340.45
+08/01/18 AMEND: 2070, 2071
+06/18/18 AMEND: 1735.2
+06/14/18 REPEAL: 1399.620, 1399.621,
+1399.622, 1399.623
+06/07/18 AMEND: 321, 364
+06/04/18 ADOPT: 5000, 5001, 5002, 5003, 5004,
+5005, 5006, 5007, 5008, 5009, 5010,
+5011, 5012, 5013, 5014, 5015, 5016,
+5017, 5018, 5019, 5020, 5021, 5022,
+5023, 5024, 5025, 5026, 5027, 5028,
+5029, 5030, 5031, 5032, 5033, 5034,
+5035, 5036, 5037, 5038, 5039, 5040,
+5041, 5042, 5043, 5044, 5045, 5046,
+5047, 5048, 5049, 5050, 5051, 5052,
+5053, 5054, 5055, 5300, 5301, 5302,
+5303, 5304, 5305, 5306, 5307, 5308,
+5309, 5310, 5311, 5312, 5313, 5314,
+5315, 5400, 5401, 5402, 5403, 5404,
+5405, 5406, 5407, 5408, 5409, 5410,
+5411, 5412, 5413, 5414, 5415, 5416,
+5417, 5418, 5419, 5420, 5421, 5422,
+5423, 5424, 5425, 5426, 5500, 5501,
+5502, 5503, 5504, 5505, 5506, 5600,
+5601, 5602, 5603, 5700, 5701, 5702,
+5703, 5704, 5705, 5706, 5707, 5708,
+5709, 5710, 5711, 5712, 5713, 5714,
+5715, 5716, 5717, 5718, 5719, 5720,
+5721, 5722, 5723, 5724, 5725, 5726,
+5727, 5728, 5729, 5730, 5731, 5732,
+5733, 5734, 5735, 5736, 5737, 5738,
+5739, 5800, 5801, 5802, 5803, 5804,
+5805, 5806, 5807, 5808, 5809, 5810,
+5811, 5812, 5813, 5814
+Title 17
+10/10/18 AMEND: 35095
+10/09/18 ADOPT: 40127, 40132, 40190, 40191,
+40192, 40194, 40196
+09/24/18 ADOPT: 2461.1 AMEND: 2450, 2451,
+2452, 2453, 2455, 2456, 2458, 2459,
+2460, 2461, 2462, 2464, 93116.1,
+93116.2, 93116.3, 93116.4
+09/24/18 AMEND: 60201, 60205, 60210
+09/05/18 ADOPT: 100650
+08/29/18 AMEND: 60065.18, 60075.17
+08/21/18 AMEND: 35083, 35087
+07/24/18 AMEND: 100000
+07/19/18 AMEND: 30305
+07/19/18 AMEND: 6508
+05/30/18 AMEND: 95835, 95911
+05/23/18 ADOPT: 51101, 51102, 51103, 51104,
+51105, 51106
+Title 18
+09/18/18 ADOPT: 23663−1, 23663−2, 23663−3,
+23663−4, 23663−5
+09/17/18 ADOPT: 35001, 35002, 35003, 35004,
+35005, 35006, 35007, 35008, 35009,
+35010, 35011, 35012, 35013, 35014,
+35015, 35016, 35017, 35018, 35019,
+35020, 35021, 35022, 35023, 35024,
+35025, 35026, 35027, 35028, 35029,
+35030, 35031, 35032, 35033, 35034,
+35035, 35036, 35037, 35038, 35039,
+35040, 35041, 35042, 35043, 35044,
+35045, 35046, 35047, 35048, 35049,
+35050, 35051, 35052, 35053, 35054,
+35055, 35056, 35057, 35058, 35060,
+35061, 35062, 35063, 35064, 35065,
+35066, 35067, 35101 AMEND: 1032,
+1124.1, 1249, 1336, 1422.1, 1705.1,
+2251, 2303.1, 2433, 3022, 3302.1,
+3502.1, 4106, 4703, 4903, 5200, 5202,
+5210, 5211, 5212, 5212.5, 5213, 5214,
+5216, 5217, 5218, 5219, 5220, 5220.4,
+5220.6, 5221, 5222, 5222.4, 5222.6,
+5223, 5224, 5225, 5226, 5227, 5228,
+5229, 5230, 5231, 5231.5, 5232, 5233,
+5234, 5234.5, 5235, 5236, 5237, 5238,
+5240, 5241, 5242, 5244, 5245, 5246,
+5247, 5248, 5249, 5249.4, 5249.6, 5260,
+5261, 5262, 5263, 5264, 5265, 5266,
+5267, 5268, 5700 REPEAL: 1807, 1828,
+4508, 4609, 4700, 4701, 4702, 5201,
+
+5210.5, 5215, 5215.4, 5215.6, 5232.4,
+5232.8, 5239, 5243, 5250, 5255, 5256
+09/10/18 ADOPT: 30100, 30101, 30102, 30201,
+30202, 30203, 30204, 30205, 30301,
+30302, 30303, 30304, 30305, 30401,
+30402, 30403, 30501, 30502, 30601,
+30602, 30603, 30604, 30605, 30606,
+30701, 30702, 30703, 30704, 30705,
+30707, 30708, 30709, 30710, 30711,
+30800, 30801, 30802, 30803, 30804,
+30805, 30806, 30807, 30808, 30809,
+30810, 30811, 30812, 30813, 30814,
+30815, 30816, 30817, 30818, 30819,
+30820, 30821, 30822, 30823, 30824,
+30825, 30826, 30827, 30828, 30829,
+30830, 30831, 30832
+08/28/18 AMEND: 2460, 2461, 2462
+08/20/18 AMEND: 301
+08/20/18 AMEND: 469
+07/02/18 AMEND: 283
+06/18/18 AMEND: 51
+Title 20
+09/26/18 AMEND: 1601, 1602, 1602.1, 1603,
+1604, 1605, 1605.1, 1605.2, 1605.3,
+1606, 1607, 1608, 1609
+07/19/18 AMEND: 1602, 1604, 1605.3, 1606,
+05/29/18 ADOPT: 1314, 1353 AMEND: 1302,
+1304, 1306, 1308, 1344, 2505
+Title 22
+09/04/18 ADOPT: 68400.5, 69020, 69021, 69022
+09/04/18 AMEND: 51490.1
+08/20/18 ADOPT: 66262.83, 66262.84 AMEND:
+66260.10, 66260.11, 66261.4, 66261.6,
+66262.10, 66262.12, 66262.41,
+66262.80, 66262.81, 66262.82,
+66263.10, 66263.20, 66264.12,
+66264.71, 66265.12, 66265.71,
+66273.39, 66273.40, 66273.41,
+66273.56, 66273.62, 67450.25,
+67450.44, Article 8 Appendix REPEAL:
+66262.50, 66262.52, 66262.53,
+66262.54, 66262.55, 66262.56,
+66262.57, 66262.58, 66262.60,
+66262.83, 66262.84, 66262.85,
+66262.86, 66262.87, 66262.88, 66262.89
+08/16/18 AMEND: 5200
+08/07/18 ADOPT: 60301.120, 60301.850.5,
+60301.851, 60301.852, 60301.853,
+60320.300, 60320.301, 60320.302,
+60320.304, 60320.306, 60320.308,
+60320.312, 60320.320, 60320.322,
+60320.326, 60320.328, 60320.330,
+64668.05, 64668.10, 64668.20, 64668.30
+AMEND: 60301.450
+07/25/18 REPEAL: 98300, 98301, 98302, 98303,
+98304, 98305, 98306, 98310, 98311,
+98312, 98313, 98314, 98320, 98321,
+98322, 98323, 98324, 98325, 98326,
+98340, 98341, 98342, 98343, 98344,
+98345, 98346, 98347, 98348, 98349,
+98360, 98361, 98362, 98363, 98364,
+98365, 98366, 98370, 98380, 98381,
+98382, 98400, 98410, 98411, 98412,
+98413
+07/05/18 AMEND: 66272.62
+06/29/18 ADOPT: 72329.2
+06/20/18 AMEND: 97174, 97177.25
+06/20/18 ADOPT: 130000, 130001, 130003,
+130004, 130006, 130007, 130008,
+130009, 130020, 130021, 130022,
+130023, 130024, 130025, 130026,
+130027, 130028, 130030, 130040,
+130041, 130042, 130043, 130044,
+130045, 130048, 130050, 130051,
+130052, 130053, 130054, 130055,
+130056, 130057, 130058, 130062,
+130063, 130064, 130065, 130066,
+130067, 130068, 130070, 130071,
+130080, 130081, 130082, 130083,
+130084, 130090, 130091, 130092,
+130093, 130094, 130095, 130100,
+130110, 130200, 130201, 130202,
+130203, 130210, 130211
+Title 22, MPP
+08/24/18 ADOPT: 87468.1, 87468.2 AMEND:
+87101, 87102, 87109, 87309, 87468,
+87506, 87612, 87615, 87631
+08/22/18 ADOPT: 89600, 89601, 89602, 89632,
+89633, 89637, 89662, 89667
+07/12/18 AMEND: 87211
+Title 23
+09/24/18 ADOPT: 3979.10
+09/20/18 AMEND: 315, 316
+08/27/18 ADOPT: 2637.1, 2637.2, 2640.1, 2716,
+Appendix VII, VIII, IX, X, XI, XII, XIII
+AMEND: 2611, 2620, 2621, 2631, 2634,
+2635, 2636, 2637, 2638, 2640, 2643,
+2644, 2644.1, 2646.1, 2647, 2648, 2649,
+2660, 2661, 2663, 2665, 2666, 2672,
+2711, 2712, 2715, Appendix III, VI
+REPEAL: 2645, 2646
+08/22/18 AMEND: 3920
+07/12/18 ADOPT: 335, 335.2, 335.4, 335.6, 335.8,
+335.10, 335.12, 335.14, 335.16, 335.18
+07/02/18 ADOPT: 3979.9
+
+06/28/18 ADOPT: 3929.16
+06/19/18 ADOPT: 3939.54
+06/11/18 AMEND: 2924
+05/24/18 AMEND: 3946, 3949.13, 3949.14
+Title 25
+06/04/18 ADOPT: 6932 REPEAL: 6932
+Title 27
+08/30/18 REPEAL: 25601, 25602, 25603,
+25603.1, 25603.2, 25603.3, 25604,
+25604.1, 25604.2, 25605, 25605.1,
+25605.2.
+08/02/18 ADOPT: 25501.1
+07/17/18 AMEND: 25805
+06/14/18 AMEND: 15100, 15110, 15120, 15130,
+15150, 15160, 15170, 15180, 15185,
+15186, 15186.1, 15187, 15188, 15190,
+15200, 15210, 15240, 15241, 15242,
+15250, 15260, 15280, 15290, 15320,
+15330, Appendix A, Appendix B,
+Appendix C
+Title MPP
+09/26/18 AMEND: 31−206, 31−525
