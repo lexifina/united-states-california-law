@@ -1,0 +1,9 @@
+# An act to add Sections 22353.2, 22353.3, and 22353.4 to the Vehicle Code, relating to traffic.
+
+The City of Burbank may also consider equestrian safety when conducting an engineering and traffic survey of the public streets within the boundaries of the Rancho Master Plan Area in the City of Burbank, as described in the City of Burbank’s General Plan adopted on February 19, 2013, in addition to the factors set forth in Section 627.
+
+The City of Glendale may also consider equestrian safety when conducting an engineering and traffic survey of the public streets within the boundaries of the Horse Overlay Zone, commonly known as the Riverside Rancho Area, in the City of Glendale, as described in Chapter 30.21 of the Glendale Municipal Code, in addition to the factors set forth in Section 627.
+
+The City of Los Angeles may also consider equestrian safety when conducting an engineering and traffic survey of the public streets within the boundaries of the Sylmar Community Plan Area and the Sunland-Tujunga-Lake View Terrace-Shadow Hills-East La Tuna Canyon Community Plan Area in the City of Los Angeles, as described in the Sylmar Community Plan adopted on June 10, 2015, and the Sunland-Tujunga-Lake View Terrace-Shadow Hills-East La Tuna Canyon Community Plan Update adopted on November 18, 1997, respectively, in addition to the factors set forth in Section 627.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique circumstances applicable to the Rancho Master Plan Area in the City of Burbank, the Horse Overlay Zone in the City of Glendale, and the Sylmar Community Plan Area and the Sunland-Tujunga-Lake View Terrace-Shadow Hills-East La Tuna Canyon Community Plan Area in the City of Los Angeles, and the equestrian trails in those areas.
