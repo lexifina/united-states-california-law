@@ -1,0 +1,5 @@
+# An act to add Section 5445.1 to the Public Utilities Code, relating to transportation.
+
+A transportation network company shall provide all of the following information to a passenger on its online-enabled application or platform at the time the passenger is matched with a transportation network company driver:(a)The transportation network company driver’s first name and a picture of the driver.(b)An image of the make and model of the transportation network company driver’s vehicle.(c)The license plate number of the transportation network company driver’s vehicle.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
