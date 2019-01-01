@@ -1,0 +1,5 @@
+# An act to amend Section 7126 of the Business and Professions Code, relating to professions and vocations.
+
+(a)Any licensee or agent or officer thereof, who violates, or omits to comply with, any of the provisions of this article is guilty of a misdemeanor.(b)Any person not licensed in accordance with this chapter who is acting as a contractor and who violates, or omits to comply with, Section 3700 of the Labor Code is guilty of a misdemeanor.(c)Prosecution of any offense under this section shall be commenced within two years after commission of the offense as provided in Section 802 of the Penal Code.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
