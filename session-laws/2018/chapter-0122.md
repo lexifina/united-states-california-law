@@ -1,0 +1,3 @@
+# An act to add Section 2191.4 to the Business and Professions Code, relating to healing arts.
+
+The board, in determining its continuing education requirements, shall consider including a course in integrating HIV/AIDS pre-exposure prophylaxis (PrEP) and post-exposure prophylaxis (PEP) medication maintenance and counseling in primary care settings, especially as it pertains to HIV testing, access to care, counseling, high-risk communities, patient concerns, exposure to HIV/AIDS, and the appropriate care and treatment referrals. That course shall be consistent with the most recent guidelines on PrEP and PEP as published by the United States Public Health Service and the Centers for Disease Control and Prevention.
