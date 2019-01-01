@@ -1,0 +1,3 @@
+# An act to add Section 50204 to the Health and Safety Code, relating to local government.
+
+State assistance shall not be awarded to, or otherwise available to or utilized in, any housing development that is subject to a requirement as a threshold or condition to apply or be eligible for the award of any funding that the development proponent receive a letter of acknowledgment, letter of approval, or similar document from the legislative body of a local agency or from a member of a local legislative body. For purposes of this section, “state assistance” includes any state funds, a state tax credit, or a federal tax credit administered by the state.
