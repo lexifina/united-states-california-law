@@ -1,0 +1,5 @@
+# An act to add Section 13146.4 to the Health and Safety Code, relating to fire protection.
+
+(a)Every city or county fire department, city and county fire department, or district required to perform an annual inspection pursuant to Sections 13146.2 and 13146.3 shall report annually to its administering authority on its compliance with Sections 13146.2 and 13146.3.(b)The report made pursuant to subdivision (a) shall occur when the administering authority discusses its annual budget, or at another time determined by the administering authority.(c)The administering authority shall acknowledge receipt of the report made pursuant to subdivision (a) in a resolution or a similar formal document.(d)For purposes of this section, “administering authority” means a city council, county board of supervisors, or district board, as the case may be.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
