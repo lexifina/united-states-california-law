@@ -1,0 +1,6 @@
+# SEC. 9-3301. PURPOSE AND INTENT.
+
+It is the purpose and intent of this Article to implement the provisions of the Medicinal and Adult Use Cannabis Regulation and Safety Act ("MAUCRSA") to accommodate the
+needs of medically-ill persons in need of and provide access to cannabis for medicinal purposes as recommended by their health care provider(s), as well as provide access to adult use cannabis, while imposing sensible regulations on the use of land to protect the city's residents, neighborhoods, and businesses from disproportionately negative impacts. As such, it is the purpose and intent of this Article to regulate the cultivation, processing, manufacturing, testing, sale, delivery, distribution, and transportation of cannabis, cannabis products, medicinal cannabis, and medicinal cannabis products in a responsible manner to protect the health, safety, and welfare of the residents of the city and to enforce rules and regulations consistent with state law. The provisions of this Article are in addition to any other permits, licenses, and approvals which may be required to conduct business in the city, and are in addition to any permits, licenses, and approvals required under state, city, or other law.
+
+(Added Ord. 2018-68, § 1, eff. 1-24-19).
