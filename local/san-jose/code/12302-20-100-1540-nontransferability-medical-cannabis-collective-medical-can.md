@@ -1,0 +1,8 @@
+# 20.100.1540 Nontransferability - Medical cannabis collective, medical cannabis collective cultivation site only, medical cannabis collective dispensary site only, medical cannabis business, non-medical cannabis business, cannabis manufacturing (type 6) business, cannabis distribution business, or cannabis testing business.
+
+A Zoning Code Verification Certificate may not be transferred or assigned, except that a Zoning Code Verification Certificate may be transferred or assigned to another Medical Cannabis Collective, Medical Cannabis Collective Cultivation Site Only, Medical Cannabis Collective Dispensary Site Only, Medical Cannabis Business, Non-medical Cannabis Business, Cannabis Manufacturing (Type 6) Business, Cannabis Distribution Business, or Cannabis Testing Business that plans to operate on the same Site and has obtained a new or updated registration pursuant to Chapter 6.88 of the Code authorizing such transfer or assignment.
+
+(Ords. 29420, 30029, 30209.)
+
+**Editor’s note**—Ord. 30209, § 7, adopted 1-29-2019, amended § 200.100.1540, and in so doing
+changed the title of said section from "Nontransferability - Medical Cannabis Collective, Medical Cannabis Collective Cultivation Site Only, Medical Cannabis Collective Dispensary Site Only, Medical Cannabis Business, or Non-medical Cannabis Business" to "Nontransferability - Medical Cannabis Collective, Medical Cannabis Collective Cultivation Site Only, Medical Cannabis Collective Dispensary Site Only, Medical Cannabis Business, Non-medical Cannabis Business, Cannabis Manufacturing (Type 6) Business, Cannabis Distribution Business, or Cannabis Testing Business," as set out herein.
