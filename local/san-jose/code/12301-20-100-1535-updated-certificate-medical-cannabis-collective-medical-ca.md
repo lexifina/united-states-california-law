@@ -1,0 +1,7 @@
+# 20.100.1535 Updated certificate - Medical cannabis collective, medical cannabis collective cultivation site only, medical cannabis collective dispensary site only, medical cannabis business, non-medical cannabis business, cannabis manufacturing (type 6) business, cannabis distribution business, or cannabis testing business.
+
+A Medical Cannabis Collective, Medical Cannabis Collective Cultivation Site Only, Medical Cannabis Collective Dispensary Site Only, Medical Cannabis Business, Non-medical Cannabis Business, Cannabis Manufacturing (Type 6) Business, Cannabis Distribution Business, or Cannabis Testing Business shall apply for a new Zoning Code Verification Certificate whenever it intends to modify its operations in a manner that may impact compliance with the provisions and conditions set forth in this Title.
+
+(Ords. 29420, 30029, 30209.)
+
+**Editor’s note**—Ord. 30209, § 6, adopted 1-29-2019, amended § 200.100.1535, and in so doing changed the title of said section from "Updated Certificate - Medical Cannabis Collective, Medical Cannabis Collective Cultivation Site Only, Medical Cannabis Collective Dispensary Site Only, Medical Cannabis Business, or Non-medical Cannabis Business" to "Updated Certificate - Medical Cannabis Collective, Medical Cannabis Collective Cultivation Site Only, Medical Cannabis Collective Dispensary Site Only, Medical Cannabis Business, Non-medical Cannabis Business, Cannabis Manufacturing (Type 6) Business, Cannabis Distribution Business, or Cannabis Testing Business," as set out herein.
