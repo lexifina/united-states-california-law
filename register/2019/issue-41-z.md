@@ -5,283 +5,215 @@ contacting the agency or from the Secretary of State,
 Archives, 1020 O Street, Sacramento, CA 95814, (916)
 653−7715. Please have the agency name and the date
 filed (see below) when making a request.
-File# 2019−0912−01
-BOARD OF EDUCATION
-Child Nutrition Programs
-This action by the California State Board of Education implements nutrition guidelines for school lunches
-and breakfasts.
-Title 5
-AMEND: 1551, 15558, 15559
-REPEAL: 15560
-Filed 09/26/2019
-Effective 01/01/2020
-Agency Contact: Hillary Wirick (916) 319−0860
-File# 2019−0820−01
-BUREAU OF REAL ESTATE APPRAISERS
-Bureau of Real Estate Appraisers
-This action by the Bureau of Real Estate Appraisers
-amends various fees for licensees.
-Title 10
-AMEND: 3582
-Filed 09/30/2019
-Effective 01/01/2020
-Agency Contact: Kyle Muteff (916) 341−6126
-File# 2019−0816−01
-CALIFORNIA HIGHWAY P ATROL
-Inhalation Hazards Routes — Map 8
-In this rulemaking action, the California Highway
-Patrol amends its regulation to update designated routes
-for carriers transporting inhalation hazards on highways. Map 8 is modified to remove 0.6 miles of I−5 and
-1.3 miles of I−805, and to add 6.6 miles of State Route
-905 in the designated routes for transportation of inhalation hazards.
+File# 2019−0821−03
+AIR RESOURCES BOARD
+HD On−Board Diagnostics System Requirements
+This rulemaking action amends regulations concerning heavy−duty vehicle On−Board Diagnostic (OBD)
+systems. The amendments relate to OBD monitors,
+which monitor emissions−related engine components
+for malfunction, and OBD system testing and certification requirements. The amendments introduce REAL
+(Real Emissions Assessment Logging) which enhances
+emissions data collection processes during real−world
+engine performance. The amendments also affect compliance and enforcement provisions. Corresponding
+provisions concerning medium− and light−duty vehicles are also amended to harmonize them with those related to heavy−duty vehicles.
 
 Title 13
-AMEND: 1157.20
-Filed 09/26/2019
-Effective 01/01/2020
-Agency Contact: Tian−Ting Shih (916) 843−3400
-File# 2019−0918−01
-DEPARTMENT OF JUSTICE
-Firearms: Identifying Info — Existing and New
-California Residents
-This action readopts emergency regulations that allow new California residents to apply for a serial number with the Department of Justice for any firearm that
-does not have a unique serial number or other mark of
-identification in accordance with Penal Code section
-29180.
-Title 11
-AMEND: 5505, 5507, 5509, 5510, 5511, 5513,
-5514, 5516, 5517
-Filed 09/26/2019
-Effective 10/01/2019
-Agency Contact: Kamran Ali (916) 227−5419
-File# 2019−0919−03
-DEPARTMENT OF JUSTICE
-Major League Sports Raffle Program
-The Major League Sports Raffle Program (the “Program”) authorizes a major league sports raffle at a home
-game conducted by an eligible organization for the purpose of directly supporting specified beneficial or charitable purposes in California, or financially supporting
-another private, nonprofit, eligible organization that
-performs those purposes. This second emergency readopt rulemaking by the Department of Justice is readopting (1) an increase to the non−refundable annual registration fee an eligible organization must pay to participate in the Program; (2) an increase to the non−refundable annual registration fee a person affiliated with an
-eligible organization must pay in order to conduct the
-manual draw; (3) an increase to the non−refundable annual registration fee a manufacturer or distributor of
-raffle−related products must pay prior to selling, renting, or distributing raffle−related products; and (4)
-amendments to compliance and reporting
-requirements.
-Title 11
-AMEND: 2084, 2086, 2088, 2089, 2090, 2092,
-2095, 2107
-Filed 09/30/2019
-Effective 10/01/2019
-Agency Contact: Susanne George (916) 830−9032
-File# 2019−0819−01
-DEPARTMENT OF PUBLIC HEALTH
-Newborn Screening Forms
-Pursuant to Health and Safety Code section 124977,
-this file and print action certifies the underlying emergency file and print regulations amending the newborn
-screening program fees. (See OAL Matter Number
-2019−0530−03EFP.) This action is exempt from the
-Administrative Procedure Act pursuant to Health and
-Safety Code section 124977(d)(1).
-Title 17
-AMEND: 6500.50, 6501.5, 6505, 6506, 6506.6
-Filed 09/30/2019
-Effective 09/30/2019
-Agency Contact:
-Hannah Strom−Martin (916) 440−7371
-
-CCR CHANGES FILED
-WITH THE SECRETARY OF STATE
-WITHIN July 1, 2019 TO
-September 30, 2019
-All regulatory actions filed by OAL during this period are listed below by California Code of Regulations titles,
-then by date filed with the Secretary of State, with the Manual of Policies and Procedures changes adopted by the Department of Social Services listed last. For further information on a particular file, contact the person listed in the
-Summary of Regulatory Actions section of the Notice Register published on the first Friday more than nine days after
-the date filed.
-Title 02
-07/17/2019 ADOPT: 1860, 1860.1, 1860.2, 1860.3, 1860.4, 1860.5, 1860.6, 1860.7, 1860.8, 1860.9, 1860.10,
-1860.10.1, 1860.10.2, 1860.10.3, 1860.11, 1860.12, 1860.13, 1860.14, 1860.15, 1860.16, 1860.17, 1860.18,
-1860.19, 1860.20, 1860.21
-07/22/2019 ADOPT: 18329 REPEAL: 18329
-07/22/2019 AMEND: 18117, 18215.1, 18215.3, 18217, 18219, 18225.4, 18225.7, 18238.5, 18308.1, 18308.3,
-18404.1, 18466, 18531.61, 18535, 18741.1, 18944
-08/22/2019 AMEND: 558.1
-08/06/2019 AMEND: 59760
-08/30/2019 ADOPT: 61300, 61301, 61302, 61303, 61304, 61305, 61306, 61307, 61308, 61309, 61310, 61311,
-61312, 61313, 61314, 61315, 61316, 61317, 61318, 61319, 61320
-09/16/2019 ADOPT: 12005, 12010, 12060, 12061, 12062, 12063, 12100, 12120, 12130, 12155, 12161, 12162,
-12176, 12177, 12178, 12179, 12180, 12185, 12264, 12265, 12266, 12267, 12268, 12269, 12270, 12271
-09/05/2019 ADOPT: 59860
-08/26/2019 ADOPT: 18702.1 REPEAL: 18702.1
-09/06/2019 ADOPT: 18702.3 REPEAL: 18702.3
-09/18/2019 AMEND: 52400
-Title 04
-08/08/2019 AMEND: 1581.1, 1597.5
-08/06/2019 AMEND: 1588, 1866
-08/29/2019 ADOPT: 1435
-09/12/2019 ADOPT: 10092.1, 10092.2, 10092.3, 10092.4, 10092.5, 10092.6, 10092.7, 10092.8, 10092.9, 10092.10,
-10092.11, 10092.12, 10092.13, 10092.14
-Title 05
-07/11/2019 AMEND: 850, 851, 854.1, 854.2, 854.3, 854.4, 859, 862, 863
-08/08/2019 AMEND: 80054, 80054.1
-08/08/2019 ADOPT: 80002.1
-07/17/2019 AMEND: 55002, 55003, 55063, 55500, 55522
-08/01/2019 ADOPT: 11518.37, 11518.77 AMEND: 11518, 11518.5, 11518.15, 11518.20, 11518.25, 11518.30,
-11518.35, 11518.40, 11518.45, 11518.50, 11518.75
-07/26/2019 AMEND: 59310
-09/04/2019 AMEND: 42930
-09/04/2019 AMEND: 41800.1
-09/16/2019 AMEND: 19810
-09/26/2019 AMEND: 1551, 15558, 15559 REPEAL: 15560
-Title 08
-07/15/2019 AMEND: 11140
-
-07/31/2019 AMEND: 32700, 32721, 32724, 32998, 32999, 33015, 40160, 61000, 61020, 81000, 81020, 91000,
-91020 REPEAL: 32990, 32992, 32993, 32994, 32995, 32996, 32997, 34020, 34030, 34035, 34040, 34050, 34055,
-34060, 34065, 40400, 40410, 40420, 40430, 51700, 51710, 51715, 51720, 51725, 51730, 51735, 51740, 61600,
-61610, 61620, 61630, 71700, 71710, 71715, 71720, 71725, 71730, 71735, 71740, 81600, 81610, 81620, 81630,
-91600, 91610, 91620, 91630
-07/29/2019 AMEND: 344, 344.1, 344.2
-08/26/2019 AMEND: 5154
-07/29/2019 AMEND: 14300.35, 14300.41
-07/29/2019 ADOPT: 5141.1
-08/28/2019 AMEND: 9792.23.5, 9792.23.8
-Title 10
-08/06/2019 AMEND: 2498.4.9
-08/06/2019 AMEND: 2498.5
-08/06/2019 AMEND: 2498.6
-08/21/2019 AMEND: 1.1, 1.2, 1.1005, 1.1009.5, 1.1010, 1.1013, 1.1018, 1.1027, 5.3, 5.3009, 5.3109, 5.5000, 10.3,
-10.101, 10.111, 10.117, 10.124, 10.126, 10.134, 10.136, 10.140.5, 10.143, 10.147, 10.153, 10.155.5, 10.157,
-10.161.5, 10.162.5, 10.165, 10.177, 10.178, 10.182, 10.3000, 10.3100, 10.3101, 10.3162, 10.3376, 10.3378,
-10.3400, 10.3475, 10.3483, 10.3518, 10.3520, 10.3525, 10.3700, 10.3752, 10.4351, 10.4360, 10.6000, 10.6001,
-10.6602, 10.6701, 10.6954, 10.7301, 10.13001, 10.13003, 10.13200, 10.13226, 10.13278, 10.14100, 10.14126,
-10.14180, 10.14183, 10.14185, 10.14730, 10.14775, 10.14779, 10.14800, 10.15225, 10.15226, 10.15227, 10.15626,
-10.15627, 10.16000, 10.16001, 10.16051, 10.16102, 10.16128, 10.16131, 10.16177, 10.16202, 10.19050, 10.19051,
-10.19052, 10.19100, 10.19102, 10.19103, 10.19104, 10.19107, 10.19401, 10.19402, 10.19901, 40.503, 40.600,
-40.1300, 40.1703, 50.3306, 50.9002, 95.10, 95.25, 95.1010, 95.1020, 95.1025 REPEAL: 1.1021, 1.1028, 10.6050,
-10.6051, 10.6052, 10.6053, 10.6054, 10.6055, 10.9101, 10.9602, 10.11800, 10.11825, 10.11826, 10.11850,
-10.11851, 10.11875, 10.11876, 10.14802, 10.19053, 10.19054, 10.19056, 10.19060, 10.19061, 10.19070, 10.19071,
-10.19072, 10.19073, 10.19080, 10.19081, 10.19082, 10.19083, 10.19084, 10.19085, 10.19090, 10.19091, 10.19092,
-10.19120, 10.19130, 10.19131, 10.19132, 10.19133, 10.19134, 10.19135, 10.19140, 10.19141, 10.19142, 10.19143,
-95.4010, 95.4020, 95.4030
-08/12/2019 ADOPT: 10000, 10001, 10002, 10003, 10004, 10005, 10006, 10007
-09/30/2019 AMEND: 3582
-Title 11
-07/01/2019 AMEND: 2084, 2086, 2088, 2089, 2090, 2092, 2095, 2107
-07/01/2019 AMEND: 5505, 5507, 5509, 5510, 5511, 5513, 5514, 5516, 5517
-07/17/2019 AMEND: 999.12 REPEAL: 999.13
-09/09/2019 AMEND: 1005
-09/26/2019 AMEND: 5505, 5507, 5509, 5510, 5511, 5513, 5514, 5516, 5517
-09/30/2019 AMEND: 2084, 2086, 2088, 2089, 2090, 2092, 2095, 2107
-Title 13
-07/22/2019 AMEND: 2235
-08/05/2019 ADOPT: 2209, 2209.1, 2209.2, 2209.3, 2209.4, 2209.5, 2209.6, 2209.7, 2209.8, 2209.9, 2209.10
-08/13/2019 ADOPT: 2023, 2023.1, 2023.2, 2023.3, 2023.4, 2023.5, 2023.6, 2023.7, 2023.8, 2023.9, 2023.10,
-2023.11
-09/26/2019 AMEND: 1157.20
-Title 14
-07/01/2019 AMEND: 362, 364, 364.1, 708.6
-07/09/2019 AMEND: 7.50
-
-07/17/2019 ADOPT: 17988.1, 17988.2, 17988.3, 17988.4, 17988.5, 17988.6, 17988.7
-07/30/2019 AMEND: 3504.5
-07/30/2019 AMEND: 502, 509
-07/31/2019 AMEND: 1052, 1052.1
-07/30/2019 ADOPT: 13012.1, 13024.5 AMEND: 13016, 13018.5, 13020, Ch. 4 Note, 13050.5, 13052, 13053.5,
-13054, 13056, 13059, 13060, 13063, 13066, 13067, 13073, 13094, 13102, 13107, 13110, 13111, 13112, 13115,
-13117, 13139, 13142, 13143, 13150, 13151, 13153, 13156, 13163, 13165, 13166, 13169, 13170, 13172, 13181,
-13182, 13183, 13184, 13185, App. A., 13191, 13192, 13193, 13238.2, 13255.2, 13256.1, 13256.2, 13258, 13317,
-13318, 13320, 13329.1, 13329.3, 13332, 13333, 13337, 13340, 13353, 13355, 13359, 13368, 13502, 13511, 13515,
-13519, 13523, 13524, 13525, 13531, 13532, 13535, 13537, 13542, 13544, 13544.5, 13547, 13550, 13552, 13555,
-13565, 13566, 13571, 13627, 13628, 13630, 13631, 13632, 13633, 13634 REPEAL: 13013.5
-08/08/2019 AMEND: 147, 165, 165.5, 227, 235, 240, 600.4, 662, 665, 696
-08/08/2019 AMEND: 1.04, 1.08, 1.11, 1.14, 1.17, 1.19, 1.20, 1.23, 1.24, 1.26, 1.29, 1.32, 1.35, 1.38, 1.39, 1.41, 1.42,
-1.44, 1.45, 1.46, 1.47, 1.49, 1.54, 1.56, 1.57, 1.59, 1.61, 1.62, 1.63, 1.65, 1.67, 1.68, 1.70, 1.71, 1.72, 1.73, 1.75, 1.76,
-1.77, 1.80, 1.84, 1.86, 1.91, 1.92, 1.93, 2.00, 2.06, 2.08, 2.09, 2.10, 2.11, 2.12, 2.15, 2.20, 2.30, 2.35, 2.40, 2.45, 3.00,
-4.00, 4.05, 4.10, 4.15, 4.20, 4.25, 4.30, 5.10, 5.15, 5.25, 5.26, 5.37, 5.45, 5.50, 5.51, 5.65, 5.70, 5.75, 5.79, 5.80, 5.81,
-5.82, 5.83, 5.85, 5.86, 5.87, 5.90, 5.91, 5.93, 5.95, 6.31, 6.32, 6.33, 6.34, 6.35, 6.36, 6.37, 8.01, 8.10, 8.20, 27.00,
-27.05, 27.10, 27.15, 27.51, 27.56, 27.70, 27.75, 27.85, 27.91, 27.92, 27.95, 28.00, 28.05, 28.06, 28.10, 28.12, 28.15,
-28.25, 28.26, 28.28, 28.29, 28.30, 28.32, 28.35 , 28.37, 28.38, 28.40, 28.41, 28.42, 28.45, 28.48, 28.50, 28.54, 28.56,
-28.58, 28.59, 28.65, 28.70, 28.75, 28.80, 28.85, 28.90, 28.91, 28.95, 29.00, 29.05, 29.10, 29.16, 29.17, 29.20, 29.25,
-29.30, 29.35, 29.40, 29.55, 29.60, 29.65, 29.70, 29.71, 29.85, 29.86, 29.87, 29.88, 29.91, 231, 250, 250.1, 250.5, 251,
-251.1, 251.3, 251.5, 251.7, 251.8, 251.9, 252, 255, 257, 257.5, 258, 260, 260.1, 260.2, 260.3, 260.4, 260.5, 262, 307,
-308, 309, 311, 311.6, 311.7, 313, 350, 351, 353, 365, 366, 367.5, 368, 401, 460, 461, 462, 463, 464, 465, 465.5, 466,
-467, 475, 478, 506, 600.4, 601, 625, 670, 674, 677, 700, 701, 706, 707, 708.1, 708.2, 708.3, 708.4, 708.6, 708.7,
-708.8, 708.9, 708.10, 708.11, 708.12, 708.13, 708.14, 708.15, 708.16, 708.17, 708.18, 713, 721, 749 and 749.1
-08/12/2019 AMEND: 7.50
-08/14/2019 AMEND: 13012, 13055
-08/27/2019 AMEND: 180.6
-08/29/2019 ADOPT: 106.5 AMEND: 106, 107
-08/01/2019 ADOPT: 1038.6
-08/01/2019 AMEND: 1038, 1038.1, 1038.2, 1038.3, 1038.4
-09/06/2019 ADOPT: 1276.04 AMEND: 1270 amended and renumbered as 1270.00; 1270.01; 1270.03; 1270.04;
-1270.05; 1270.06; 1271.00; 1273.00; 1273.01; 1273.02; 1273.03; 1273.04; 1273.05; 1273.06; 1273.07; 1273.08;
-1273.09; 1274.00; 1274.01; 1274.02; 1274.03; 1274.04; 1275.00; 1275.01; 1275.10 amended and renumbered as
-1275.02; 1275.15 amended and renumbered as 1275.03; 1275.20 amended and renumbered as 1275.04; 1276.00;
-1276.01; 1276.02; 1276.03 REPEAL: 1270.07; 1270.08; 1270.09; 1271.05; 1272.00; 1273.10; 1273.11; 1274.05;
-1274.06; 1274.07; 1274.08; 1274.09; 1274.10
-08/09/2019 AMEND: 913, 933, 953, 1052, 1052.4
-09/23/2019 AMEND: 190
-09/20/2019 ADOPT: 132.7 AMEND: 132.2, 705
-Title 15
-07/01/2019 ADOPT: 3999.100, 3999.101, 3999.108, 3999.109, 3999.110, 3999.111, 3999.112, 3999.113, 3999.114,
-3999.115, 3999.116, 3999.125, 3999.126, 3999.127, 3999.130, 3999.131, 3999.133, 3999.134, 3999.135, 3999.136,
-3999.137, 3999.138, 3999.139, 3999.140, 3999.141, 3999.142, 3999.143, 3999.144, 3999.145, 3999.146, 3999.147,
-3999.201, 3999.205, 3999.215, 3999.216, 3999.217, 3999.218, 3999.219, 3999.240, 3999.241, 3999.300, 3999.301,
-3999.302, 3999.303, 3999.304, 3999.305, 3999.306, 3999.307, 3999.308, 3999.309, 3999.310, 3999.315, 3999.325,
-3999.326, 3999.368, 3999.375, 3999.380, 3999.381, 3999.382, 3999.383, 3999.384, 3999.385, 3999.390, 3999.391,
-3999.392, 3999.393, 3999.394, 3999.396, 3999.400, 3999.401, 3999.410, 3999.411, 3999.415, 3999.418, 3999.419,
-3999.427, 3999.428, 3999.430, 3999.431 AMEND: 3999.98, 3999.99, 3999.320 REPEAL: 3352, 3352.1, 3355,
-3355.2
-
-07/15/2019 REPEAL: 3999.24
-08/27/2019 AMEND: 1265
-08/29/2019 AMEND: 4143.1, 4143.2, 4143.3, 4143.4, 4143.5, 4143.6 REPEAL: 4144.1, 4144.2, 4144.3, 4144.4,
-4144.5, 4144.6, 4144.7, 4144.8
-09/24/2019 AMEND: 3355.1 (renumbered to 3999.367), 3999.99, 3999.206, 3999.234, 3999.237, 3999.375
-(renumbered to 3999.395)
-09/10/2019 AMEND: 2249.3, 2449.4, 2449.5, 2449.6, 2449.7, 3492, 3493 REPEAL: 2449.2
-Title 16
-07/11/2019 ADOPT: 3022, 3022.1, 3022.2 AMEND: 3031
-07/17/2019 AMEND: 1821, 1822, 1833.1, 1870, 1870.1 REPEAL: 1874
-08/28/2019 AMEND: 1399.651, 1399.653, 1399.663, 1399.667, 1399.679, 1399.681, 1399.700, 1399.703,
-1399.720
-09/19/2019 AMEND: 4170 REPEAL: 4116, 4117, 4118, 4119
-08/22/2019 AMEND: 1997
-Title 17
-07/09/2019 AMEND: 60200, 60201, 60203
-07/29/2019 AMEND: 94010, 94011, 94016, 94017
-08/07/2019 ADOPT: 30201, 30302, 30302.1 AMEND: 30181, 30191, 30192.6, 30293
-08/21/2019 ADOPT: 60004.1, 60004.2, 60004.3, 60004.4 AMEND: 6000, 60002, 60003, 60004, 60005, 60006,
-60007
-09/12/2019 AMEND: 2500, 2505
-09/30/2019 AMEND: 6500.50, 6501.5, 6505, 6506, 6506.6
-Title 18
-07/10/2019 AMEND: 3500
-09/04/2019 ADOPT: 3700 REPEAL: 3700
-09/12/2019 AMEND: 1685.5
+AMEND: 1968.2, 1971.1, 1971.5
+Filed 10/03/2019
+Effective 10/03/2019
+Agency Contact: Chris Hopkins (916) 445−9564
+File# 2019−0828−01
+CALIFORNIA ENERGY COMMISSION
+Appliance Efficiency Regulations
+The California Energy Commission (Commission)
+proposed this action to amend eight regulations in the
+Commission’s Appliance Efficiency Regulations by
+adopting definitions, test procedures, reporting requirements, and efficiency standards for spray sprinkler bodies sold or offered for sale in California on or after October 1, 2020.
 Title 20
-07/24/2019 AMEND: 1605.1
-09/03/2019 REPEAL: 1395, 1395.1, 1395.2, 1395.3, 1395.4, 1395.5, 1395.6
-Title 22
-07/29/2019 AMEND: 97174
-08/27/2019 ADOPT: 97040.1, 97041.1 AMEND: 97005, 97018, 97019, 97040, 97041, 97043, 97051
-09/23/2019 AMEND: 51479
-08/29/2019 AMEND: 64806
-09/23/2019 AMEND: 97232
-Title 23
-08/28/2019 ADOPT: 3013
-Title 26
-08/13/2019 REPEAL: 19−2510, 19−2520, 19−2530, 19−2540, 19−2550
-08/28/2019 REPEAL: 21−1401.2, 21−1401.4
-08/29/2019 REPEAL: 14−4324, 14−4330, 14−4661
-Title 27
-07/01/2019 ADOPT: 25607.36, 25607.37
+AMEND: 1601, 1602, 1604, 1605.1, 1605.2,
+1605.3, 1606, 1607
+Filed 10/07/2019
+Effective 10/01/2020
+Agency Contact: Corrine Fishman (916) 654−4976
+File# 2019−0827−02
+CALIFORNIA HEALTH BENEFIT EXCHANGE
+Identity Verification Requirement
+This certificate of compliance filing by the California
+Health Benefit Exchange proposes to make permanent
+the regulations adopted in OAL File Nos.
+2014−0908−02E and 2016−1116−02EE regarding
+identity verification requirements.
+Title 10
+ADOPT: 6464
+Filed 10/09/2019
+Effective 10/09/2019
+Agency Contact: Faviola Adams (916) 228−8668
+File# 2019−0927−04
+CALIFORNIA HEALTH BENEFIT EXCHANGE
+Eligibility, Enrollment and Appeal Process for the
+Individual Exchange
+In these emergency regulations, the California Health
+Benefit Exchange amends its regulations pursuant to
+Government Code section 100504(a)(6). In compliance
+with state and federal laws, these regulations provide
+definitions, abbreviations, standards for notice, standards for eligibility determination and redetermination
+for qualified health plans, requirements for coverage eligibility, procedures for termination of coverage, and an
+appeals process.
+Title 10
+AMEND: 6408, 6410, 6452, 6454, 6470, 6474,
+6496, 6498, 6502, 6504, 6506, 6602
+Filed 10/07/2019
+Effective 10/07/2019
+Agency Contact:
+Faviola Ramirez−Adams (916) 228−8668
+File# 2019−0927−05
+CALIFORNIA HEALTH BENEFIT EXCHANGE
+Hardship and Religious Conscience Exemptions
+Process
+This emergency rulemaking action by the California
+Health Benefit Exchange adopts seven sections to establish the application process, eligibility and redetermination standards, and verification process for hardship and religious conscience exemptions.
+Title 10
+ADOPT: 6910, 6912, 6914, 6916, 6918, 6920, 6922
+Filed 10/07/2019
+Effective 01/01/2020
+Agency Contact:
+Faviola Ramirez−Adams (916) 228−8668
+File# 2019−0821−02
+CALIFORNIA HEALTH FACILITIES FINANCING
+AUTHORITY
+Community Services Infrastructure Grant Program
+The California Health Facilities Financing Authority
+submitted this Certificate of Compliance action makes
+permanent the emergency regulations adopted to implement the Community Services Infrastructure Grant
+Program (OAL File Nos. 2018−1115−02 and
+2019−0517−04). The regulations establish eligibility
+and evaluation criteria, eligible costs, and application
+and reporting procedures for the award of grants to fund
+the operation of jail diversion programs providing mental health treatment, substance use disorder treatment,
+and trauma−centered services.
+Title 4
+ADOPT: 7413, 7414, 7415, 7416, 7417, 7418, 7419,
+7420,7421, 7422, 7423,7424, 7425, 7426,
+7427,7428, 7429
+Filed 10/03/2019
+Effective 10/03/2019
+Agency Contact:
+Carolyn Aboubechara (916) 653−3213
+File# 2019−0925−01
+CALIFORNIA HEALTH FACILITIES FINANCING
+AUTHORITY
+Children’s Hospital Program of 2018
+On November 6, 2018, California voters passed
+Proposition 4, which enabled the State of California to
 
-07/08/2019 AMEND: 27000
-07/30/2019 AMEND: 27001
-Title 28
-07/10/2019 AMEND: 1300.75.4, 1300.75.4.1, 1300.75.4.2, 1300.75.4.5, 1300.75.4.7, 1300.75.4.8, 1300.76
-07/30/2019 ADOPT: 1300.65, 1300.65.1, 1300.65.2, 1300.65.3, 1300.65.4, 1300.65.5 REPEAL: 1300.65,
-1300.65.1, 1300.65.2
+issue $1.5 billion in general obligation bonds to fund the
+Children’s Hospital Program of 2018 (the “Program”).
+Pursuant to Health and Safety Code section 1179.84,
+“The purpose of the . . . Program is to improve the
+health and welfare of California’s critically ill children
+by providing a stable and ready source of funds for capital improvement projects for children’s hospitals.” In
+this readopt of OAL Matter No. 2019−0402−01E, the
+California Health Facilities Financing Authority
+(“CHFFA”) is creating the mechanism whereby these
+funds may be disbursed to eligible entities.
+Title 4
+ADOPT: 7000, 7001, 7002, 7003, 7003.1, 7004,
+7004.1, 7005, 7006, 7006.1, 7007, 7007.1, 7008,
+7008.1, 7009, 7010, 7011, 7012, 7013, 7013.1,
+7013.2, 7014, 7015, 7016, 7017
+Filed 10/07/2019
+Effective 10/10/2019
+Agency Contact: Yuanyuan Wei (916) 653−3839
+File# 2019−0823−02
+CALIFORNIA HIGHWAY P ATROL
+CVSA NAS Out−of−Service Criteria
+This action, without regulatory effect, incorporates
+by reference the current version of the Commercial Vehicle Safety Alliance North American Standard Out−
+of−Service Criteria.
+Title 13
+AMEND: 1239
+Filed 10/07/2019
+Agency Contact: David Kelly (916) 843−3400
+File# 2019−0823−01
+DEPARTMENT OF JUSTICE
+Electronic Recording Delivery System (ERDS)
+A county recorder may accept for recording a digitized or digital image of certain recordable instruments
+in lieu of a written paper. The Electronic Recording Delivery Act of 2004 permits electronic delivery, recording and return of certain types of instruments through an
+electronic recording delivery system (ERDS) upon approval by the county board of supervisors and certification by the Attorney General. The California Department of Justice (DOJ) is tasked with developing regulations for the review, approval, and oversight of ERDS.
+In this action, DOJ is specifying the amount of general
+liability coverage required of an authorized submitter
+and/or agent along with establishing the requirements
+for a county recorder to enter into a contract with an authorized submitted. DOJ is also updating the ERDS
+technology requirements.
+Title 11
+AMEND: 999.108, 999.122, 999.128, 999.129,
+999.131, 999.132, 999.133, 999.134, 999.136,
+999.137, 999.138, 999.139, 999.140, 999.141,
+999.142, 999.143, 999.144, 999.145, 999.146,
+999.147, 999.148, 999.149, 999.150, 999.154,
+999.165, 999.166, 999.167, 999.168, 999.176,
+999.178, 999.190, 999.195, 999.196, 999.197,
+999.217, 999.218, 999.219, 999.220, 999.221,
+999.223
+REPEAL: 999.130. 999.135. 999.153
+Filed 10/07/2019
+Effective 01/01/2020
+Agency Contact: Melan Noble (916) 210−7011
+File# 2019−1001−03
+DEPARTMENT OF RESOURCES RECYCLING
+AND RECOVERY
+Covered Electronic Waste Recycling Fees
+This emergency action is a biennial adjustment of
+consumer electronic waste recycling fees applicable to
+covered electronic devices pursuant to Public Resources Code section 42464. The emergency is deemed
+pursuant to Public Resources Code section 42475.2(b).
+Title 14
+AMEND: 18660.40
+Filed 10/08/2019
+Effective 01/01/2020
+Agency Contact: Irina Kaminer (916) 341−6396
+File# 2019−0829−01
+DEPARTMENT OF SOCIAL SERVICES
+CalWORKS Statewide Finger Print Imaging System
+and New ID Process
+This timely Certificate of Compliance makes permanent the emergency regulations in OAL File Nos.
+2018−1212−01 and 2019−0618−01 to amend the MPP
+to reflect the repeal of the Statewide Fingerprint Imaging System (SFIS), and to implement the new identity
+verification process in the California Work Opportunity
+and Responsibility to Kids (CalWORKS).
 Title MPP
-07/05/2019 AMEND: 44−207, 44−315, 89−110
-09/03/2019 AMEND: 44−211
+AMEND: 40−105, 40−171, 80−301
+REPEAL: 40−026
+Filed 10/07/2019
+Effective 10/07/2019
+Agency Contact: Oliver Chu (916) 657−3588
+File# 2019−0905−02
+FRANCHISE TAX BOARD
+Withholding Regulations
+This rulemaking action amends regulations governing the withholding requirement structure for nonresidents and real estate transactions in response to feedback received from industry, taxpayers, and taxpayer
+representatives regarding the regulations.
+Title 18
+AMEND: 18662−0, 18662−1, 18662−2, 18662−3,
+18662−4, 18662−5, 18662−6, 18662−8
+Filed 10/08/2019
+Effective 10/08/2019
+Agency Contact: Christy Keith (916) 845−6080
+File# 2019−0917−01
+OFFICE OF THE STATE PUBLIC DEFENDER
+Conflict−of−Interest Code
+This is a Conflict−of−Interest code amendment that
+has been approved by the Fair Political Practices Commission and is being submitted for filing with the Secretary of State and printing only
+Title 2
+AMEND: 38000.5
+Filed 10/08/2019
+Effective 10/08/2019
+Agency Contact: Charlene Bennett (916) 322−2130
+PRIOR REGULATORY
+DECISIONS AND CCR
+CHANGES FILED WITH THE
+SECRETARY OF STATE
+A quarterly index of regulatory decisions by the Office of Administrative Law (OAL) is provided in the
+published by the second Friday in January, April, July,
+and October following the end of the preceding quarter.
+For additional information on actions taken by OAL,
+please visit www.oal.ca.gov.
