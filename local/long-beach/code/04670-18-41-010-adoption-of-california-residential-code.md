@@ -1,0 +1,9 @@
+# 18.41.010 Adoption of California Residential Code.
+
+The City Council adopts and incorporates by reference as though set forth in full in this chapter the 2022 Edition of the California Residential Code (herein referred to as the "California Residential Code"). The California Residential Code is Part 2.5 of the California Code of Regulations, Title 24, also referred to as the California Building Standards Code. This part is based on the provisions of the 2021 Edition of the International Residential Code (herein referred to as the "International Residential Code") as developed by the International Code Council with necessary California amendments. The following appendices of the California Residential Code are included: Appendices H, Q, X, and Z. The following sections, chapters, parts or appendices of the California Residential Code are deleted: Sections R101 through R114 of Chapter 1, Division II; Chapters 11 through 43, Parts IV through VIII; and Appendices A through G, I through P, R through W, and Y.
+
+*Editor’s note—ORD-19-0031 § 1(Exh. A), adopted Nov. 19, 2019, amended Ch. 18.41 in its entirety to read as herein set out. Former Ch. 18.41, §§ 18.41.010—18.41.250, pertained to similar subject matter, and derived from ORD-16-0026 § 1(Exh. A), 2016.
+
+Long Beach 09/25,
+
+The adoption of the California Residential Code is subject to the changes, amendments and modifications to said code as provided in this chapter, and certain provisions of the Long Beach Municipal Code, which shall remain in full force and effect as provided in this title. Such codes and code provisions shall constitute and be known as the Long Beach Residential Code. A copy of the California Residential Code, printed as code in book form, shall be on file in the Office of the City Clerk. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019)
