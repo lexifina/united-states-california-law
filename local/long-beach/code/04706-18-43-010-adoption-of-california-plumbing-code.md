@@ -1,0 +1,10 @@
+# 18.43.010 Adoption of California Plumbing Code.
+
+The City Council adopts and incorporates by reference as though set forth in full in this chapter the 2022 Edition of the California Plumbing Code (herein referred to as "California Plumbing Code"). The California Plumbing Code is Part 5 of the California Code of Regulations, Title 24, also referred to as the California Building Standards Code. This part is based on the provisions of the 2021 Edition of the Uniform Plumbing Code as developed by the International Association of Plumbing and Mechanical Officials with necessary California amendments. The following appendices of the California Plumbing Code are included: Appendices A, B, D, H, and I. The following sections, chapters, or appendices of the California
+
+*Editor’s note—ORD-19-0031 § 1(Exh. A), adopted Nov. 19, 2019, amended Ch. 18.42 in its entirety to read as herein set out. Former Ch. 18.42, §§ 18.42.010 and 18.42.020, pertained to similar subject matter, and derived from ORD-16-0026 § 1(Exh. A), 2016.
+
+†Editor’s note—ORD-19-0031 § 1(Exh. A), adopted Nov. 19, 2019, amended Ch. 18.43 in its entirety to read as herein set out. Former Ch. 18.43, §§ 18.43.010 and 18.43.020, pertained to similar subject matter, and derived from ORD-16-0026 § 1(Exh. A), 2016.
+Plumbing Code are deleted: Sections 101.0 through 107.2 and Table 104.5 of Chapter 1, Division II; Chapters 13, 15 and 16; and Appendices C, E, F, G, J, K, L, M, and N.
+
+The adoption of the California Plumbing Code is subject to the changes, amendments and modifications to said code as provided in this chapter, and certain provisions of the Long Beach Municipal Code, which shall remain in full force and effect as provided in this title. Such codes and code provisions shall constitute and be known as the Long Beach Plumbing Code. A copy of the California Plumbing Code, printed as code in book form, shall be on file in the Office of the City Clerk. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019)
