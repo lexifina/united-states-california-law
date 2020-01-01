@@ -1,0 +1,5 @@
+# An act relating to state claims, making an appropriation therefor, and declaring the urgency thereof, to take effect immediately.
+
+(a)The sum of eight hundred two dollars and sixty cents ($802.60) is hereby appropriated to the Department of General Services for the payment of claims accepted by the Government Claims Program in accordance with the schedule set forth in subdivision (b).(b)Pursuant to subdivision (a), claims accepted by the Department of General Services shall be paid in accordance with the following schedule:Total for Fund: Motor Vehicle Account (0044)..............$330.00Total for Fund: Item 2740-001-0044Total for Fund: Franchise Tax Board (0001)...................$472.60Total for Fund: Item 7730-001-0001
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the California Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to pay claims against the state and end hardship to claimants as quickly as possible, it is necessary that this bill go into immediate effect.
