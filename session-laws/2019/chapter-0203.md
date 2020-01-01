@@ -1,0 +1,3 @@
+# An act to add Section 10609.27 to the Water Code, relating to water conservation.
+
+Notwithstanding Section 10609.26, the board shall not issue an information order, written notice, or conservation order pursuant to Section 10609.26 if both of the following conditions are met:(a)The board determines that the urban retail water supplier is not meeting its urban water use objective solely because the volume of water loss exceeds the urban retail water supplier’s standard for water loss.(b)Pursuant to Section 10608.34, the board is taking enforcement action against the urban retail water supplier for not meeting the performance standards for the volume of water losses.
