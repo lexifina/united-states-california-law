@@ -1,0 +1,5 @@
+# An act to add Section 468 to the Public Utilities Code, relating to union organizing.
+
+(a)For purposes of this section, “expense incurred by a public utility in assisting or deterring union organizing” means costs incurred in communicating with employees, or employees of the public utility’s contractors, in an effort to persuade them to join or support, or to not join or support, a labor organization.(b)Any expense incurred by a public utility in assisting or deterring union organizing shall not be recoverable either directly or indirectly in the public utility’s rates and shall be borne exclusively by the shareholders of the public utility.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
