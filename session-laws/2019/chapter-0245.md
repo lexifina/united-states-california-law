@@ -1,0 +1,3 @@
+# An act to add Section 13012.7 to the Penal Code, relating to crime statistics.
+
+(a)The annual report published by the department pursuant to Section 13010, commencing with the report that includes data from 2022, shall, to the extent the data is available, include statistics on lewd or lascivious felonies consistent with those reported for rape, including the number of offenses reported and the rate per 100,000 population.(b)For purposes of this section, “lewd or lascivious felonies” means conduct prohibited by Sections 220, 266j, subdivisions (a) to (c), inclusive, of Section 288, and subdivision (a) of Section 288.5.
