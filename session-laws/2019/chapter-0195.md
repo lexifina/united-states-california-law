@@ -1,0 +1,3 @@
+# An act to add Section 2810.7 to the Labor Code, relating to employment.
+
+(a)An employer shall notify an employee who participates in a flexible spending account, including, but not limited to, a dependent care flexible spending account, a health flexible spending account, or adoption assistance flexible spending account, of any deadline to withdraw funds before the end of the plan year. Notice shall be by two different forms, one of which may be electronic.(b)Notices made pursuant to subdivision (a) may include, but are not limited to the following:(1)Electronic mail communication.(2)Telephone communication.(3)Text message notification.(4)Postal mail notification.(5)In-person notification.
