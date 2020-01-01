@@ -1,0 +1,5 @@
+# An act to amend Section 24304.2 of the Government Code, relating to local government.
+
+Notwithstanding Section 24300, in the Counties of Lake, Mendocino, Santa Cruz, Sonoma, Trinity, and Tulare, the board of supervisors, by ordinance, may consolidate the duties of the offices of Auditor-Controller and Treasurer-Tax Collector into the elected office of Auditor-Controller-Treasurer-Tax Collector. The board of supervisors of the County of Lake shall not so consolidate these offices until a vacancy in either the office of Auditor-Controller or in the office of Treasurer-Tax Collector occurs.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the particular need to consolidate the duties of the offices of Auditor-Controller and Treasurer-Tax Collector into the elected office of Auditor-Controller-Treasurer-Tax Collector in the County of Lake.
