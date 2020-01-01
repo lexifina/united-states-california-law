@@ -1,0 +1,5 @@
+# An act to add Section 4126.8 to the Business and Professions Code, relating to healing arts.
+
+The compounding of drug preparations by a pharmacy for furnishing, distribution, or use in this state shall be consistent with standards established in the pharmacy compounding chapters of the current version of the United States Pharmacopeia-National Formulary, including relevant testing and quality assurance. The board may adopt regulations to impose additional standards for compounding drug preparations.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
