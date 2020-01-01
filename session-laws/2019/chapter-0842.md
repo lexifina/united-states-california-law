@@ -1,0 +1,3 @@
+# An act to amend Section 7202 of the Public Contract Code, relating to public contracts.
+
+(a)The Department of Transportation is prohibited from withholding retention proceeds when making progress payments to a contractor for work performed on a transportation project.(b)Nothing in this section shall alter, amend, or impair the rights, duties, and obligations of an original contractor, its subcontractors, and all subcontractors thereunder, relating to the construction of any public work of improvement as set forth in Section 7200.(c)The Department of Transportation shall promptly notify the appropriate policy committees of the Legislature if the state’s best interests are compromised because retention was not withheld on a transportation project.
