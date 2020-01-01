@@ -1,0 +1,5 @@
+# An act to add and repeal Section 31049.1 of the Water Code, relating to local government.
+
+(a)The South Coast Water District may contract for the Doheny Ocean Desalination Project in compliance with the following:(1)Chapter 14 (commencing with Section 5956) of Division 6 of Title 1 of the Government Code, except that the Doheny Ocean Desalination Project shall not constitute a state project within the meaning of Section 5956.10 of the Government Code.(2)Chapter 2.9 (commencing with Section 2600) of Part 1 of Division 2 of the Public Contract Code.(3)This division.(b)This section shall remain in effect only until January 1, 2025, and as of that date is repealed.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique needs of the South Coast Water District in meeting the water supply reliability needs of southern California.
