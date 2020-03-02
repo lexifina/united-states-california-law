@@ -1,0 +1,24 @@
+# SEC. 3-108. LEAVE FOR VACATION.
+
+(a) All employees who are employed in permanent positions shall accumulate Vacation Leave with pay in accordance with the salary resolution or applicable city approved labor memorandum of understanding, for each completed calendar month of employment.
+
+When any such employment [employee] commences work on or before the fifteenth day of a calendar month, they shall be credited with the Vacation Leave accrual for that month. Entitlement to Vacation Leave accumulation in this subsection shall commence on the first day of the month following the date on which the employee shall have been continuously employed for the prescribed period.
+
+(b) The time at which an employee shall take Vacation Leave shall be determined by the Appointing Authority with due regard for the wishes of the employee and particular regard for the needs of the service.
+
+(c) No employee shall be entitled to any Vacation Leave credit that will exceed the accumulation limit as listed in the salary resolution or applicable city approved labor memorandum of understanding; however, the City Manager, City Attorney, City Clerk, or Retirement Administrator, as appropriate for their respective areas of authority, may allow an additional accumulation of not to exceed twenty per-cent of such limits if they shall find an employee was prevented from reducing their Vacation Leave accumulation below the limit applicable to them by (i) absence from duty on account of injury compensable under Section 3-118; or, (ii) an unexpected emergency affecting the public peace, health or safety which precluded their absence from duty; or (iii) a refusal of the employee's department head
+of a written request for Vacation Leave submitted by the employee at least one month, and not more than six months, prior to the month in which the employee's maximum accumulation of unused Vacation Leave credit exceeds the limit applicable to their position and length of continuous service; but provided further, that any excess accumulation so allowed shall be automatically cancelled to the extent of any excess over the applicable limit remaining to the credit of such employee (a) ninety days after the date of their return to duty from absence as provided in provision (i) hereinabove; or (b) ninety days after the expiration of the period of emergency, as provided in provision (ii) hereinabove; or (c) ninety days after the date on which the employee's maximum accumulation of unsaved Vacation or Leave exceeded the limit applicable to their position and length of continuous service, pursuant to provision (iii) hereinabove, unless extended one or more such ninety-day periods by refusal of written request or requests for Vacation Leave submitted during the original or subsequent ninety-day periods.
+
+(d) Vacation Leave credit which was earned by service in any calendar month, or, in the case of part-time employees, which was earned because of the completion of a unit of one hundred and sixty hours of work during any calendar month, shall be allowed and become creditable to the employee's unused accumulation of Vacation Leave as of the first day of the following month.
+
+(e) Employees in permanent positions who are on suspension or leave without pay for more than eighty hours in any calendar month, and fire-fighting personnel working a twenty-four-hour shift who are on suspension or leave without pay for more than five working shifts in any calendar month, shall not accumulate Vacation Leave for that month.
+
+(f) Formerly subsection (k) (Repealed Ord. 6943, 1967).
+
+(g) If a holiday occurs during a vacation, it shall not be charged against Vacation Leave except in the cases of employees who accrue Holiday Leave on a monthly basis.
+
+(h) Notwithstanding any other provisions of this section, whenever employees are in part-time service and are paid on an hourly basis, compensation of such employees, including vacations, is budgeted and funded under a program sponsored by another governmental entity, then such employee shall be granted Vacation Leave in accordance with this section.
+
+(i) In a salary resolution, city approved labor memorandum of understanding, or other action of the Council establishing the rates of pay of employees in the city service, may be designated positions, classes of positions, or employee groups for which the rate of, calculation of, or accumulation of Vacation Leave credit shall be different from that provided in this section.
+
+(Added Ord. 5988, 1961, based on former Secs. 2-1673 and 2-1675; Am. Ord. 6306, 1963; Am. Ord. 6477, 1964; Am. Ord. 6943, 1967; Am. Ord. 67-54, 1967; Am. Ord. 70-77, 1970; Am. Ord. 73-116, § 3, eff. 9-2-73; Am. Ord. 76-54, §§ 2, 3, eff. 7-11-76; Am. Ord. 76-112, § 1, eff. 1-2-77; Am. Ord. 82-85, §§ 3—6, eff. 9-17-82; Am. Ord. 89-120, § 1, eff. 10-3-89; Ord. No. 2020-003, § 8, eff. 3-2-20).
