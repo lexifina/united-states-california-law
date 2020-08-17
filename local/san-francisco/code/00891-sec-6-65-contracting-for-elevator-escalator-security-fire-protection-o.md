@@ -1,0 +1,11 @@
+# SEC. 6.65. CONTRACTING FOR ELEVATOR, ESCALATOR, SECURITY, FIRE PROTECTION OR FIRE ALARM SYSTEMS, INSPECTION, MAINTENANCE, AND REPAIR WORK.
+
+Department Heads are authorized to award Contracts for the inspection, maintenance and repair services of existing elevator, escalator, security, fire protection, or fire alarm systems ("special services") in accordance with the following procedures:
+
+(a) The department may award master agreement Contracts, on an “if-and-as-needed” basis to Responsible special service providers. A potential special service provider may apply for a master agreement under this Section 6.65 by providing the department with a statement of its experience and qualifications and other information as requested by the department. Within 60 days of receiving such information, the department shall advise the applicant of its eligibility for an award of a master agreement. Master agreements for special services under this Section 6.65 shall conform to the insurance, indemnification, and Prevailing Wage requirements of Section 6.22. Master agreements shall provide for an expiration term of not more than five years from the date the Contract is certified by the Controller, including all modifications.
+
+(b) For performance of specific tasks, the department shall seek price Quotations from at least three of the special service providers with master agreements. The department shall issue a contract service order for the work to the provider submitting the lowest Quotation, except as provided below. In the event that the department is unable to obtain three Quotations, the Department Head shall base the issuance of the contract service order on the Quote or Quotes received. If the Department Head believes that the public interest would best be served by accepting other than the lowest Quotation, he or she is hereby authorized to accept the Quotation that in his or her discretion will best serve the public interest. The Department Head may reject any and all Quotations and request new Quotations.
+
+- (Added by Ord. 286-99, File No. 991645, App. 11/5/99; amended by Ord. 58-05, File No. 041571, App. 4/1/2005; Ord. 108-15, File No. 150175, App. 7/2/2015, Eff. 8/1/2015; Ord. 113-20, File No. 200443, App. 7/17/2020, Eff. 8/17/2020)
+
+---
