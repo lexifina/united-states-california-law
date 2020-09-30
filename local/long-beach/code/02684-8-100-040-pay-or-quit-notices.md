@@ -1,0 +1,3 @@
+# 8.100.040 Pay-or-Quit Notices.
+
+Any pay-or-quit notices dated between March 25, 2020 and September 30, 2020 shall include the following language (or substantially similar): "The City of Long Beach has declared a state of emergency in response to COVID-19. If you cannot pay your rent due to a loss of income or medical expenses resulting from COVID-19, you need to notify and provide supporting documentation to [provide owner or agent contact information] immediately. You may qualify for protections against eviction and you may have a right to delay your rent payment and to repay such delayed rent over a six-month period". (ORD-20-0028(Emerg.) § 2, 2020; ORD-20-0020(Emerg.) § 2, 2020; ORD-20-0010(Emerg.) § 1, 2020)
