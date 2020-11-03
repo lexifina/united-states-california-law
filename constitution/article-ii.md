@@ -10,9 +10,11 @@ All political power is inherent in the people. Government is instituted for thei
 
 ## SEC. 2.
 
-A United States citizen 18 years of age and resident in this State may vote.
+(a)A United States citizen 18 years of age and resident in this State may vote.
 
-*(Sec. 2 renumbered from Sec. 1 on June 8, 1976, by Prop. 14. Res.Ch. 5, 1976.)*
+(b)An elector disqualified from voting while serving a state or federal prison term, as described in Section 4, shall have their right to vote restored upon the completion of their prison term.
+
+*(Sec. 2 amended Nov. 3, 2020, by Prop. 17. Res.Ch. 24, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
 
 ## SEC. 2.5.
 
@@ -28,9 +30,9 @@ The Legislature shall define residence and provide for registration and free ele
 
 ## SEC. 4.
 
-The Legislature shall prohibit improper practices that affect elections and shall provide for the disqualification of electors while mentally incompetent or imprisoned or on parole for the conviction of a felony.
+The Legislature shall prohibit improper practices that affect elections and shall provide for the disqualification of electors while mentally incompetent or serving a state or federal prison term for the conviction of a felony.
 
-*(Sec. 4 renumbered from Sec. 3 on June 8, 1976, by Prop. 14. Res.Ch. 5, 1976.)*
+*(Sec. 4 amended Nov. 3, 2020, by Prop. 17. Res.Ch. 24, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
 
 ## SEC. 5.
 
@@ -72,7 +74,7 @@ Voting shall be secret.
 
 (f)An initiative measure may not contain alternative or cumulative provisions wherein one or more of those provisions would become law depending upon the casting of a specified percentage of votes for or against the measure.
 
-*(Subds. (e) and (f) added June 2, 1998, by Prop. 219. Res.Ch. 34, 1996.   Entire Sec. 8 was renumbered from Sec. 22 (of Art. 4) on June 8, 1976, by Prop. 14; Res.Ch. 5, 1976.)*
+*(Subdivisions (e) and (f) added June 2, 1998, by Prop. 219. Res.Ch. 34, 1996.   Other Source:  Entire Sec. 8 was renumbered from Sec. 22 (of Art. 4) on June 8, 1976, by Prop. 14; Res.Ch. 5, 1976.)*
 
 ## SEC. 9.
 
