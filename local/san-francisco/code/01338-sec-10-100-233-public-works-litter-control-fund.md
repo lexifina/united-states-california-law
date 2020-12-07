@@ -1,0 +1,11 @@
+# SEC. 10.100-233. PUBLIC WORKS LITTER CONTROL FUND.
+
+(a) Establishment of Fund. The Public Works Litter Control Fund is hereby established as a category six fund for the purpose of receiving all cash gifts, donations and contributions of money that may from time to time be offered to the City and County through any of its officers, boards or commissions for litter control.
+
+(b) Use of Fund. All monies deposited into the fund shall, consistent with the gift, donation, or contribution, be expended for litter control.
+
+(c) Exceptions to Fund Category. All expenditures from the fund shall be made upon the recommendation of the Director of Public Works and subject to the approval of the Mayor or the Mayor’s designee, provided that the Mayor’s designee is not the Director of Public Works or an employee in the Department of Public Works.
+
+> (Added by Ord. 316-00, File No. 001911, App. 12/28/2000; amended by Ord. 220-20, File No. 200949, App. 11/6/2020, Eff. 12/7/2020)
+
+---
