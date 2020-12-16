@@ -14,7 +14,7 @@ All political power is inherent in the people. Government is instituted for thei
 
 (b)An elector disqualified from voting while serving a state or federal prison term, as described in Section 4, shall have their right to vote restored upon the completion of their prison term.
 
-*(Sec. 2 amended Nov. 3, 2020, by Prop. 17. Res.Ch. 24, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
+*(Sec. 2 amended Nov. 3, 2020, by Prop. 17. Res.Ch. 24, 2020.   Effective December 16, 2020.)*
 
 ## SEC. 2.5.
 
@@ -32,7 +32,7 @@ The Legislature shall define residence and provide for registration and free ele
 
 The Legislature shall prohibit improper practices that affect elections and shall provide for the disqualification of electors while mentally incompetent or serving a state or federal prison term for the conviction of a felony.
 
-*(Sec. 4 amended Nov. 3, 2020, by Prop. 17. Res.Ch. 24, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
+*(Sec. 4 amended Nov. 3, 2020, by Prop. 17. Res.Ch. 24, 2020.   Effective December 16, 2020.)*
 
 ## SEC. 5.
 
