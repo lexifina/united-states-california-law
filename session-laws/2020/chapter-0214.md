@@ -1,0 +1,7 @@
+# An act to add Section 84616 to the Government Code, relating to the Political Reform Act of 1974.
+
+(a)Within 72 hours of each applicable filing deadline, a local government agency shall post on its internet website a copy of any statement, report, or other document required by Chapter 4 (commencing with Section 84100) that is filed with that agency in paper format. If the final day of the 72-hour period is a Saturday, Sunday, or holiday, the period is extended to the next day that is not a Saturday, Sunday, or holiday. Before posting, the local filing officer shall redact the street name and building number of the persons or entity representatives listed on any statement, report, or document, or any bank account number required to be disclosed by the filer. Providing a link on the agency’s internet website to the statement, report, or other document satisfies this subdivision.(b)A statement, report, or other document posted pursuant to this section shall be made available for four years from the date of the election associated with the filing.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
+
+The Legislature finds and declares that this bill furthers the purposes of the Political Reform Act of 1974 within the meaning of subdivision (a) of Section 81012 of the Government Code.
