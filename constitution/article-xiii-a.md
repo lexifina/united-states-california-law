@@ -194,7 +194,7 @@ If this presumption is not overcome, the owner shall not receive the relief prov
 
 (12)“Wildfire” has the same meaning as defined in subdivision (j) of Section 51177 of the Government Code, as that section read on January 1, 2020.
 
-*(Sec. 2.1 added Nov. 3, 2020, by Prop. 19. Res.Ch. 31, 2020.   Effective December 16, 2020.)*
+*(Sec. 2.1 added Nov. 3, 2020, by Prop. 19. Res.Ch. 31, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
 
 ## SEC. 2.2.
 
@@ -246,7 +246,7 @@ If this presumption is not overcome, the owner shall not receive the relief prov
 
 (g)Notwithstanding subdivision (f), if in any fiscal year after the first fiscal year for which moneys are transferred from the General Fund to the California Fire Response Fund pursuant to this section the amount transferred exceeds the amount transferred in the previous fiscal year by more than 10 percent, the Controller shall not transfer the amount in excess of that 10 percent, which shall be available for appropriation from the General Fund for any purpose.
 
-*(Sec. 2.2 added Nov. 3, 2020, by Prop. 19. Res.Ch. 31, 2020.   Effective December 16, 2020.)*
+*(Sec. 2.2 added Nov. 3, 2020, by Prop. 19. Res.Ch. 31, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
 
 ## SEC. 2.3.
 
@@ -268,7 +268,7 @@ If this presumption is not overcome, the owner shall not receive the relief prov
 
 (f)For purposes of this section and Section 2.2, an “eligible local agency” is a county, a city, a city and county, a special district, or a school district as determined pursuant to subdivision (o) of Section 42238.02 of the Education Code as it read on January 8, 2020, that has a negative gain as determined pursuant to this section.
 
-*(Sec. 2.3 added Nov. 3, 2020, by Prop. 19. Res.Ch. 31, 2020.   Effective December 16, 2020.)*
+*(Sec. 2.3 added Nov. 3, 2020, by Prop. 19. Res.Ch. 31, 2020.   Effective on fifth day after Secretary of State files final Statement of Vote.)*
 
 ## SEC. 3.
 
