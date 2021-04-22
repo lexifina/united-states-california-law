@@ -1,0 +1,4 @@
+# SEC. 7-1512. PLACE OF SALE.
+
+For the purpose of this ordinance, all retail transactions are consummated at the place of business of the retailer unless the tangible personal property sold is delivered by the retailer or his agent to an out-of-state destination or to a common carrier for delivery to an out-of-state destination. The gross receipts from such sales shall include delivery charges, when such charges are subject to the State sales and use tax, regardless of the place to which delivery is made. In the event a retailer has no permanent place of business in the State or has more than one place of business, the place or places at which the retail sales are consummated, for the purposes of this ordinance, shall be determined under rules and regulations to be prescribed and adopted by the California Department of Tax and Fee Administration.
+(Added Ord. 2021-005, § 1, eff. 2-18-21; Am. Ord. 2021-010, § 8, eff. 4-22-21).
