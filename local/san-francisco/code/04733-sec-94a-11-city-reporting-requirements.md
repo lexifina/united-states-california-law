@@ -1,0 +1,10 @@
+# SEC. 94A.11. CITY REPORTING REQUIREMENTS.
+
+(a) Report on Potential Sidewalk Extensions. Within one year of the effective date of the Ordinance contained in Board of Supervisors File No. 210284, Public Works shall, in consultation with MTA, provide to the Board of Supervisors a list of opportunity sites for block-scale sidewalk extensions on blocks with a moderate or high concentrations of Sidewalk or Curbside Shared Spaces, including recommendations for potential sidewalk extensions on commercial or mixed-use corridors with narrow sidewalks, even if there is not a moderate or high concentration of Sidewalk or Curbside Shared Spaces.
+
+(b) Report on Impacts to Small Businesses Without Shared Spaces Permits. The Office of Economic and Workforce Development (“OEWD”) shall, in collaboration with the Office of Small Business (“OSB”), proactively reach out to owners of small businesses who have not been able to avail themselves of the benefits of the Shared Spaces Program, including businesses that rely on consumer vehicle loading and unloading. Within one year of the effective date of the Ordinance contained in Board of Supervisors File No. 210284, OEWD and OSB shall provide feedback to the Board of Supervisors regarding impacts to those businesses along with recommendations for how to mitigate any negative impact of the Shared Spaces Program on those businesses.
+
+(c) Report on Impacts to Mechanical Street Sweeping. Within one year of the effective date of the Ordinance contained in Board of Supervisors File No. 210284, Public Works shall provide to the Board of Supervisors a report detailing the impact of the Shared Spaces program on mechanical street sweeping operations on every block where Public Works has engaged in regular mechanical street sweeping in the past 5 years, including blocks where mechanical street sweeping is no longer feasible because of conflicts with the Shared Spaces Program, and recommendations for how to accommodate any decrease in this core City service.
+(Added by Ord. 99-21, File No. 210284, App. 7/28/2021, Eff. 8/28/2021)
+
+---
