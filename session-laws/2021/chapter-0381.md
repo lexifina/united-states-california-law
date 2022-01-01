@@ -1,0 +1,3 @@
+# An act to amend Section 486 of the Food and Agricultural Code, relating to agriculture.
+
+Notwithstanding Section 482, the secretary may not enter into a cooperative agreement with a county of the first class, as defined in Section 28022 of the Government Code, for agricultural inspector services, if the cooperative agreement requires that the county provide year-round services, unless not less than 66 percent of the agricultural inspector aides not afforded protections as permanent employees employed under the cooperative agreement are afforded protections as permanent employees under the county’s civil service or other personnel system.
