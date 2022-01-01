@@ -1,0 +1,7 @@
+# An act to add Section 22162.8 to the Public Contract Code, relating to public contracts.
+
+(a)Upon approval of its governing body, the Paradise Irrigation District may use the design-build contracting process described in this chapter to award a contract for a water conveyance pipeline from the Town of Paradise to the City of Chico.(b)Upon approval of a majority of the Paradise Town Council, the Town of Paradise may use the design-build contracting process described in this chapter to provide for the provision of sewer treatment to the Town of Paradise, including for infrastructure connecting the Town of Paradise to an existing treatment facility.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique need to restore adequate public services to the Town of Paradise in the aftermath of the 2018 Camp Fire.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
