@@ -1,0 +1,3 @@
+# An act to amend Section 22352 of the Education Code, relating to state teachers’ retirement.
+
+Upon a finding by the board that necessary investment expertise is not available within existing civil service classifications, and with the approval of the State Personnel Board, the board may, pursuant to policy adopted by the board, establish competitive bidding processes, and specify the contract terms and conditions it solely deems necessary and prudent to contract with qualified investment managers and investment advisers, as defined in Section 22143, having demonstrated expertise in managing, or advising the management of, large and diverse investment portfolios to render service in connection with the investment program of the board.
