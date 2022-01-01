@@ -1,0 +1,3 @@
+# An act to add Section 801.7 to the Penal Code, relating to criminal procedure.
+
+(a)Notwithstanding Section 801 or any other law, prosecution for a felony offense described in Section 502 shall be commenced within three years after discovery of the commission of the offense, or within three years after the offense could have reasonably been discovered, provided, however, that in any case a complaint shall not be filed more than six years after the commission of the offense.(b)This section applies to crimes that are committed on or after January 1, 2022, and to crimes for which the statute of limitations that was in effect prior to January 1, 2022, has not elapsed as of January 1, 2022.
