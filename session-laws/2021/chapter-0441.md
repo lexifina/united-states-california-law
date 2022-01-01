@@ -1,0 +1,3 @@
+# An act to amend Section 654 of the Penal Code, relating to criminal law.
+
+(a)An act or omission that is punishable in different ways by different provisions of law may be punished under either of such provisions, but in no case shall the act or omission be punished under more than one provision. An acquittal or conviction and sentence under any one bars a prosecution for the same act or omission under any other.(b)Notwithstanding subdivision (a), a defendant sentenced pursuant to subdivision (a) shall not be granted probation if any of the provisions that would otherwise apply to the defendant prohibits the granting of probation.
