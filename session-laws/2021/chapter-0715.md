@@ -1,0 +1,11 @@
+# An act to amend Sections 6373, 6477, 8709, and 8712 of, to add Section 6210.6 to, and to repeal Sections 6201.5 and 6205 of, the Public Resources Code, relating to state lands.
+
+Notwithstanding Section 6210.5, the commission is not required to reserve an easement on school lands if it determines that selling the school lands without the easement is in the best interests of the state.
+
+At least 10 days before the commission authorizes a conveyance of state lands to a private party or other governmental agency, the commission shall notify, by letter, the chair of the relevant policy committees of the Legislature and each Member of the Legislature in whose district any part of the state lands is located of the proposed conveyance and make the information regarding the proposed conveyance publicly available on the commission’s internet website.
+
+(a)The commission shall report quarterly to the Teachers’ Retirement Board and annually to the Legislature and the Governor on all of the following:(1)The management of school and lieu lands.(2)Waivers, suspensions, reductions, alterations, or amendments made by the commission pursuant to Section 6916, together with the reasons therefor.(3)Acquisitions made pursuant to Section 8705, including a summary of downpayments and any other transaction costs.(b)The commission shall file a report with the Legislature annually on all waivers, suspensions, reductions, alterations, or amendments made by the commission pursuant to this section, together with the reasons therefor.(c)The reports required pursuant to this section shall be prepared in compliance with Section 9795 of the Government Code.
+
+In addition to the purchase price to be paid, the costs and expenses attributable to the acquisition, including, but not limited to, the fees and expenses of appraisals, escrow, broker’s fees, title insurance, and other third-party costs, may be paid from the fund.
+
+The trustee may acquire real property or any interest in real property with the objective of facilitating management of school lands for the purpose of generating revenue. The trustee may delegate authority to the trustee’s executive officer to make a nonrefundable downpayment for a potential acquisition of real property or any interest in real property.
