@@ -1,0 +1,9 @@
+# SEC. 58A.3. RIGHT TO DOMESTIC VIOLENCE CIVIL COUNSEL PILOT PROGRAM FUNDING, ADMINISTRATION, AND EVALUATION.
+
+(a) It shall be City policy that, consistent with the legislative, budgetary, and fiscal provisions of the Charter, in Fiscal Year 2023-2024, the City’s fiscal commitment to the Pilot Program shall be limited to the cost of staff support for program coordination among the City, the Superior Court, non-profit organizations, and others involved in the Pilot Program. The legal services provided under the Pilot Program shall be provided by pro bono and legal services attorneys, under the direction of the Office.
+
+(b) Prior to the commencement of the Pilot Program, the Director shall develop a work plan and a process for independent evaluation of the Pilot Program, and shall coordinate among all parties involved in the Pilot Program to ensure that all such parties participate in the evaluation. The Director shall submit this evaluation to the Board of Supervisors within four months of completion of the Pilot Program. The evaluation shall include the following: (a) analysis of data collected regarding the impact of the Pilot Program on demand for City services; (b) feedback from Domestic Violence Victims; (c) assessment of the effectiveness of the Pilot Program in improving outcomes for Domestic Violence Victims, and assessment of whether there is a continued need for the Pilot Program; and (d) strategies and recommendations for maximizing the benefit of civil legal services for Domestic Violence Victims in the future. If the evaluation finds that the Pilot Program is generally successful, the Office shall, within six months of completion of the Pilot Program, introduce an ordinance at the Board of Supervisors to request that the Board consider extending, expanding, and/or making permanent the work of the Pilot Program.
+
+- (Added by Proposition D, 6/7/2022, Eff. 7/10/2022)
+
+---
