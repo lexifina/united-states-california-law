@@ -8,6 +8,12 @@ All people are by nature free and independent and have inalienable rights. Among
 
 *(Sec. 1 added Nov. 5, 1974, by Proposition 7. Resolution Chapter 90, 1974.)*
 
+## SEC. 1.1.
+
+The state shall not deny or interfere with an individual’s reproductive freedom in their most intimate decisions, which includes their fundamental right to choose to have an abortion and their fundamental right to choose or refuse contraceptives. This section is intended to further the constitutional right to privacy guaranteed by Section 1, and the constitutional right to not be denied equal protection guaranteed by Section 7. Nothing herein narrows or limits the right to privacy or equal protection.
+
+*(Sec. 1.1 added Nov. 8, 2022, by Prop. 1. Res.Ch. 97, 2022.   Effective on the fifth day after the Secretary of State files the final Statement of Vote.)*
+
 ## SEC. 2.
 
 (a)Every person may freely speak, write and publish his or her sentiments on all subjects, being responsible for the abuse of this right. A law may not restrain or abridge liberty of speech or press.
@@ -74,7 +80,7 @@ In amending this subdivision, the Legislature and people of the State of Califor
 
 (b)A citizen or class of citizens may not be granted privileges or immunities not granted on the same terms to all citizens. Privileges or immunities granted by the Legislature may be altered or revoked.
 
-*(Subd. (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979.   Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.)*
+*(Subdivision (a) amended Nov. 6, 1979, by Prop. 1. Res.Ch. 18, 1979.   Other Source:  Entire Sec. 7 was added Nov. 5, 1974, by Prop. 7; Res.Ch. 90, 1974.)*
 
 ## SEC. 7.5.
 
