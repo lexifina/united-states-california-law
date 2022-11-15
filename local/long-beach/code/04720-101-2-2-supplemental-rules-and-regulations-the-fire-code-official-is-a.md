@@ -1,0 +1,4 @@
+# 101.2.2 Supplemental rules and regulations. The Fire Code Official is authorized to make and
+
+*Editor’s note—ORD-22-0033 § 1(Exh. A), adopted Nov. 15, 2022, amended Ch. 18.48 in its entirety to read as herein set out. Former Ch. 18.48, §§ 18.48.010—18.48.790, pertained to similar subject matter, and derived from ORD-19-0031 § 1(Exh. A), adopted Nov. 19, 2019.
+enforce such rules and regulations for the prevention and control of fires, fire hazards and hazardous materials incidents as may be necessary from time to time to carry out the intent of this code. Three certified copies of such rules and regulations shall be filed with the City Clerk and shall take effect immediately thereafter. Additional copies shall be kept in the Fire Prevention Bureau Office. These rules and regulations shall be known as the Fire Prevention Requirements. (ORD-22-0033 § 1(Exh. A), 2022)
