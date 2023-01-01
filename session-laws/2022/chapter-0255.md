@@ -1,0 +1,3 @@
+# An act to amend Section 4013 of the Penal Code, relating to correctional facilities.
+
+(a)A warden, sheriff, or jailer upon whom a paper in a judicial proceeding, directed to an incarcerated person in the custody of the warden, sheriff, or jailer, is served, shall forthwith deliver the paper to the incarcerated person, with a note thereon of the time of its service. The warden, sheriff, or jailer is liable to the incarcerated person for all damages occasioned thereby for neglecting to do so.(b)Service directed to a person who is incarcerated within any institution in this state may be served by any person who may lawfully serve process.
