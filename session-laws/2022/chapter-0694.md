@@ -1,0 +1,5 @@
+# An act to add Section 25179 to the Business and Professions Code, relating to alcoholic beverages.
+
+(a)Only agave spirits produced entirely from agaves grown within California, without flavoring or coloring additives, may be labeled with the words “California agave spirits” or any combination of the words “California agave spirits,” “California agave,” or a substantially similar description. This section does not preclude the use of the word “California” to describe the location of a distillery.(b)The department may seize agave spirits labeled in violation of this section, regardless of where they are found, and may dispose of the spirits pursuant to Section 25355.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district are the result of a program for which legislative authority was requested by that local agency or school district, within the meaning of Section 17556 of the Government Code and Section 6 of Article XIIIB of the California Constitution.
