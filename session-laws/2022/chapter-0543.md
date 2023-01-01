@@ -1,0 +1,5 @@
+# An act to add Section 10295.8 to the Public Contract Code, relating to public contracts.
+
+For a contract awarded without competitive bidding for the acquisition of goods or services in the amount of seventy-five million dollars ($75,000,000) or more, entered into on or after January 1, 2023, the state agency, on or before the contract end date, shall submit to the Joint Legislative Budget Committee information regarding the terms and conditions of a proposed extension or renewal of the contract.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
