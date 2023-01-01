@@ -1,0 +1,7 @@
+# An act to add Section 2006.6 to the Streets and Highways Code, relating to county roads, and declaring the urgency thereof, to take effect immediately.
+
+Notwithstanding any other law, the Board of Supervisors of the County of Siskiyou may abolish the office of road commissioner if the board transfers all duties of the road commissioner to the county director of the department of public works. The director of that department shall not be required to have any special permit, registration, or license. Any civil engineering functions that are required to be performed by the road commissioner shall be performed by a registered civil engineer acting under the authority of the director of that department.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the particular needs of the County of Siskiyou, including difficulty in finding properly qualified candidates for the position of county road commissioner.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the California Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to allow the County of Siskiyou to achieve cost-savings as soon as possible to provide some fiscal relief to the county, it is necessary that this act take effect immediately.
