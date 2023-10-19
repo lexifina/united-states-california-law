@@ -1,0 +1,14 @@
+# SEC. 9-1702. DEFINITIONS.
+
+Unless the particular provision or the context otherwise requires, the definitions and provisions contained in this section shall govern the construction, meaning, and application of words and phrases used in this article, and, except to the extent that a particular word or phrase is otherwise specifically defined in this section, the definitions and provisions contained in Article 2 of Chapter 1 of this Code shall also govern the construction, meaning, and application of words and phrases used in this article unless the particular provisions or the context otherwise requires. Whenever any words or phrases used herein are not defined, but are defined in the Vehicle Code of the State of California, and amendments thereto, such definitions shall apply. The definition of each word or phrase shall constitute, to the extent applicable, the definition of each word or phrase which is derivative from it, or from which it is a derivative, as the case may be.
+
+(a) "Police Impound" means a written direction from the police officer on the scene to store the vehicle to be towed in a secured area until released by Police Department Personnel. It is the discretion of the police officer to store the vehicle in either an inside or outside storage facility.
+
+(b) "Rotation list" means a list of persons engaged in the business of providing Tow Truck service, which list shall be maintained by the Police Chief or his or her designee for the purpose of rotating police dispatch of Tow Trucks in accordance with the provisions of this article, a Tow Agreement and other applicable law.
+
+*Editor’s note—Ord. 2014-45, § 1, effective December 4, 2014, amended the title of Art. 17.
+(c) "Tow Agreement" means a Non-Professional agreement entered into between the City and an owner of a Tow Truck that defines the obligations, procedures and terms of the Tow Truck Company being placed on the Rotation List, and is approved by the City Attorney's Office.
+
+(d) "Tow Truck" means a motor vehicle which has been altered or designed and equipped for and primarily used in the business of towing vehicles by means of a crane, hoist, tow bar, tow line or dolly, or is otherwise primarily used to render assistance to other vehicles. A "roll-back carrier" designed to carry up to two vehicles, and a trailer for hire that is being used to transport a vehicle shall also be considered a Tow Truck under this Article. An automobile dismantler's tow vehicle or a repossession's tow vehicle shall not be considered a Tow Truck for purposes of this Article.
+
+(Added Ord. 79-168, § 1, eff. 11-16-79; Am. Ord. 2004-67, § 1, eff. 8-10-04; Am. Ord. 2005-89, § 1, eff. 9-25-05; Am. Ord. 2007-53, §§ 1—3, eff. 8-6-07; Am. Ord. 2014-45, § 1, eff. 12-4-14; Am. Ord. 2023-030, § 1, eff. 10-19-23).
