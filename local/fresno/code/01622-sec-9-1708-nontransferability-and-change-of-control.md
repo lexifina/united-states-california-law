@@ -1,0 +1,7 @@
+# SEC. 9-1708. NONTRANSFERABILITY AND CHANGE OF CONTROL.
+
+No person shall assign or subcontract their Non-Exclusive Tow Agreement for the Fresno Police Department under this article to another person.
+
+Tow Operator agrees that if there is a change or transfer in ownership or control, other than transfers to "immediate family" as defined in Fresno Municipal Code Section 3-101(e), of the Tow Operator's business prior to completion of this Agreement, such change or transfer will terminate the Non-Professional Tow Agreement. This includes but is not limited to: changes in Corporate Board Members, Managers, Directors, Treasurer, Trustees, or ownership interests. All transfers of ownership or control to "immediate family" shall be approved prior to the execution of any transfer. "Immediate family" transfers will be subject to the final approval of the Chief of Police or his/her designee. "Immediate family" members will be required to pass background reviews, livescan fingerprint screening and will be required to possess the proper licensing certificates and insurance to perform tow operations for the City of Fresno Police Department. The "immediate family" transferee will also be required to execute a new Non-Professional Tow Agreement with the Police Department.
+
+(Added Ord. 79-168, § 1, eff. 11-16-79; Am. Ord. 2004-67, § 6, eff. 8-10-04; Am. Ord. 2014-45, § 1, eff. 12-4-14; Am. Ord. 2023-030, § 1, eff. 10-19-23).
