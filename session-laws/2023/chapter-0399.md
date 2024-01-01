@@ -1,0 +1,5 @@
+# An act to add Section 10609.98 to the Welfare and Institutions Code, relating to public social services.
+
+(a)The State Department of Social Services shall post a single page on its internet website with a list of available state resources for refugees and a link to the internet website of each county human assistance agency.(b)Each county human services agency shall post a single page on its internet website with a list of available resources for refugees that may include, but is not limited to, all of the following:(1)Public transportation, including, but not limited to, schedule information and free or discounted rate information.(2)Financial literacy information.(3)Resources for establishing credit.(4)Job orientation and training programs.(5)Mental health services.(6)Affordable housing and rental assistance programs.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
