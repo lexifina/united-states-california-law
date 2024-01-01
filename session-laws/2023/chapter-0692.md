@@ -1,0 +1,5 @@
+# An act to add Section 18560.1 to the Elections Code, relating to elections.
+
+(a)A person who votes or attempts to vote in an election held in this state and in an election held in another state on the same date shall be guilty of a misdemeanor.(b)This section does not prohibit a voter from voting in an election held in this state and in an election held in another state on the same date if one of the elections is an election in a landowner voting district or any other district for which an elector is not required to be a resident of the district.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution because the only costs that may be incurred by a local agency or school district will be incurred because this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.
