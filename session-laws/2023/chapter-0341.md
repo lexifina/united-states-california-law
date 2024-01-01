@@ -1,0 +1,5 @@
+# An act to amend Section 6401.7 of the Business and Professions Code, relating to professions and vocations.
+
+This chapter shall remain in effect only until January 1, 2030, and as of that date is repealed.
+
+No reimbursement is required by this act pursuant to Section 6 of Article XIIIB of the California Constitution for certain costs that may be incurred by a local agency or school district because, in that regard, this act creates a new crime or infraction, eliminates a crime or infraction, or changes the penalty for a crime or infraction, within the meaning of Section 17556 of the Government Code, or changes the definition of a crime within the meaning of Section 6 of Article XIIIB of the California Constitution.However, if the Commission on State Mandates determines that this act contains other costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
