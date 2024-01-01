@@ -1,0 +1,7 @@
+# An act to add Section 46300.3 to the Education Code, relating to education finance, and declaring the urgency thereof, to take effect immediately.
+
+An employee of the Mountain Valley Special Education Joint Powers Authority who possessed a valid certification document, registered as required by law, shall be deemed an employee of a school district in the County of Shasta or an employee of the Shasta County Office of Education who possessed a valid certification document, registered as required by law, for purposes of Section 46300.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique educational needs of the County of Shasta.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the California Constitution and shall go into immediate effect. The facts constituting the necessity are:Because pupils receiving special education from the Mountain Valley Special Education Joint Powers Authority do not currently generate average daily attendance for either the authority or its member school districts, it is necessary for this act to take effect immediately to ensure that education finance calculations based on average daily attendance account for the attendance of those pupils as soon as possible.
