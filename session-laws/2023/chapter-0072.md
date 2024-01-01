@@ -1,0 +1,5 @@
+# An act to amend Section 13104 of, and to add Section 6901.5 to, the Elections Code, relating to elections.
+
+On or before the 75th day before an election when electors for the President and Vice President of the United States will be chosen, each political party qualified to participate in the election shall notify the Secretary of State of the names of that party’s nominees for the offices of President and Vice President of the United States. If a qualified political party has not held its national convention by the 75th day before the election, the party shall notify the Secretary of State of the names of the party’s apparent nominees for the offices of President and Vice President of the United States.
+
+(a)If a candidate changes their name within one year of any election, the new name shall not appear upon the ballot unless the change was made by either of the following:(1)Marriage.(2)Decree of any court of competent jurisdiction.(b)This section does not apply to candidates for the offices of President and Vice President of the United States.
