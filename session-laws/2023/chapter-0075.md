@@ -1,0 +1,3 @@
+# An act to add Section 801.1 to the Evidence Code, relating to evidence.
+
+(a)Where the party bearing the burden of proof proffers expert testimony regarding medical causation and where that party’s expert is required as a condition of testifying to opine that causation exists to a reasonable medical probability, the party not bearing the burden of proof may offer a contrary expert only if its expert is able to opine that the proffered alternative cause or causes each exists to a reasonable medical probability, except as provided in subdivision (b).(b)Subdivision (a) does not preclude a witness testifying as an expert from testifying that a matter cannot meet a reasonable degree of probability in the applicable field, and providing the basis for that opinion.
