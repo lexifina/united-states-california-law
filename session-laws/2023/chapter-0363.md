@@ -1,0 +1,3 @@
+# An act to add Section 1285 to the Evidence Code, relating to hearsay.
+
+Within an official written report or record of a law enforcement officer regarding a sexual offense that resulted in a person’s conviction, the following statements are not made inadmissible by the hearsay rule at the civil hearing described in Section 6602 of the Welfare and Institutions Code when offered to prove the truth of the matter stated:(a)A statement from a victim of the sexual offense.(b)A statement from an eyewitness to the sexual offense.(c)A statement from a sexual assault medical examiner who examined a victim of the sexual offense.
