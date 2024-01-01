@@ -1,0 +1,5 @@
+# An act to add Section 14072.4 to the Government Code, relating to transportation.
+
+As part of the business plan required by subdivision (b) of Section 14070.4 that is due by April 1, 2024, and each year thereafter, the LOSSAN Rail Corridor Agency shall do all of the following:(a)Include a description of the effects of climate change, including sea level rise and weather-related events, on the corridor, including how to adapt to its impacts.(b)Identify projects planned, as part of the capital improvement programs, to increase climate resiliency on the corridor.(c)Discuss possible funding options for the projects identified pursuant to subdivision (b), including, but not limited to, federal and state funding.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
