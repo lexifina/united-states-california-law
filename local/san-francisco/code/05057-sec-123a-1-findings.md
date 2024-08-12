@@ -1,0 +1,26 @@
+# SEC. 123A.1. FINDINGS.
+
+(a) San Francisco’s staggering loss of life due to accidental drug overdoses is a public health calamity unseen in our City since the height of the AIDS crisis, with 2023’s death toll of 811 total overdoses marking, as of then, the deadliest year attributable to illicit drug use in San Francisco history.
+
+(b) As part of its response to this multi-dimensional crisis, San Francisco must find new and innovative ways both to support and enlist the support of its large, diverse, and vibrant recovery community, which has an essential and largely under-leveraged role to play in this crisis, to not merely save more lives but change them for the better.
+
+(c) Although frequently overlooked in the local, state, and national contexts of a new and unprecedented fentanyl-driven drug crisis, alcohol-related afflictions among adults and adolescents remain a leading preventable cause of death nationwide, as well as in San Francisco, lagging only slightly behind tobacco and illegal drugs.
+
+(d) Mutual-help recovery programs, including many modeled on the 12-Step approach pioneered by Alcoholics Anonymous (AA), are the most numerically successful interventions ever devised for recovery from alcoholism and addictions. For example, AA’s global reach was estimated as of 2023 to include some two million members, in more than 118,000 groups, spanning 180 nations. As of 2023, Narcotics Anonymous (NA) boasted more than 70,000 weekly meetings in 144 countries. A multitude of 12-step recovery traditions meet weekly in groups convened throughout San Francisco.
+
+(e) Peer-reviewed research has found Twelve-Step Facilitation (TSF) to be more effective than many other treatments for increasing abstinence from alcohol and addictive substances and reducing intensity of use, with high-quality evidence suggesting that the approach also realizes substantial healthcare cost-savings among those with substance use disorders.
+
+(f) Recent years have also witnessed significant growth in non-12-step, peer-run recovery groups, such as LifeRing Secular Recovery, which has included weekly meetings in San Francisco City Hall; Recovery Dharma, which is based on traditional Buddhist teachings and encourages meditation practices; and SMART Recovery (an acronym for “Self Management and Recovery Training”), which is an evidenced-informed recovery method grounded in Rational Emotive Behavioral Therapy (REBT) and Cognitive Behavioral Therapy (CBT) to support individuals with substance dependencies or problem behaviors.
+(g) San Francisco boasts an enormously vibrant and supportive recovery community, with more than 560 weekly AA meetings within the city limits alone, and dozens more meetings, including in-person, online, and hybrid meetings, that span Narcotics Anonymous, Crystal Meth Anonymous, and other 12-step and non-12-step recovery traditions, with many people in recovery benefiting from more than one program. The strength of San Francisco’s recovery community can additionally be found in its longtime support of non-profit facilities open to a multitude of abstinence-based recovery traditions, which include the Dry Dock on Greenwich Street at Fillmore Street in the Cow Hollow neighborhood, and the Castro Country Club on 18th Street at Castro Street.
+
+(h) Abstinence-based recovery from substance- and alcohol-use disorders holds enduring promise exhibited by few other chronic health conditions, according to one meta-analysis of decades of studies, which notes that for individuals who maintain abstinence from addictive substances for four to five years, their “risk of relapse drops below 15 percent, the level of risk that people in the general population have of developing a substance use disorder in their lifetime.” See U.S. Department of Health and Human Services, Office of the Surgeon General, “Facing Addiction in America: The Surgeon General’s Report on Alcohol, Drugs, and Health,” Washington, DC: HHS, November 2016.
+
+(i) Written materials and books are a foundational element in most mutual-help recovery traditions, and there is a compelling societal interest in lowering barriers to access to these resources, both in terms of cost and language access. Animated by this societal interest and the imperative of an unprecedented public health crisis, the Read to Recovery program is a groundbreaking step making San Francisco the first major U.S. city to offer free-to-keep universal access to written materials for programs serving those who seek to recover or maintain recovery from substance-use disorders, alcohol-use disorders, non-substance-related addictive disorders, and their related co-dependencies.
+
+(j) In the General Election of November 8, 2022, more than 82% of San Francisco voters supported Proposition F, which renewed for another 25 years (through June 2048) the Library Preservation Fund, and specifically added authorization for the fund to be used to “acquire books and other materials and equipment.”
+
+(k) Since the soft-launch of a pilot program in April 2023 through February 2024, Read to Recovery has shown great success in a limited rollout, distributing more than 3,000 books in support of San Francisco residents’ recovery journeys.
+
+> (Added by Ord. 168-24, File No. 240332, App. 7/12/2024, Eff. 8/12/2024)
+
+---
