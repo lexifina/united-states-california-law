@@ -12,7 +12,7 @@ All people are by nature free and independent and have inalienable rights. Among
 
 The state shall not deny or interfere with an individual’s reproductive freedom in their most intimate decisions, which includes their fundamental right to choose to have an abortion and their fundamental right to choose or refuse contraceptives. This section is intended to further the constitutional right to privacy guaranteed by Section 1, and the constitutional right to not be denied equal protection guaranteed by Section 7. Nothing herein narrows or limits the right to privacy or equal protection.
 
-*(Sec. 1.1 added Nov. 8, 2022, by Prop. 1. Res.Ch. 97, 2022.   Effective on the fifth day after the Secretary of State files the final Statement of Vote.)*
+*(Sec. 1.1 added Nov. 8, 2022, by Prop. 1. Res.Ch. 97, 2022.   Effective December 21, 2022.)*
 
 ## SEC. 2.
 
@@ -86,7 +86,19 @@ In amending this subdivision, the Legislature and people of the State of Califor
 
 Only marriage between a man and a woman is valid or recognized in California.
 
-*(Sec. 7.5 added Nov. 4, 2008, by Prop. 8. Initiative measure.   Note: Ruled unconstitutional per Perry v. Schwarzenegger (N.D.Cal. 2010) 704 F.Supp.2d 921.)*
+*(Sec. 7.5 added Nov. 4, 2008, by Prop. 8. Initiative measure.   Superseded by amendment in Prop. 3 of Nov. 5, 2024, general election.   Note: Ruled unconstitutional per Perry v. Schwarzenegger (N.D.Cal. 2010) 704 F.Supp.2d 921.)*
+
+## SEC. 7.5.
+
+(a)The right to marry is a fundamental right.
+
+(b)This section is in furtherance of both of the following:
+
+(1)The inalienable rights to enjoy life and liberty and to pursue and obtain safety, happiness, and privacy guaranteed by Section 1.
+
+(2)The rights to due process and equal protection guaranteed by Section 7.
+
+*(Sec. 7.5 repealed and added Nov. 5, 2024, by Prop. 3. Res.Ch. 125, 2023.   Effective on 5th day after final Statement of Vote is filed by Secretary of State.)*
 
 ## SEC. 8.
 
