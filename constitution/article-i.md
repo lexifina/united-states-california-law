@@ -84,12 +84,6 @@ In amending this subdivision, the Legislature and people of the State of Califor
 
 ## SEC. 7.5.
 
-Only marriage between a man and a woman is valid or recognized in California.
-
-*(Sec. 7.5 added Nov. 4, 2008, by Prop. 8. Initiative measure.   Superseded by amendment in Prop. 3 of Nov. 5, 2024, general election.   Note: Ruled unconstitutional per Perry v. Schwarzenegger (N.D.Cal. 2010) 704 F.Supp.2d 921.)*
-
-## SEC. 7.5.
-
 (a)The right to marry is a fundamental right.
 
 (b)This section is in furtherance of both of the following:
@@ -98,7 +92,7 @@ Only marriage between a man and a woman is valid or recognized in California.
 
 (2)The rights to due process and equal protection guaranteed by Section 7.
 
-*(Sec. 7.5 repealed and added Nov. 5, 2024, by Prop. 3. Res.Ch. 125, 2023.   Effective on 5th day after final Statement of Vote is filed by Secretary of State.)*
+*(Sec. 7.5 repealed and added Nov. 5, 2024, by Prop. 3. Res.Ch. 125, 2023.   Effective December 18, 2024.   Approved in Proposition 3 at the November 5, 2024, election.)*
 
 ## SEC. 8.
 
