@@ -1,0 +1,11 @@
+# SEC. 93A.3. USE OF CITY FUNDS.
+
+(a) The City shall identify and allocate funding that supports access to abortions and emergency contraception in San Francisco. The City shall allocate revenues from the Reproductive Rights Fund in Section 10.100-265 of the Administrative Code for these purposes, and may supplement monies in the Fund with additional City funds, subject to the budgetary and fiscal provisions set forth in the Charter.
+
+(b) Commencing January 1, 2025, City departments shall prohibit City-funded pregnancy services centers that offer abortions from requiring abortion providers to possess or obtain additional medical qualifications beyond those required by state and federal law, in order to provide abortions. The Director of Public Health may grant exceptions to this prohibition if the additional qualifications will further the patient receiving adequate care.
+
+(c) California Penal Code Section 13778.2(b) restricts City officers and employees from cooperating with or providing information to any individual or agency or department from another state or to a federal law enforcement agency regarding an abortion that is lawful under California law and performed in California. City officers and employees also may not cooperate with or provide information to any individual or agency or department from another state’s law enforcement agency or a federal law enforcement agency, regarding any of the following, to the extent they do not fall under 13778.2(b) as it may be amended from time to time: (1) a person’s possession or use of contraception; (2) a person’s use of in vitro fertilization; (3) a person’s pregnancy status; and (4) a person’s choice to get an abortion. This subsection (c) does not prohibit the use of City resources to investigate criminal activity in San Francisco that may involve the performance of an abortion, or any of the numbered items in the preceding sentence, provided that information relating to a specific individual is not shared for the purpose of enforcing another state’s abortion law or a federal abortion law. This subsection (c) also shall not be construed to obstruct the constitutional and statutory powers and duties of the District Attorney, the Sheriff, the Chief Adult Probation Officer, or the Chief Juvenile Probation Officer.
+
+(Added by Proposition O, 11/5/2024, Eff. 12/20/2024)
+
+---
