@@ -1,0 +1,3 @@
+# An act to add Section 48901.8 to the Education Code, relating to pupils.
+
+(a)(1)The governing board of a school district, a county board of education, or the governing body of a charter school may adopt a policy to limit or prohibit the use by its pupils of social media while the pupils are at a schoolsite or while the pupils are under the supervision and control of an employee or employees of that school district, county office of education, or charter school.(2)This section does not authorize monitoring, collecting, or otherwise accessing any information related to a pupil’s online activities.(b)For purposes of this section, “social media” means a “social media platform” as that term is defined in Section 22675 of the Business and Professions Code.
