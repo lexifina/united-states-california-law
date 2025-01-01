@@ -1,0 +1,7 @@
+# An act to add Section 20508.3 to the Government Code, relating to public employees’ retirement, and declaring the urgency thereof, to take effect immediately.
+
+A successor agency, pursuant to Section 20508, for the El Dorado County Fire Protection District and the Diamond Springs-El Dorado Fire Protection District may provide employees the defined benefit plan or formula that those employees received from their respective employer prior to the annexation.
+
+The Legislature finds and declares that a special statute is necessary and that a general statute cannot be made applicable within the meaning of Section 16 of Article IV of the California Constitution because of the unique need to consolidate fire protection districts in the County of El Dorado to remove redundancies while continuing fire and emergency response services.
+
+This act is an urgency statute necessary for the immediate preservation of the public peace, health, or safety within the meaning of Article IV of the California Constitution and shall go into immediate effect. The facts constituting the necessity are:In order to facilitate the consolidation of the El Dorado County Fire Protection District and the Diamond Springs-El Dorado Fire Protection District, which will lead to enhanced public safety and protection through efficient fire services, and to protect the benefits of those individuals risking their lives as firefighters, as soon as possible, it is necessary that this act take effect immediately.
