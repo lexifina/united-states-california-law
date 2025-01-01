@@ -1,0 +1,7 @@
+# An act to add Section 17131.14 to the Revenue and Taxation Code, relating to taxation, to take effect immediately, tax levy.
+
+Gross income does not include any payment received from the California Victim Compensation Board pursuant to Sections 13955 and 13970 of the Government Code.
+
+The Legislature finds and declares the following with respect to the exclusion from gross income allowed by Section 17131.14 of the Revenue and Taxation Code, as added by Section 1 of this act:(a)This act is necessary for the purpose of preventing further hardship to victims of crime who receive payments from the California Victim Compensation Board. (b)The Internal Revenue Service issued Revenue Ruling 74-74, 1974-1 C.B. 18, concluding that payments from the Crime Victims Compensation Board of the State of New York to crime victims are not included in gross income, as defined in Section 61 of the Internal Revenue Code, of the recipients for federal income tax purposes because they are disbursed from a general welfare fund in the interest of the general public.(c)As California conforms to the definition of gross income under Section 61 of the Internal Revenue Code, it is the intent of the Legislature to codify that payments from the California Victim Compensation Board are excluded from gross income for state income tax purposes.
+
+This act provides for a tax levy within the meaning of Article IV of the California Constitution and shall go into immediate effect.
