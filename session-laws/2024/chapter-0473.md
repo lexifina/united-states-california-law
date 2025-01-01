@@ -1,0 +1,3 @@
+# An act to add Section 14670.05 to the Government Code, relating to state property.
+
+(a)Notwithstanding Section 14670, the Director of General Services, with the consent of the State Department of State Hospitals, may lease to a nonprofit corporation or local government, for a period not to exceed 65 years, 7 buildings located at Metropolitan State Hospital in the City of Norwalk.(b)The lease shall be entered into for the purposes of providing care, resources, and housing to persons with behavioral health needs or behavioral health disorders, or both, upon the terms and conditions deemed by the director to be in the best interest of the state.
