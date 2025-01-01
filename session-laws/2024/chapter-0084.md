@@ -1,0 +1,3 @@
+# An act to add Section 22599.3 to the Business and Professions Code, relating to business.
+
+(a)Unless exempt pursuant to subdivision (b), a food delivery platform shall provide all of the following information to a customer on its online-enabled application or platform at the time the customer is notified their purchase is out for delivery:(1)The driver’s first name.(2)A picture of the driver.(b)This section shall not apply to an order if either of the following apply:(1)The food facility uses its own delivery driver for delivery of the order.(2)The food facility receives the order through the food facility’s internet website or a third party that is not the food delivery platform.(c)This section shall take effect on March 1, 2025.
