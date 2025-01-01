@@ -1,0 +1,3 @@
+# An act to add Section 10372.3 to the Welfare and Institutions Code, relating to public social services.
+
+Nothing shall prohibit an administrator of an alternative payment program or agency administering CalWORKs Stage One or Stage Two programs, serving children 0 to 12 years of age, inclusive, from utilizing funds for administrative and support services to provide families at risk of homelessness or escaping domestic abuse a referral pathway to secure stable childcare placement. These services may be provided to the extent possible, in coordination with, and not supplanting, services provided by county human services agencies, and may be provided in partnership with homeless service agencies, domestic violence agencies, or other supportive housing.
