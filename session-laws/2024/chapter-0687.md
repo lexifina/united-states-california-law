@@ -1,0 +1,5 @@
+# An act to add Section 8301.5 to the Education Code, and to add Section 10383.5 to the Welfare and Institutions Code, relating to teaching credentials.
+
+Notwithstanding Section 8301 of this code or Section 80111 of Title 5 of the California Code of Regulations, on or before April 30, 2025, the Commission on Teacher Credentialing shall, by rule or regulation, authorize a holder of a Child Development Associate Teacher Permit to renew their permit without a limitation on the number of renewals if the permitholder completes specified hours of professional growth activities, as determined by the commission.
+
+Notwithstanding Section 10383 of this code or Section 80111 of Title 5 of the California Code of Regulations, on or before April 30, 2025, the Commission on Teacher Credentialing shall, by rule or regulation, authorize a holder of a Child Development Associate Teacher Permit to renew their permit without a limitation on the number of renewals if the permitholder completes specified hours of professional growth activities, as determined by the commission.
