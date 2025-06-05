@@ -1,0 +1,5 @@
+# SEC. 9-3603. RECEIPT, POSSESSION, AND TRANSPORTATION OF STRIPPED COMMERCIAL GRADE WIRE OR CABLE PROHIBITED WITHOUT A LICENSE.
+
+No person shall receive, possess, or transport scrap commercial grade copper or aluminum wire or cable which has had its sheathing stripped, burned off, or otherwise removed. This section does not apply to a junk dealer or recycler within the meaning of California Business and Professions Code section 21601, or to a person with a current and valid business license from the County of Fresno to operate as a junk dealer, secondhand dealer, itinerant dealer, used goods dealer, or flea market operator as set forth in Chapter 6.24 of the Fresno County Ordinance Code, or to the agents or employees of those entities. This section does not apply to any licensed general contractor, subcontractor, or business engaged in the construction, repair, or demolition of buildings, to commercial agricultural businesses, or to the agents or employees of those entities.
+
+(Added Ord. 2025-010, § 1, eff. 6-5-25).
