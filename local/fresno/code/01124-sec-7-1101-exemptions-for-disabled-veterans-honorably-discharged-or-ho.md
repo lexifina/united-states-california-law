@@ -1,0 +1,13 @@
+# SEC. 7-1101. EXEMPTIONS FOR DISABLED VETERANS, HONORABLY DISCHARGED OR HONORABLY RELIEVED VETERANS.
+
+(a) Any honorably discharged or released soldier, sailor, marine, airmen or guardian of the United States or of the American Merchant Marine or of the Military Sea Transport Service, who served or shall serve in any war in which the United States has been or may be engaged; who is physically unable to obtain a livelihood by manual labor, and who is a qualified voter of this state, upon producing discharge documents and proof of disability, and is a qualified voter of this state, may distribute circulars and hawk, peddle, and vend any goods, wares or merchandise owned by said person, within the City of Fresno, except spirituous, malt, vinous or other intoxicating liquor, without payment of any license tax or fee whatsoever, and the Department of Finance shall issue to such soldier, sailor or marine of the United States or of the American Merchant Marine or of the Military Sea Transport Service, without cost, a license therefor for a period of thirty days with renewal privileges.
+
+(b) A person who is honorably discharged or honorably relieved from the Armed Forces of the United States, and is a resident of the State of California, may distribute circulars, and hawk, peddle and vend any goods, wares, or merchandise owned by that person, except spirituous, malt, or vinous, or other intoxicating liquor, without payment of any business license fee, the City shall issue to that person, without cost, a license.
+
+(c) A person who is honorably discharged or honorably relieved from the Armed Forces of the United States and is a resident of the State of California shall not be required to pay any business license fee for a business selling or providing service if the veteran is the sole proprietor of the business.
+
+(d) A person who is honorably discharged or honorably relieved from the Armed Forces of the United States and is a resident of the State of California may have any business license fee or tax waived for the operation of a new business for the first one year of operation, and such waiver shall not be an amount exceeding one thousand dollars ($1000.00), if the veteran is the sole proprietor of the business; except for those businesses that sell alcohol, cannabis, or tobacco products shall be ineligible to receive any license tax fee waiver. This waiver shall be limited to a one time use per veteran for the duration of the veteran's lifetime.
+
+(Orig. Ord. 4603; Am. Ord. 2025-021, § 1, eff. 7-18-25).
+
+**Editor’s note**—Ord. 2025-021, § 1, effective July 18, 2025, amended the title of § 7-1101 to read as herein set out. The former § 7-1101 title pertained to disabled veterans.
