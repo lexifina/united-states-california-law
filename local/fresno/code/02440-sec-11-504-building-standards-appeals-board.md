@@ -1,0 +1,10 @@
+# SEC. 11-504. BUILDING STANDARDS APPEALS BOARD.
+
+(a) General. In order to hear and decide appeals of orders, decisions or determinations made by the Building Official and/or Code Enforcement relative to the application and interpretations of the Housing Regulations (Chapter 11, Article 3) or the Dangerous Building Ordinance (Chapter 11, Article 4), there shall be and is hereby created a Building Standards Appeals Board consisting of members who are qualified by experience and training to pass upon matters pertaining to building construction and who are not employees of the jurisdiction. The Building Official shall be an ex officio member and shall act as secretary to said Board but shall have no vote upon any matter before the Board. The Building Standards Appeals Board shall be appointed by the Mayor and ratified by the governing body and shall hold office in four-year terms. Appeals to the Board shall be processed in accordance with Chapter 1, Article 4 of this Code and any Bylaws adopted by the Building Standards Appeals Board. If appointments to the Building Standards Appeals Board have not been made or the Building Standards Appeals Board is deemed to be inactive, all appeals of orders, decisions, or determinations made by the Building Official relative to the application and interpretations of the Housing Regulations (Chapter 11, Article 3) or the Dangerous Building Ordinance (Chapter 11, Article 4) shall by heard by the Hearing Officer pursuant to Chapter 1, Article 4.
+MUNICIPAL CODE CITY OF FRESNO
+
+(b) **Limitations of Authority.** The Building Standards Appeals Board shall have no authority relative to interpretations of the administrative provisions of this article nor shall the Building Standards Appeals Board be empowered to waive requirements of any provisions of the Fresno Municipal Code.
+
+(Added Ord. 97-71, § 1, 1-4-98; Ord. No. 2014-27, § 1, eff. 7-19-14; Am. Ord. 2025-020, § 1, eff. 7-18-25).
+
+*Editor’s note—*Ord. 2025-020, § 1, effective July 18, 2025, amended the title of § 11-504 to read as herein set out. The former § 11-504 title pertained to Building Commission.
