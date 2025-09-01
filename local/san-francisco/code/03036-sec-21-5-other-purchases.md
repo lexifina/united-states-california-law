@@ -1,0 +1,21 @@
+# SEC. 21.5. OTHER PURCHASES.
+
+Notwithstanding any other provision of this Code, procurement of the following shall be made in accordance with the Purchaser's regulations:
+
+(a) Commodities or services where the total amount of the purchase does not exceed the Minimum Competitive Amount or the Delegated Purchasing Amount. It shall constitute official misconduct to divide any proposed procurement in excess of the Minimum Competitive Amount or the Delegated Purchasing Amount into two or more units for the purpose of evading this Code’s competitive solicitation requirements.
+
+(b) Commodities or services available only from a sole source.
+
+(c) Perishable foods.
+
+(d) Proprietary articles.
+
+(e) Contracts involving a pilot project with a term not to exceed two years; provided, however, that any further procurement beyond the pilot project phase shall be subject to all applicable competitive procurement requirements.
+
+(f) Contracts set aside for competitive award to Micro-LBEs in accordance with Chapter 14B.7(K) of the Administrative Code.
+
+(g) Commodities or Services purchased with federal grant funds when an informal solicitation is consistent with Federal contracting requirements. Federal grant funds include federal monies awarded to the City through the state or other governmental entities. This subsection does not cover Commodities or Services identified by the grant as an administrative or management cost or expense.
+
+(Added by Ord. 156-99, File No. 990743, App. 6/2/99; Ord. 296-04, File No. 041450, App. 12/24/2004; Ord. 17-10, File No. 091162, App. 2/10/2010; Ord. 35-10, File No. 091231, App. 2/18/2010; Ord. 9-11, File No. 101007, App. 1/7/2011; Ord. 123-25, File No. 250508, App. 8/1/2025, Eff. 9/1/2025)
+
+---
