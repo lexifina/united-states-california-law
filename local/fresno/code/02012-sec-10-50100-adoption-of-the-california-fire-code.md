@@ -1,0 +1,5 @@
+# SEC. 10-50100. ADOPTION OF THE CALIFORNIA FIRE CODE.
+
+100. Adoption of the California Fire Code. The 2025 California Fire Code, as promulgated by the California Building Standards Commission, which incorporates the adoption of the 2024 edition of the International Fire Code as amended with necessary California amendments, and the 2024 International Fire Code, including Appendix Chapters E and F, are hereby adopted and amended by the City of Fresno for the purpose of prescribing regulations governing conditions hazardous to life and property, protection from fire, hazardous materials, or explosions, except such portions as fully as if set out at length herein. The Council does hereby find it is reasonably necessary to make certain changes and modifications to the requirements contained in the rules and regulations adopted pursuant to Sections 17922 et seq., and 18935 et seq., of the California Health and Safety Code; such change or modifications are herein more particularly set forth.
+
+(Added Ord. 2025-039, § 3, eff. 10-31-25).
