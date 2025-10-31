@@ -1,0 +1,5 @@
+# SEC. 10-50505.1. PREMISES IDENTIFICATION.
+
+505.1 Address identification. New and existing buildings shall be provided with approved address identification. The address identification shall be legible and placed in a position that is visible from the street or road fronting the property. Address identification characters shall contrast with their background. Address numbers shall be Arabic numbers or alphabetical letters. Numbers shall not be spelled out. Each character shall be not less than 4 inches (102 mm) high with a minimum stroke width of 1/2 inch (12.7 mm) unless larger characters are specified by Planning and Development Policy 02-111 and/or Policy G-002. Where required by the fire code official, address identification shall be provided in additional approved locations to facilitate emergency response. The requirements of Fresno Municipal Code Section 12-1300 et seq. shall be followed. Where access is by means of a private road and the building cannot be viewed from the public way, a monument, pole or other sign or means shall be used to identify the structure. Address identification shall be maintained.
+
+(Added Ord. 2025-039, § 3, eff. 10-31-25).
