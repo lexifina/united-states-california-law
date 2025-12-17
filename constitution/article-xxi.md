@@ -65,3 +65,17 @@ In the year following the year in which the national census is taken under the d
 (3)The California Supreme Court shall give priority to ruling on a petition for a writ of mandate or a writ of prohibition filed pursuant to paragraph (2). If the court determines that a final certified map violates this Constitution, the United States Constitution, or any federal or state statute, the court shall fashion the relief that it deems appropriate, including, but not limited to, the relief set forth in subdivision (j) of Section 2.
 
 *(Sec. 3 amended Nov. 2, 2010, by Prop. 20. Initiative measure.)*
+
+## SEC. 4.
+
+(a)It is the policy of the State of California to support the use of fair, independent, and nonpartisan redistricting commissions nationwide. The people of the State of California call on the Congress of the United States to pass federal legislation and propose an amendment of the United States Constitution to require the use of fair, independent, and nonpartisan redistricting commissions nationwide.
+
+(b)In response to the congressional redistricting in Texas in 2025, and notwithstanding any other provision of this Constitution or existing law, the single-member districts for Congress reflected in Assembly Bill 604 of the 2025–26 Regular Session pursuant to the requirements of Chapter 5 (commencing with Section 21400) of Division 21 of the Elections Code shall temporarily be used for every congressional election for a term of office commencing on or after the date this subdivision becomes operative and before the certification of new congressional boundary lines drawn by the Citizens Redistricting Commission pursuant to subdivision (d).
+
+(c)(1)The Attorney General has the sole legal standing to defend any action regarding a congressional district map adopted pursuant to subdivision (b).
+
+(2)The California Supreme Court has original and exclusive jurisdiction in all proceedings in which a congressional district map adopted pursuant to subdivision (b) is challenged.
+
+(d)The Citizens Redistricting Commission established pursuant to Section 1 shall continue to adjust the boundary lines of the congressional, State Senatorial, Assembly, and Board of Equalization districts in conformance with the standards and process set forth in Section 2 in 2031, and every 10 years thereafter as provided in Section 1.
+
+*(Sec. 4 added Nov. 5, 2025, by Prop. 50. Res.Ch. 156, 2025.   Effective December 17, 2025.)*
