@@ -1,0 +1,3 @@
+# An act to add and repeal Section 6046.2 of the Business and Professions Code, relating to attorneys.
+
+(a)On or before November 30, 2026, the Committee of Bar Examiners shall provide a report to the board of trustees, the Chief Justice of the California Supreme Court, and to the Assembly and Senate Committees on Judiciary pursuant to Section 9795 of the Government Code on whether adopting a uniform bar examination, including, but not limited to, the National Conference of Bar Examiners’ Uniform Bar Examination or any successor or replacement of that exam, would be more efficient to administer and lower the cost of administration for the State Bar and examinees.(b)This section is repealed on January 1, 2030, pursuant to Section 10231.5 of the Government Code.
