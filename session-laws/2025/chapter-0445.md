@@ -1,0 +1,7 @@
+# An act to add Chapter 15 (commencing with Section 9860) to Division 8.5 of the Welfare and Institutions Code, relating to aging.
+
+For purposes of this chapter, the following definitions apply:(a)“Emergency shelter” means a facility established to provide temporary refuge and essential services to individuals displaced by emergencies or disasters.(b)“State Emergency Plan” has the same meaning as set forth in Section 8560 of the Government Code.
+
+As part of disaster planning and response, a representative of the county welfare director, in coordination with the lead local agency designated with sheltering support duties under the State Emergency Plan Emergency Support Functions, shall initiate a memorandum of understanding with an area agency on aging (AAA), an independent living center (ILC), or an Aging and Disability Resource Connection (ADRC) program to allow access by the AAA, the ILC, or the ADRC program to an emergency shelter established for evacuation purposes during an active event, in order to ensure that older adults and persons with disabilities receive continuous services and necessary support.
+
+If the Commission on State Mandates determines that this act contains costs mandated by the state, reimbursement to local agencies and school districts for those costs shall be made pursuant to Part 7 (commencing with Section 17500) of Division 4 of Title 2 of the Government Code.
