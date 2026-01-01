@@ -1,0 +1,7 @@
+# SEC. 124.4. REPORTING.
+
+The Director of Real Estate shall track the number of Covered Facilities that are Approved after the Operative Date of the ordinance in Board File No. 250487. Within six months of the Operative Date, and every six months thereafter, the Director of Real Estate, in consultation with DPH and HSH, shall submit to the Board of Supervisors a report describing all Covered Facilities that have been Approved by the City in the prior six month period, along with a proposed resolution to accept the report. For each Approved Covered Facility, the report shall indicate: 1) the address of the facility; 2) the Neighborhood in which the facility was located, and the percentage of Citywide beds in the Neighborhood as of the date of Approval; 3) the type of facility; 4) the date of Approval; 5) whether the facility required a waiver by the Board of Supervisors under Section 124.2(d); 6) the Neighborhoods where the siting of a facility was considered but not Approved, and the reasons therefor; and 7) for each Homeless Shelter Approved in a Neighborhood that already included a Homeless Shelter, a description of the steps taken to identify and develop an appropriate site in a Neighborhood with no Homeless Shelters. In the committee of the Board of Supervisors where the report is heard, HSH and DPH shall present on progress made, any barriers to implementation, and recommended solutions.
+
+- (Added by Ord. 172-25, File No. 250487, App. 9/5/2025, Eff. 10/6/2025, Oper. 1/1/2026)
+
+---
