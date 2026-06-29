@@ -1,0 +1,7 @@
+# SEC. 5.34-1. ESTABLISHMENT OF OVERSIGHT AND ADVISORY BODY.
+
+Charter Section 16.128-11 establishes the Dignity Fund Oversight and Advisory Council (the “Council”) to monitor and participate in the administration of the Dignity Fund (the “Fund”) as provided in Charter Section 16.128-1 *et seq.*, and to take steps to ensure that the Fund is administered in a manner accountable to the community. Where the Charter refers to the Dignity Fund Oversight and Advisory Committee, such references shall be understood to refer to the Council. Section 16.128-11 provides, among other things, for the Council’s composition, Council members’ respective appointing authorities, timing of initial appointments, the minimum number of meetings the Council must hold each year, and the Council’s creation of a Service Provider Working Group. Sections 16.128-6, 16.128-7, 16.128-8, and 16.128-11 establish the Council’s duties and responsibilities. Section 16.128-11 also authorizes the Board of Supervisors to provide by ordinance further details regarding the membership, structure, functions, appointment criteria, terms, and administrative and clerical support of the Council. This Article XXXIV is established under the authority of Section 16.128-11(d).
+
+> (Added by Ord. 46-17, File No. 161350, App. 2/24/2017, Eff. 3/26/2017, Retro. 1/1/2017; amended by Ord. 99-26, File No. 260217, App. 5/29/2026, Eff. 6/29/2026)
+
+---
