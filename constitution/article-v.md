@@ -62,6 +62,22 @@ The Lieutenant Governor shall have the same qualifications as the Governor. The 
 
 ## SEC. 10.
 
+(a)The Lieutenant Governor shall become Governor when a vacancy occurs in the office of Governor.
+
+(b)Notwithstanding subdivision (c) of Section 15 of Article II, if the Governor is removed from office by recall, the Lieutenant Governor shall become Governor for the remainder of the unexpired term. If the Governor is removed from office by recall before the close of the nomination period for the next statewide election during the first two years of the Governor’s term, a special election shall be called to replace the Governor and shall be consolidated with the statewide primary election and, if necessary, the subsequent statewide general election. If a candidate receives a majority of the votes in the special election that is consolidated with the statewide primary election, that candidate shall become Governor for the remainder of the unexpired term. If no candidate receives a majority of the votes, the top two vote-getters shall compete in a special election consolidated with the subsequent statewide general election, and the winner of that election shall become Governor for the remainder of the unexpired term.
+
+(c)The Lieutenant Governor shall act as Governor during the impeachment, absence from the State, or other temporary disability of the Governor or of a Governor-elect who fails to take office.
+
+(d)The Legislature shall provide an order of precedence after the Lieutenant Governor for succession to the office of Governor and for the temporary exercise of the Governor’s functions.
+
+(e)The Supreme Court has exclusive jurisdiction to determine all questions arising under this section.
+
+(f)Standing to raise questions of vacancy or temporary disability is vested exclusively in a body provided by statute.
+
+*(Sec. 15 amended Nov. 3, 2026, by Prop. 5. Res.Ch. 204, 2024.   Effective on the fifth day after the Secretary of State files the final Statement of Vote.   [Note: amended by Prop. 11, Nov. 5, 1974.])*
+
+## SEC. 10.
+
 The Lieutenant Governor shall become Governor when a vacancy occurs in the office of Governor.
 
 The Lieutenant Governor shall act as Governor during the impeachment, absence from the State, or other temporary disability of the Governor or of a Governor-elect who fails to take office.
@@ -72,7 +88,7 @@ The Supreme Court has exclusive jurisdiction to determine all questions arising 
 
 Standing to raise questions of vacancy or temporary disability is vested exclusively in a body provided by statute.
 
-*(Sec. 10 amended Nov. 5, 1974, by Prop. 11. Res.Ch. 96, 1974.)*
+*(Sec. 10 amended Nov. 5, 1974, by Prop. 11. Res.Ch. 96, 1974.   Superseded on fifth day after Secretary of State files the final Statement of Vote; see amendment by Prop. 5 of 2026.)*
 
 ## SEC. 11.
 
