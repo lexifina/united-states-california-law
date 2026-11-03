@@ -140,7 +140,17 @@ Recall is the power of the electors to remove an elective officer.
 
 (c)If the majority vote on the question is to recall, the officer is removed and, if there is a candidate, the candidate who receives a plurality is the successor. The officer may not be a candidate, nor shall there be any candidacy for an office filled pursuant to subdivision (d) of Section 16 of Article VI.
 
-*(Sec. 15 amended Nov. 8, 1994, by Prop. 183. Res.Ch. 59, 1994.)*
+*(Sec. 15 amended Nov. 8, 1994, by Prop. 183. Res.Ch. 59, 1994.   Superseded on fifth day after Secretary of State files the final Statement of Vote; see amendment by Prop. 5 of 2026.)*
+
+## SEC. 15.
+
+(a)An election to determine whether to recall an officer shall be called by the Governor and held not less than 60 days nor more than 80 days from the date of certification of sufficient signatures.
+
+(b)A recall election may be conducted within 180 days from the date of certification of sufficient signatures in order that the election may be consolidated with the next regularly scheduled election occurring wholly or partially within the same jurisdiction in which the recall election is held, if the number of voters eligible to vote at that next regularly scheduled election equal at least 50 percent of all the voters eligible to vote at the recall election.
+
+(c)If the majority vote on the question is to recall, the officer is removed and the office shall be vacant. The vacancy shall be filled in accordance with this Constitution and statute, provided that the officer who was the subject of the recall election shall not be appointed to fill the vacancy in that office.
+
+*(Sec. 15 amended Nov. 3, 2026, by Prop. 5. Res.Ch. 204, 2024.   Effective on the fifth day after the Secretary of State files the final Statement of Vote.   [Note: amended by Prop. 183, Nov. 8, 1994.])*
 
 ## SEC. 16.
 
@@ -152,7 +162,13 @@ The Legislature shall provide for circulation, filing, and certification of peti
 
 If recall of the Governor or Secretary of State is initiated, the recall duties of that office shall be performed by the Lieutenant Governor or Controller, respectively.
 
-*(Sec. 17 added June 8, 1976, by Prop. 14. Res.Ch. 5, 1976.)*
+*(Sec. 17 added June 8, 1976, by Prop. 14. Res.Ch. 5, 1976.   Superseded on fifth day after Secretary of State files the final Statement of Vote; see amendment by Prop. 5 of 2026.)*
+
+## SEC. 17.
+
+If recall of the Governor or Secretary of State is initiated, the recall duties of that office shall be performed by the Secretary of State or Controller, respectively. If recalls of the Governor and Secretary of State are initiated at the same time, the recall duties of both offices shall be performed by the Controller.
+
+*(Sec. 15 amended Nov. 3, 2026, by Prop. 5. Res.Ch. 204, 2024.   Effective on the fifth day after the Secretary of State files the final Statement of Vote.   [Note: added by Prop. 14, June 8, 1976.])*
 
 ## SEC. 18.
 
