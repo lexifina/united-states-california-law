@@ -1,0 +1,3 @@
+# 8.60.111 Throwing rubbish and refuse on public right-of-way or storm drain system prohibited.
+
+No person shall put, place, sweep, throw, brush or in any other manner deposit any refuse, litter, vegetation, or any other waste in or on any public right-of-way or any portion of the storm drain system, including, but not limited to, streets, gutters, sidewalks, parkways and alleys. This Section shall not be construed to prohibit the placing of any required rubbish containers upon any side-walk, street or alley in compliance with the provisions of the sections governing the collection of waste or rubbish. (Ord. C-7601 § 18, 1999: Ord. C-7330 § 8, 1995)
