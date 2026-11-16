@@ -1,0 +1,4 @@
+# 3.52.689 Resolution—Call and redemption prior to maturity.
+
+The City Council may provide, in its resolution authorizing the issuance of Bond anticipation notes, that the notes shall be subject to call and redemption prior to maturity, at the option of the City Council, at the price or prices which are fixed in the resolution, but not to exceed a premium of six percent (6%) of the par value of the notes subject to redemption. The resolution shall fix the method of giving notice of redemption to the holders of the notes to be redeemed and the price or prices at which the note shall be subject to redemption. Any notes that are subject to call and
+redemption prior to maturity shall contain a recital to that effect on their face, and no note shall be subject to call or redemption prior to its fixed maturity date unless it contains that recital, unless otherwise consented to by the Owner of such note. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
