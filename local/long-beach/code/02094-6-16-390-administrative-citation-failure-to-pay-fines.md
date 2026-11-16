@@ -1,0 +1,5 @@
+# 6.16.390 Administrative citation—Failure to pay fines.
+
+A. The failure of the cited party to pay a civil fine or late penalty in a timely manner may result in the imposition of a special assessment and/or lien, and/or filing of an action with the small claims court for recovery of the fine and late penalty. The only issue to be adjudicated by the small claims court shall be whether or not the fines and possible late fees were paid. A cited party may only obtain judicial review of the validity of the citation by first requesting and participating in an administrative hearing before a Hearing Officer. In the small claims court action, the City may also recover its costs, according to proof.
+
+B. The City may also refuse to issue, extend or renew to any cited party who has unpaid delinquent fines, interest, penalties, liens or assessments, any City permit, license, entitlement or other City approval pertaining to the subject of the fine and administrative citation. (ORD-09-0022, § 5, 2009)
