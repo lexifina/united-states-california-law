@@ -1,0 +1,3 @@
+# 8.26.220 Review of plans.
+
+The Health Officer may review and approve or disapprove all plans and specifications pertaining to the design of ventilation systems for all places of employment or public occupancy, for the control of environmental health hazards and shall have the authority to require the submission of such plans and specifications. The employer shall submit all plans and specifications at the request of the Health Officer and shall not use, operate, or allow any person to work with any hazardous materials until the Health Officer has approved said installation. (Ord. C-5891 § 1 (part), 1982)
