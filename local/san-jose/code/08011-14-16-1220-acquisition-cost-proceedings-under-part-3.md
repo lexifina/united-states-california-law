@@ -1,0 +1,4 @@
+# 14.16.1220 Acquisition cost - Proceedings under Part 3.
+
+If said proceedings are had and taken pursuant to Part 3 of this chapter, then upon the entry of the interlocutory judgment, proceedings shall be had and taken pursuant to Section 14.16.1030 of this chapter, and particularly Sections 36 and 37 of the act therein referred to, excepting that said notice shall provide that the said cost is to be assessed by a single tax levy upon all of the taxable lands within the city or in said district rather than that bonds are to be issued therein, and that objections of persons interested shall be with reference thereto rather than concerning the issuance of said bonds, and that the order of said council shall provide that the cost thereof shall be assessed by a single tax levy upon all of the taxable lands within said city, or within said district.
+(Prior code § 2600.81.)
