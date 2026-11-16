@@ -1,0 +1,4 @@
+# 14.08.320 Work stoppage authorized.
+
+Whenever the City Engineer finds that any improvement or excavation is being constructed
+contrary to or in violation of this Code or if it comes to the attention of the City Engineer that any work under a permit is dangerous, unsafe or a menace to life, health or property, the City Engineer shall order the work to be immediately stopped or shall order the alteration of any dangerous or unsafe condition. Such order shall be in writing and shall specify the manner in which the work is dangerous, unsafe or a menace to life, health or property. After receipt of the order the permittee shall not continue with any improvement or excavation until the work has been made to comply with this Chapter and with the instructions given by the City Engineer. (ORD-19-0032 § 10, 2019; Ord. C-7933 § 1, 2004)
