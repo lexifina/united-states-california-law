@@ -1,0 +1,9 @@
+# 15.36.120 Low income gas discount.
+
+A. The payment of gas bills as outlined in this Section is subject to a low income gas discount for any person applying and qualifying for a low income gas discount. No person shall be entitled to any discount unless the person is (i) a service customer of the City’s gas utility, or (ii) an occupant of a mobile home who receives a gas bill from an operator of a mobile home park which is a customer of the City’s gas utility, and in either case an application is completed and approved by the City.
+
+B. The amount of the discount and the qualifications for eligibility shall be established and become effective by resolution of the City Council and made available at the office of the City Clerk, 333 West Ocean Boulevard; Commercial Services, 333 West Ocean Boulevard; and Long Beach Energy Administration Building, 2400 East Spring Street.
+
+C. Notwithstanding any of the provisions of this Section, however, if the City determines by any means that a new or nonqualified service user is receiving gas service through a meter or connection by virtue of a low income gas discount issued to a previous certified applicant for the same meter or connection, or an applicant is no longer eligible for the low income discount and has failed
+
+to advise the City, an investigation shall be conducted to ascertain whether or not the provisions of this Section and the resolution establishing the low income discount eligibility and qualifications have been complied with, and where appropriate, the City shall commence collecting the full amount for gas service delivered to the nonqualified service user and collect for all prior service for any period where the service user was not qualified to receive a low income gas discount. (ORD-12-0019, § 1, 2012; Ord. C-7792 § 1, 2002: Ord. C-6076 § 1, 1984; Ord. C-5713 § 1 (part), 1981: prior code § 7461(c))
