@@ -1,0 +1,3 @@
+# 10.32.070 Parking as designated by lines on surface of roadway—Required.
+
+Upon those streets, alleys and city parking facilities or parking lots, which have been marked or signed by the traffic authority for angular parking or upon any roadway or city parking facility or parking lot where the parking spaces have been designated by placing lines upon the surface of the roadway or city parking facility or city parking lot, it is unlawful for any person to stand or park any vehicle other than between the lines indicating the position in which the parking of a vehicle is authorized. (Ord. 4812 § 1, 2015; Ord. 2607 § 1, 1980; prior code § 11.04.420)
