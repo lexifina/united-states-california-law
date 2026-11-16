@@ -1,0 +1,3 @@
+# 8.24.030 Permit—Application.
+
+Every applicant for a fish cannery permit shall file with the Health Officer a written application therefor. The application shall state the name and address of the applicant and, if the applicant is not a permanent resident of the City, the name and address of the agent of the applicant residing in the City and having the management of the cannery. The application shall also contain a description of the property, by street and number, where it is proposed to conduct or operate, or cause to be conducted or operated, the fish cannery, and if the location thereof has no street number, then the description as will enable the same to be easily found. (Prior code § 5550.15)
