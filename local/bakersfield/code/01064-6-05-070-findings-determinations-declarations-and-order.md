@@ -1,0 +1,4 @@
+# 6.05.070 Findings, determinations, declarations and order.
+
+The findings, determinations, declarations and orders of the city manager or his or her designee shall be in writing based upon whether, by a preponderance of the evidence, the dog is proven potentially dangerous or vicious, or the owner of previously determined potentially dangerous or vicious dog is proven in violation of this chapter or
+orders issued pursuant thereto, or a dog is proven to pose a significant threat to public health, safety and welfare. Service of the findings, determination and any orders issued pursuant thereto shall be made upon the animal owner either personally or by first-class mail, return receipt requested. The findings, determination and orders of the city manager or his or her designee are final. (Ord. 3941 § 1, 1999)
