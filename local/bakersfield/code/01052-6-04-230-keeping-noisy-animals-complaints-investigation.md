@@ -1,0 +1,5 @@
+# 6.04.230 Keeping noisy animals—Complaints—Investigation.
+
+A. No person shall keep or maintain, or cause or permit to be kept or maintained, upon any premises in the city, or upon any public street, highway, sidewalk, alley, park, playground or other public place in the city, any animal, bird or fowl which by any sound or cry whatsoever unreasonably disturbs the peace and comfort of any neighborhood or interferes with the reasonable and comfortable enjoyment of life or property by any person. Every day during which any person continues to keep or maintain any such animal, bird or fowl shall be a separate violation of this chapter.
+
+B. It shall be the duty of the chief of police to receive and investigate or cause to be investigated all complaints regarding any animal, bird or fowl being kept or maintained in violation of the provisions of this section, and to enforce the provisions of this chapter. (Ord. 5146 § 1, 2023; Ord. 3940 § 1, 1999; Ord. 3256 § 3,1989, 1989; prior code § 9.08.240)
