@@ -1,0 +1,3 @@
+# 5.64.050 Permit—Renewal.
+
+Upon the expiration of any permit issued under the provisions of this Chapter to a pawnbroker or secondhand dealer, the holder thereof shall be entitled to a new permit for the ensuing year without making a new application and obtaining a new permit therefor upon the payment of the required permit fee; provided that at the time of tendering the required permit fee there are no permit revocation proceedings pending against the permittee; and provided further that a bond, as provided for in Section 5.64.040, has been furnished. (Ord. C-7423 § 24, 1996: Ord. C-6260 § 1 (part), 1986)
