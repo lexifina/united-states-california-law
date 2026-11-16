@@ -1,0 +1,5 @@
+# 12.08.130 Area 11—Water Department lands, airport central south.
+
+Area 11 is that portion of City described as follows:
+
+Beginning at the intersection of the southerly line of Spring Street with a line 400 feet easterly of and parallel to the centerline of Newport Avenue; thence southerly along said line 400 feet easterly of and parallel to the centerline of Newport Avenue to a point in the southeasterly line of that portion of the Rancho Los Cerritos, as per map recorded in Book 2, page 202, of patents, records of Los Angeles County deeded to the City by deed recorded in Book 4727, page 245, of deeds, records of Los Angeles County; thence southwesterly along said southeasterly line of that portion of said Rancho Los Cerritos to a point in a line 700 feet westerly of and parallel to the centerline of Newport Avenue; thence northerly along said parallel line to the southerly line of Spring Street; and thence easterly along said southerly line of Spring Street to the point of beginning. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 2 (part), 1980: prior code § 3300.6 (part))
