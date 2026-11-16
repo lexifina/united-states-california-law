@@ -1,0 +1,3 @@
+# 10.41.030 Designated streets.
+
+A special permit will be issued for operation or movement of an overweight vehicle only upon streets and highways designated by the City Council and the Board of Harbor Commissioners (for streets within the Harbor District) by resolution. The Board of Harbor Commissioners may impose special conditions regarding the use of streets and highways within the Harbor District by an overweight vehicle when designating a street and highway within the Harbor District pursuant to this Section or at any time thereafter the Board of Harbor Commissioners shall determine that special conditions are necessary to assure against undue damage to road foundations, surfaces, bridges or other structures. (Ord. C-7850 § 1, 2003)
