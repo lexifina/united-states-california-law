@@ -1,0 +1,6 @@
+# SEC. 3-249. REVIEW OF DISQUALIFICATION OF APPLICANT OR ELIGIBLE.
+
+Any applicant or eligible whose application for examination has been rejected or whose name has been removed from any list by the Director pursuant to Section 3-223 or Section 3-248 of this Code may file a written request with the Board for a review of the action of the Director. Such request for review shall be filed within seven calendar days after the date of mailing of notice of the Director's action, and shall contain a statement of the facts upon which
+the request is made. The Board shall notify the applicant or eligible of the time when it will review the action of the Director and shall afford the applicant or eligible an opportunity to appear and present his case. The decision of the Board shall be final. The Board shall act on any such request without unnecessary delay, but no examination shall be postponed because of the pendency of a decision on any such request. No appointment for which a removed eligible would have been entitled to certification shall be made until the time for filing such request for review has expired, or if such a request is timely filed, until the Board has rendered its decision thereon.
+
+(Added Ord. 6128, 1962).
