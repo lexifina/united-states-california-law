@@ -1,0 +1,5 @@
+# 15.44.190 Insurance and indemnity.
+
+At all times, each permittee shall defend, indemnify, and hold harmless the City, its officials, employees and agents from and against all claims, demands, damage, causes of action, proceedings, loss, liability, costs and expenses (including reasonable Attorney fees) of any kind (collectively in this Section, "claim") alleging injury to or death of persons or damage to property and that such injury, death or damage arises from or is attributable to or caused by any of the operations of permittee. Permittee shall notify the City of any claim within ten (10) days.
+
+Permittee shall procure and maintain, at its cost, during the term of the permit and any renewals thereof, insurance as prescribed in regulations issued by the City Manager pursuant to Section 2.84.040. The permit shall be automatically revoked upon failure to maintain the required coverage. (Ord. C 7934 § 20, 2004: Ord. C 7312 § 2, 1995: Ord. C 6451 § 3, 1987: Ord. C 6398 § 1 (part), 1987)
