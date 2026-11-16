@@ -1,0 +1,5 @@
+# 15.16.440 Excavation - Deposit to repair street damage.
+
+Any person intending to make excavations in public streets for the purpose of repairing or cleaning any lateral sewer drain shall make and maintain a general deposit with the city in the sum as set forth in the schedule of fees established by resolution of council, which said sum shall be used by the city to defray any expense incurred in repairing the damage, if any, to said public streets occasioned by said excavations. Provided, however, said deposit shall not be required in the case of a duly licensed master plumber of the city. In such case, his master plumber's bond now on file with the city shall suffice. No trench shall be opened in any public street for repairs to or cleaning of any sewer drain until written permission shall be had therefor from the department of public works. As soon as repairs or alterations have been made, notification in writing shall be given the department of public works and the person who has made the excavation must maintain proper barricades and lights and assume full responsibility for such excavation.
+
+(Prior code § 7333; Ord. 21294.)
