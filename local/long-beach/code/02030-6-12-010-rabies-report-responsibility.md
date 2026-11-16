@@ -1,0 +1,3 @@
+# 6.12.010 Rabies report responsibility.
+
+Whenever a person responsible for a dog or other animal observes or learns that such dog or animal shows symptoms of rabies, or acts in a manner which would lead to a reasonable suspicion that the dog or animal may have rabies, that person shall immediately notify the Health Officer, and it shall be the duty of the Health Officer, when called upon, to examine or have examined the dog or animal and to ascertain whether or not the dog or animal is afflicted with rabies, and no person responsible for such dog or animal shall fail, refuse or neglect to notify the Health Officer. (ORD-09-0022, § 4, 2009)
