@@ -1,0 +1,13 @@
+# 10.71.080 Limitations on City liability.
+
+To the fullest extent permitted by law, the City shall not assume any liability whatsoever with respect to having issued a shared micromobility operator permit or otherwise approving the operation of any shared micromobility device. As a condition to the issuance of any shared micromobility operator permit, the applicant shall be required to meet all of the following conditions:
+
+A. The applicant must execute an agreement, in a form approved by the City Attorney, agreeing to indemnify, defend (at applicant's sole cost and expense), and hold harmless the City, and its officers, officials, employees, representatives, and agents from any and all claims, losses, damages, injuries, liabilities or losses which arise out of, or which are in any way related to, the City's issuance of or decision to approve a shared micromobility operator permit, the process used by the City in making its decision, or the alleged violation of any Federal, State or local laws by the applicant or any of its officers, managers, employees or agents.
+
+B. Maintain insurance at coverage limits, and with conditions thereon determined necessary and appropriate from time to time, as determined by the Risk Manager and name the City of Long Beach as additional insured.
+
+C. The applicant's insurance policy shall be endorsed to state that coverage shall not be cancelled except after twenty (20) days' prior written notice by certified mail has been given to the City. If any insurance policy issued to a permittee is cancelled for any reason, the permit issued under this Chapter is automatically suspended. In order to reinstate the permit, the permittee shall provide a new certificate and policy of insurance to the City. Any contractors or others which applicant may use as part of their application and permit shall be required to maintain insurance in compliance with the provisions of this Section and to indemnify the City to the same extent as applicant.
+
+D. Reimburse the City for all costs and expenses, including, but not limited to, attorney fees and costs, which it may be required to pay as a result of any claim, lawsuit, or legal challenge related to the City's approval of or activities conducted pursuant to the applicant's shared micromobility operator permit. The City may, at its sole discretion, participate at its own expense in the defense of any such action, but such participation shall not relieve any of the obligations imposed hereunder.
+
+E. The applicant shall include the City in any waivers and disclaimers of liability provided to end-users' agreement, expressly designating the City as a third-party beneficiary of its provisions. (ORD-19-0013 § 1, 2019)
