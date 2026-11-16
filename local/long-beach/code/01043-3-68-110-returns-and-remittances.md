@@ -1,0 +1,3 @@
+# 3.68.110 Returns and remittances.
+
+Each service supplier shall, on or before the twentieth of each month, make a return to the City Treasurer-City Tax Collector on forms in the manner prescribed by the City Treasurer-City Tax Collector, stating the amount of taxes billed by the service supplier during the preceding month. At the time the return is filed, the full amount of the tax collected shall be remitted to the City Treasurer-City Tax Collector. The City Treasurer-City Tax Collector is authorized to properly determine if the tax imposed is being levied and collected in accordance with this Chapter. Returns and remittances are due immediately upon cessation of business for any reason. (Prior code § 2480.8)
