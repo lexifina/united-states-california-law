@@ -1,0 +1,3 @@
+# 3.52.588 Notice of passage of Resolution of Intention—Posting.
+
+After the adoption of the Resolution of Intention, the filing of the report and the setting of the time and place for hearing protests, the City Clerk or the Assessment Engineer shall cause notices of the passage of the Resolution of Intention to be posted. The notices shall be posted conspicuously on all the open streets contingent to the parcels of land within the proposed Assessment District, at not more than three hundred feet (300') apart on each street so posted, but no less than three (3) in all. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
