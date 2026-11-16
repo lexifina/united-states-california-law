@@ -1,0 +1,3 @@
+# 11.44.090 Meters - Time adjustment for money paid.
+
+Parking meters, when installed, shall be adjusted so that legal parking time is registered and accumulated upon such meter in units of three minutes upon and after the deposit of each United States one-cent coin, or in units of thirty minutes upon and after the deposit of each United States ten-cent coin, or in units of sixty minutes upon and after the deposit of twenty cents in United States coin; provided, however, that no parking meter shall be adjusted to show or register any period of parking time in excess of the maximum legal parking time limit designated by appropriate sign in the area or zone wherein any such parking meter is installed. (Prior code § 3319.5.)
