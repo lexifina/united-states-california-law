@@ -1,0 +1,9 @@
+# 8.76.110 Abatement by City—Notice.
+
+If the nuisance is not completely abated by the owner within the designated abatement period, the City Manager or such other City official as may be designated by him shall serve notice on the owner of the affected premises by certified mail at his last known address as it appears on the last equalized assessment roll a notice of intent to abate nuisance which shall be substantially in the following form:
+
+NOTICE OF INTENT TO ABATE NUISANCE
+
+NOTICE IS HEREBY GIVEN that an inspection made of the premises or property known and designated as _______________ was made on the _______________ day of _______________, 20____, and a determination made that the order to abate the nuisance at said premises or property by the Long Beach City Council on _______________ had not been complied with. Abatement of said nuisance will be accomplished by either City forces or private contractor in accordance with the specifications attached hereto and costs of such abatement will constitute a lien upon said property until paid. Notice is hereby given that said abatement will be undertaken ten (10) days after the date of this notice, and you are herewith notified to remove from the area of your affected premises those articles you deem of value within said ten-day period of time. Articles removed from the premises in the accomplishment of said abatement will be held in storage for a period of thirty (30) days at (location) _______________ and a claim for articles removed may be made within said thirty (30)-day period. Articles not claimed and removed from the storage location within said thirty-day period will be discarded or will be sold if determined to have value.
+
+A statement of costs incurred in the abatement with charges to be assessed will be mailed to you after completion. (ORD-19-0032 § 7, 2019; Ord. C-5354 § 1 (part), 1977: Ord. C-5225 § 1 (part), 1975: prior code § 4611.20)
