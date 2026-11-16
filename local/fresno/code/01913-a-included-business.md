@@ -1,0 +1,3 @@
+# (a) Included Business.
+
+A business licensed by the California Department of Alcoholic and Beverage Control that sells and serves alcoholic beverages as defined in Business and Professions Code Sections 23004 through 23037 for onsite consumption including, but not limited to: restaurants with alcohol sales, bars, nightclubs, breweries, and lounges for standards; convention center, exhibit hall, auditorium, or businesses identified in Business and Professions Code Sections 23038, 23038.1, 23038.2, and 23038.3. Businesses that only incidentally serve alcohol for sampling purposes or wine stores that host occasional wine tastings are excluded from this ordinance.
