@@ -1,0 +1,3 @@
+# 18.79.120 Adoption of administrative rules.
+
+The City Manager, or designee, is authorized and directed to promptly adopt administrative rules, which may be in the form of information bulletins, supplemental to the provisions of this chapter as necessary or appropriate to implement this chapter. The provisions of this chapter and the rules adopted by the City Manager, or designee, shall be provided to property owners, developers, potential developers, and other interested members of the public to the widest extent practical. No person shall fail to comply with any such information bulletin, rule or regulation. (ORD-22-0033 § 1(Exh. A), 2022)
