@@ -1,0 +1,3 @@
+# 3.52.628 Sale—No right of redemption.
+
+Upon default in the payment of any installment of principal or interest on any assessment or reassessment, the lands securing such installments and assessments shall be sold, except as otherwise permitted under this Division, in the same manner in which real property in the City is sold for the nonpayment of general ad valorem taxes, but there shall be no specific right of redemption even though there may be such a right in connection with real property in the City that is sold for the nonpayment of ad valorem taxes. Any right of redemption shall only be as expressly provided in the assessment proceedings or as required by law. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
