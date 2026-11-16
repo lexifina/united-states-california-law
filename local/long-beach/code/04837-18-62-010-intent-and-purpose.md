@@ -1,0 +1,3 @@
+# 18.62.010 Intent and purpose.
+
+It is the intent of the City Council to assure that all parties to a transaction involving a sale of a residential building within the City of Long Beach within areas designated by City Council as parking-impacted areas are furnished a report on the availability of legally required off-street parking spaces. It is the purpose of this chapter that the requirement of such a report will reduce violations on existing parcels of residential property and will prevent violations in the future. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
