@@ -1,0 +1,7 @@
+# A. Changes to development plans.
+
+The issuance of any building permit, demolition permit, grading permit, utility connection, license, or other approval shall require the construction plans to be consistent with the development plan approved for the PUD by the approval body. Changes to any approved PUD shall require City approval, subject to the following procedure:
+
+1. **Minor changes before or during PUD construction.** The Zoning Administrator may authorize minor changes to an approved development plan before or during construction of the overall PUD project, if the changes are required because of conditions that were unknown at the time the plan was approved, and the zoning administrator determines that the changes are consistent with the standards of this Chapter and the findings made in connection with approval of the PUD.
+
+2. **All other changes.** Changes to the development plan before or during construction of the overall PUD project, other than the minor changes the Zoning Administrator can approve, shall require review by the Site Plan Review Committee, or Planning Commission, as applicable, under the procedures of Section 21.21.405 (Modification of permits). This includes increases in building height, reductions in setbacks, significant reconfiguration of internal streets or connections to the public right-of-way, or any other items that, in the judgment of the Zoning Administrator, may significantly differ from the substance or intent of the original PUD approval.
