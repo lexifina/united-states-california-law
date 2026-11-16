@@ -1,0 +1,5 @@
+# 18.24.055 Special provisions where property is encumbered with the security interests of multiple beneficiaries.
+
+A. In the event that a property is encumbered by the security interests of more than one (1) beneficiary at the time when a notice of default is recorded, the beneficiary who causes a notice of default for its security interest to be recorded shall be responsible for registering the property with the City as provided in Section 18.24.030.
+
+B. Upon the recordation of a notice of default on a property by any beneficiary, regardless of the security lien interest priority of such beneficiary in the property in relation to the priority of the security interests of the other beneficiaries in the same property, the City, in its discretion may elect to enforce the provisions of this chapter against one or more beneficiaries who have not separately recorded a notice of default against the property. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
