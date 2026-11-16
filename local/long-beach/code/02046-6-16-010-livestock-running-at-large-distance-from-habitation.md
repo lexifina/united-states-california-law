@@ -1,0 +1,5 @@
+# 6.16.010 Livestock—Running at large—Distance from habitation.
+
+No person responsible for any ox, steer, bull, cow, calf, horse, mare, stallion, colt, jack, mule, sheep or hog, shall permit the same, of any thereof, to run at large or pasture, herd, stake, tie or stable any thereof in any of the streets, avenues, places, lanes, alleys, parks or other public places in the City, or tie, stake, pasture, stable, or otherwise keep any thereof upon any private property in the City so as to permit any thereof to approach nearer than one hundred feet (100') to any building used or occupied or designed for use and occupancy as a residence for human habitation other than such building so occupied by the person responsible for any such animal, and other than such building, the occupant of which continues his or her consent to the closer approach of any such animal. (ORD-15-0017, § 1, 2015; ORD-09-0022, § 5, 2009)
+
+*State law reference—Provisions on animal regulation, Food and Agric. Code § 16301 et seq.
