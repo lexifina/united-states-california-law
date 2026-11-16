@@ -1,0 +1,11 @@
+# 18.60.050 Permits—Application—Examination of structure.
+
+A. Before a moving permit is issued, the person or persons proposing to do such work shall pay to the City the fees as required in Section 18.60.200 and shall complete an application form furnished by the Building Official and shall set forth such information thereon as the Building Official may reasonably require in order to carry out the purposes of this chapter. Said official shall then cause to be made an examination of the building or structure proposed to be moved, and the location to which it is proposed to move the same, if such location is within the City and if such examination is required by this chapter. The Building Official shall post the building in the manner specified in Section 18.60.070 and the date of this posting shall commence the seven-day period for the filing of a protest by the property owners within a radius of three hundred (300) feet of the relocation site as specified in this chapter.
+
+B. A separate application upon a form furnished by the Building Official must be filed and a separate permit obtained for the moving of each separate building or structure, or portion of a building or structure, except that neither posting, examination fee, nor separate permit will be required when a garage is moved with and under the same permit obtained for the moving of a single-family dwelling, provided the moving of the dwelling and garage is completed in one moving operation and such garage and dwelling are to be located on one parcel.
+
+C. The Building Official shall, in granting any moving permit, impose thereon such terms and conditions as it may deem reasonable and proper in accordance with the provisions of this chapter.
+
+D. The terms and conditions upon which each permit is granted shall be written upon the permit, or appended, in writing, thereto.
+
+E. In addition to the posting of the notice, the Building Official shall mail a copy of the notice to each person indicated upon the records of the County Assessor as being the owner of any property within a radius of three hundred (300) feet of the location to which the building or structure is to be moved. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
