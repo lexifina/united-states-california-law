@@ -1,0 +1,3 @@
+# 10.30.040 Parking fees—Period not applicable.
+
+No parking fee shall be collected for lot use prior to eight o’clock (8:00) a.m. or subsequent to eight o’clock (8:00) p.m. For all beach area parking lots, with the exception of the Shoreline Park parking lot and the Marina Green parking lot. No parking fee shall be collected for lot use prior to eight o’clock (8:00) a.m. or subsequent to twelve midnight (12:00) a.m. for the Shoreline Park parking lot and Marina Green parking lot. This Section is applicable except as provided in Section 10.30.090. (ORD-10-0004, § 2, 2010; Ord. C-5712 § 2 (part), 1981: prior code § 7310.3)
