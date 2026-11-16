@@ -1,0 +1,5 @@
+# 8.24.120 Condemnation and removal of products.
+
+Any fish received, kept or stored in any fish cannery or on the premises surrounding the same, within the City, or at any other place in the City, in violation of any of the provisions of this Chapter, or of any law, rule or regulation governing fish canneries in the City at the time, shall be condemned, and the Health Officer, his deputy or other officer delegated by him, shall mark or mutilate such fish so condemned and make the fact of such condemnation apparent and shall immediately, in writing, order the person in charge of the cannery, or in the possession of the fish, to remove the same from the premises within such time as may be fixed in the order, and every such person so ordered to remove condemned fish shall immediately after the removal of the same make a report in writing to the Health Officer stating the time and manner of the removal and disposal of the condemned fish. Copies of all condemnations and reports of removal shall be filed in the office of the Health Officer. (Prior code § 5550.24)
+
+---
