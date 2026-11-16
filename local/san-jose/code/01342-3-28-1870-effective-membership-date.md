@@ -1,0 +1,5 @@
+# 3.28.1870 Effective membership date.
+
+Upon filing the written declaration and exercise of option described in Section 3.28.1860 with the secretary in the manner and within the time specified in Section 3.28.1860, the person making such election shall be deemed to have exercised the option granted under this Part 15; and on the day immediately succeeding the date of such filing, he shall cease to be a member of the police and fire department retirement system created under Chapter 3.32 and shall thereupon be a member of the Chapter 3.28 system subject to the provisions of this Part 15. Upon the effective date of such membership in this Chapter 3.28 system, the person making such election and all other persons who, by reason of such person's membership in the Chapter 3.32 system, may have any right or interest in any retirement system in Title 3 of this Code other than as provided in this Part 15, shall cease to have any entitlement to any right, benefit, allowance or moneys thereunder, except as may be specifically provided in Section 3.28.1880.
+
+(Prior code § 2904.1772; Ord. 18793.)
