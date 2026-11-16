@@ -1,0 +1,5 @@
+# 12.08.200 Area 18—Recreation Park.
+
+Area 18 is that portion of the City described as follows:
+
+That portion of Lot A, Tract No. 5884, in the City as per map recorded in Book 62, page 38 of maps in the Office of the County Recorder, more particularly described as follows: Beginning at the southeast corner of Block 131 of the Alamitos Tract as shown on said map; thence south 43° 53′ 45″ east 41.63 feet, along the westerly line of said Tract No. 5884, to the centerline of Seventh Street; thence north 89° 59′ 29″ east 1,506.08 feet, along the centerline of the public thoroughfare known as Seventh Street; thence North 0° 00′ 31″ west, 190 feet, at right angles to last said centerline, to the true point of beginning of this description; thence continuing north 0° 00′ 31″ west, 150.00 feet; thence north 89° 59′ 29″ east, 290.40 feet; thence south 0° 00′ 31″ east, 150.00 feet; thence south 89° 59′ 29″ west, 290.40 feet to the true point of beginning. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 2 (part), 1980: prior code § 3300.6 (part))
