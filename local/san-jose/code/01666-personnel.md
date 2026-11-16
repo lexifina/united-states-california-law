@@ -1,0 +1,22 @@
+# PERSONNEL
+
+3.36.1330 with respect to tier 2 members, from and after January 1, 1964, the amount of any monthly disability retirement allowance payable to any person under and by virtue of other provisions of this chapter shall be computed and determined as provided by other applicable sections of this chapter without any deduction being made because of any provisions of this section. Nothing herein contained, however, shall be deemed to authorize or require the recomputation or increase of the amount of any disability retirement allowance computed and paid prior to January 1, 1964, pursuant to the provisions of this section as it read prior to said date, it being the intent that the present provisions of this section shall operate prospectively as herein provided and not retroactively. No allowance or benefits payable under this system shall be modified because of any workers' compensation benefits which may become payable under the laws of the State of California to any member or to any recipient of any allowance or benefit payable under this system except as provided in Sections 3.36.1030.B and 3.36.1330.
+
+B. In the event a tier 2 member is retired for a service-connected disability pursuant to Part 7 of this chapter and receives both a service-connected disability retirement allowance and a workers' compensation benefit for temporary disability, permanent disability or vocational rehabilitation temporary disability pursuant to Division 1 or Division 4 of the California Labor Code, then the service-connected disability retirement allowance shall be offset by such workers' compensation benefits in the same ratio as the city's contributions bear to the total contributions made to the plan on behalf of the member but shall up to a maximum aggregate amount of ten thousand dollars as follows:
+
+1. The applicable amount of the workers' compensation benefits shall be converted to a monthly equivalent. The ratio equal to the amount the city's contributions bear to the total contributions made to the plan on behalf of the member will be determined and applied to the monthly equivalent. The monthly service-connected disability retirement allowance shall be reduced by the portion of the workers' compensation benefit monthly equivalent determined in the prior sentence.
+
+2. The offset shall be in effect only during such times as concurrent retirement allowances and workers' compensation benefits are paid. In the case of the payment of a lump sum workers' compensation benefit (excluding payments for medical treatment), the offset shall apply only for such period of time as concurrent payments would have been made had the workers' compensation benefit been paid in installments.
+
+3. In no case shall the offset reduce the service-connected disability retirement allowance to an amount less than the sum of the maximum retired member contributions for medical, dental, life, and accidental death insurance premiums, as determined by the city, plus one dollar. This limitation shall apply regardless of whether the retired member actually contributes towards the payment of such premiums. The maximum aggregate total of the workers' compensation offset will not be more than ten thousand dollars per employee.
+
+4. No offset shall be made for permanent disability benefits paid to any retired tier 2 member of this system who has received a workers' compensation permanent disability rating of one hundred percent.
+
+5. The offset shall not apply with respect to workers' compensation benefits paid for any injury or illness which did not cause or contribute to the disability, as determined by the independent medical panel
+$\S 3.36.1030$
+
+or, upon appeal, by the administrative law judge, for which the service-connected disability retirement was granted.
+
+6. There shall be no delay in the payment of retirement benefits pending resolutions of a workers' compensation claim. All awards shall be offset in accordance to 3.36.1030.B at the time of disability retirement payment. Should a pending or new workers' compensation claim be resolved after commencement of a disability retirement benefit, the calculation of the new offset will be made by the plan as soon as practically possible after notification of the award(s) and any disability retirement benefit overpayment resulting from the workers' compensation award(s) shall be paid back to the plan.
+
+(Prior code § 2903.212; Ord. 29879.)
