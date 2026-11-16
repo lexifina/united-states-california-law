@@ -1,0 +1,3 @@
+# 18.78.010 Applicability.
+
+All construction activities on a privately-owned parcel or on a tract or parcel containing an abandoned oil/gas well or wells shall meet the requirements of this Chapter. Construction activities on a privately-owned parcel or on a tract or parcel with active or idle wells shall comply with Chapter 18.48 of this Code. Construction projects involving assembly uses, caregiving facilities/hospitals, or schools such as those with an "A," "I," or "E" occupancy classification, as well as all "high rise" occupancy classifications shall meet the current CALGEM standards. (ORD-22-0033 § 1(Exh. A), 2022; ORD-21-0018 § 1, 2021)
