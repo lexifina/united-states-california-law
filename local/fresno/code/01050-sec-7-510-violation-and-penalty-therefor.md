@@ -1,0 +1,3 @@
+# SEC. 7-510. VIOLATION AND PENALTY THEREFOR.
+
+Any retailer or other person who fails or refuses to furnish any return required to be made or who fails or refuses to furnish a supplemental return or other data required by the state board of equalization or who renders a false or fraudulent return, and any person required to make, render, sign or verify any report who makes any false or fraudulent return with intent to defeat or evade the determination of amount due required by law to be made is guilty of a misdemeanor, and upon conviction thereof shall be punishable by a fine of not more than five hundred dollars ($500) or by imprisonment for a period of not more than six months in the county jail or by both such fine and imprisonment. (Added Ord. 5576, 1959).
