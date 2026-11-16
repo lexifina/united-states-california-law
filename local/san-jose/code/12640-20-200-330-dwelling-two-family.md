@@ -1,0 +1,3 @@
+# 20.200.330 Dwelling, two-family.
+
+"Dwelling, two-family" and "two-family dwelling" is a building of permanent character, placed in a permanent location, which is occupied or designed, intended or arranged for occupancy, for residential purposes by two families living independently of each other, and which, in addition, is not occupied or used for any purpose other than as a residence for not more than two families living independently of each other or as a residence for said two families, living therein as aforesaid, and not more than two guests of each such family if the rental of rooms by each such family to its guests is clearly secondary and incidental to the occupancy of said building by such family as its residence. (Ord. 26248.)
