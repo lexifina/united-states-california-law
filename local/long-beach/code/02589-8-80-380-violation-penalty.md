@@ -1,0 +1,4 @@
+# 8.80.380 Violation—Penalty.
+
+Any person found in violation of any of the provisions of this Chapter upon a documented determination and the failure to comply with an abatement order or other notice issued by the Noise Control Officer and subsequently convicted in a court of competent jurisdiction for such violation will be deemed guilty of a misdemeanor and shall be fined in an amount not to exceed five hundred dollars ($500.00), or be imprisoned for a period not to exceed one hundred eighty (180) days, or by both such fine and imprisonment. Each day (after the Noise Control Officer has made a documented determination and has issued an abatement order) that a violation is permitted to continue shall constitute a separate offense and
+shall be punishable as such. (Ord. C-5371 § 1 (part), 1977: prior code § 4430.12(b))
