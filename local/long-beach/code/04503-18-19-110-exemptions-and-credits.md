@@ -1,0 +1,18 @@
+# 18.19.110 Exemptions and credits.
+
+A. Exemptions. Any claim of exemption must be made no later than the time of application for a building permit. The following shall be exempted from payment of the Sensitive Coastal Resource Impact Fee:
+
+1. Alterations or expansion of an existing residential building where no additional gross residential square footage is added and where the use is not changed;
+
+2. The replacement of a building or structure destroyed by fire, flood, earthquake or other act of God, with a new building or structure of the same size and use;
+
+3. Nonresidential Development: Construction or occupancy of a new nonresidential building or structure or an addition to or expansion of an existing nonresidential building or structure of three thousand (3,000) gross square feet or less;
+
+4. Affordable Housing for Lower Income Households. Property rented, leased, sold, conveyed or otherwise transferred, at a rental price or purchase price which does not exceed the "affordable housing cost" as defined in Section 50052.5 of the California Health and Safety Code when provided to a "lower income household" as defined in Section 50079.5 of the California Health and Safety Code or "very low income household" as defined in Section 50105 of the California Health and Safety Code. This exemption shall require the applicant to execute an agreement to guarantee that the units shall be maintained for lower and very low income households whether as units for rent or for sale or transfer, for the lesser of a period of thirty years or the actual life or existence of the structure, including any addition, renovation or remodeling thereto. The agreement shall be in the form of a deed restriction or other legally binding and enforceable document acceptable to the City Attorney and shall bind the owner and any successor-in-interest to the real property being developed. The agreement shall subordinate, if required, to any state or federal program providing affordable housing to lower and very low-income households. The agreement shall be recorded with the Los Angeles County Recorder prior to the
+issuance of a certificate of occupancy. The City's Housing Services Bureau shall be notified of pending transfers or purchases and give its approval of the purchaser's qualifying income status and purchase price, prior to the close of escrow. The City's Housing Services Bureau shall be notified of pending rentals and give its approval of proposed tenant's qualifying income status and rental rate, prior to the tenant's occupancy. Applicant or any successor-in-interest shall be required to provide annually, or as requested, the names of all tenants or purchasers, current rents, and income certification to ensure compliance. Voluntary removal of the housing restriction or violation of the restriction shall be enforced by the City's Housing Services Bureau and shall require the applicant or any successor-in-interest to pay the then applicable Sensitive Coastal Resource Impact Fee at the time of voluntary conversion or as imposed at the time of violation on the unit in violation, plus any attorneys' fees and costs of enforcement, if applicable.
+
+5. Hospitals as that term is defined in Section 21.15.1370 of this Code.
+
+B. Credits. Any applicant whose development is located within a Community Facilities District (CFD), and is subject to the assessments thereof, shall receive an offset credit towards the fees established by this Chapter to the extent that the assessments fund improvements within the CFD which would otherwise be funded by the development impact fees established by this Chapter.
+
+(ORD-22-0032 § 1, 2022)
