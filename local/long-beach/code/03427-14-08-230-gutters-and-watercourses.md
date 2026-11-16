@@ -1,0 +1,3 @@
+# 14.08.230 Gutters and watercourses.
+
+Permittee shall keep and maintain all gutters free and unobstructed for the full depth of the adjacent curb and for at least one foot (1') in width from the face of the curb at the gutter line. When a gutter crosses an intersecting street, an adequate waterway shall be provided and maintained at all times. Permittee shall also provide for the flow of any watercourse intercepted during the excavation and shall restore the watercourse to the same condition that existed prior to the excavation, or shall make other provisions for water flow as the City Engineer may direct. (ORD-19-0032 § 10, 2019; Ord. C-7933 § 1, 2004)
