@@ -1,0 +1,3 @@
+# SEC. 9-1503. DISPATCHING OF AMBULANCES.
+
+Whenever the Chief of Police or other employee of the Fresno Police Department receives a request for the dispatching of an ambulance to any place in aid of any person, such dispatch shall be made in compliance with this article. Only ambulances from services which have been registered and remain in compliance with the provisions of this article shall be so dispatched. The inadvertent failure to follow this article or a decision made under emergency conditions to ignore this article shall not be cause for discipline of any employee or give rise to a cause of action by any person. (Added Ord. 70-45, 1970).
