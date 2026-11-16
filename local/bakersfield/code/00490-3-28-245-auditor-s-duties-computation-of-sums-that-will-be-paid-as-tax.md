@@ -1,0 +1,3 @@
+# 3.28.245 Auditor’s duties—Computation of sums that will be paid as taxes.
+
+The city auditor must then compute and enter in a separate money-column in the assessment book or roll, the respective sums in dollars and cents, rejecting the fraction of a cent, to be paid as a tax on the property therein enumerated, and segregate and place in the proper columns of said assessment book or roll the respective amounts due in installments as provided in Section 3.28.270, and foot up the columns showing the total amount of such taxes and the columns of total value of property in the city, as corrected under the direction of the city council, sitting as a board of equalization. (Prior code § 6.04.490)
