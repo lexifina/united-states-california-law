@@ -1,0 +1,3 @@
+# 10.56.040 Permit—Application.
+
+All persons, firms or agencies desiring to move any load across or upon streets and highways within the City, which load exceeds any of the limitations imposed by Division 15 of the California Vehicle Code, shall apply to and first receive a special permit from the Director of Public Works, or his designee. The special permit shall specify the streets upon which the move is authorized and the date and time of the move. A charge for issuing the permit as established by the Director of Public Works, or his designee, shall be paid by the applicant prior to issuance of the permit. (ORD-10-0025, § 7, 2010; Ord. C-5402 § 1, 1978; prior code § 3470.6)
