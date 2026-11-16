@@ -1,0 +1,3 @@
+# 18.11.050 Notice to affix building numbers.
+
+The Building Official shall notify the owner or person in control of every building in the City not having a building numbered in accordance with this chapter designated for the principal entrance or entrances thereto; and the owner or person in control of the building shall, within five (5) days after such notice, place, or cause to be placed, the building number or numbers so designated in Arabic digits, each of which shall be not less than three inches (3") in height, upon the door header, doorjamb, porch post, front steps or other place near the designated entrance or entrances to the building in plain view from the highway in front thereof. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019)
