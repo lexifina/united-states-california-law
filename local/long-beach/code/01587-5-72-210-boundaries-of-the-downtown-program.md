@@ -1,0 +1,3 @@
+# 5.72.210 Boundaries of the downtown program.
+
+The downtown program area consists of the area bounded by the north side of Ocean Boulevard, the south side of Third Street, the east side of Pacific and the west side of Long Beach Boulevard, and the areas known as the Pike at Rainbow Harbor and Shoreline Village, as shown on maps on file in the office of the City Clerk. Hotels within the boundaries are excluded from the requirements of the downtown program but continue to be subject to all other provisions of this Chapter and shall continue to operate under the conditions of their previously-issued entertainment permits. (ORD-08-0039 § 1, 2008: ORD-06-0010 § 1 (part), 2006)
