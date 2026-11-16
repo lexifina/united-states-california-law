@@ -1,0 +1,5 @@
+# 3.32.110 Disability retirement - Conditions.
+
+Any member of the fire or police department who has served an aggregate of twenty years in either or both departments, or in any other department of the city, and who has fulfilled all conditions as provided in this chapter, but has not reached the age of fifty-five years, and who is disabled from any cause, may apply to said board of administration for retirement, or the board may, on its own motion, retire said member. Any member so retired under the provisions of Sections 3.32.110, 3.32.120 or 3.32.140 shall thereafter be paid the same monthly pension as provided in the immediately preceding sections. No member of the police or fire department may be retired by order of the board of administration, as provided in this chapter, unless said order is voted by a majority vote of the members of the board of administration after thirty days' notice to the employee of such meeting, said notice to recite the time and place of meeting of the board of administration for consideration of the disability retirement.
+
+(Prior code § 2903.9; Ords. 29266, 29879.)
