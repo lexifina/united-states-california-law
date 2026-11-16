@@ -1,0 +1,3 @@
+# 1.08.040 Reference includes amendments and penalties.
+
+Any reference in this Code to an ordinance or provision of this Code shall mean such ordinance or provision as now, or hereafter, amended. Reference to any section of this Code shall be understood to refer to and include the penalty section relating thereto unless otherwise expressly provided. In case of the amendment of any section of this Code containing provisions for which a penalty is provided in another section, the penalty so provided in such other section shall be held to relate to the section so amended whether reenacted in the amendatory ordinance or not, unless such penalty is specifically repealed therein. (Prior code § 1304)
