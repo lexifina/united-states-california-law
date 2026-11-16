@@ -1,0 +1,5 @@
+# 18.05.060 Expiration of plan examination.
+
+If after a period of one (1) year from date of application for permit, any permit applicant has failed to pay for and obtain a permit pursuant to Subsection 18.04.040.A, such application and examination fee shall become invalid and no permit shall be issued unless a new application is submitted and a new examination fee paid pursuant to Section 18.06.020. Construction documents submitted at the time of application may be destroyed if after a period of one (1) year from date of application no permit has been paid for or issued.
+
+EXCEPTION: The Building Official is authorized to grant one (1) or more extensions of time for additional periods not exceeding one hundred eighty (180) days each. The extension shall be requested in writing on a form furnished by the Building Official for that purpose and justifiable cause is demonstrated pursuant to Section 18.03.050. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
