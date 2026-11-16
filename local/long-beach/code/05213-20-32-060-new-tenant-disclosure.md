@@ -1,0 +1,3 @@
+# 20.32.060 New tenant disclosure.
+
+A. Whenever, after serving of the notice of intention to submit a tentative map for conversion (or after completion of a multi-family dwelling for which a condominium, community apartments or stock cooperative map has received tentative approval), the owner rents or leases any dwelling unit affected by such map, the person to whom the dwelling is to be rented or leased shall be informed of the owner's intention to convert. Such disclosure shall occur prior to finalization of any rental or lease agreement. Such disclosure shall be a single page document stating that an application for conversion will be or has been submitted and that the prospective tenant should consider that at some future date the building will be converted.
