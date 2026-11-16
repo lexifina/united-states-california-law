@@ -1,0 +1,3 @@
+# 3.52.548 Addition of territory with full legal effect—Special tax levy.
+
+After the canvass of returns of any election conducted in accordance with Section 3.52.547, the City Council shall determine that the area proposed to be annexed is added to and part of the existing community facilities district with full legal effect, and the City Council may levy any special tax within the annexed territory, as specified in the resolution of intention to annex adopted pursuant to Section 3.52.542, if two-thirds (⅔) of the votes cast on the proposition are in favor of levying the special tax. (Ord. C-6611 § 1, 1989)
