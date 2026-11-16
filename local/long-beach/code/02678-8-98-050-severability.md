@@ -1,0 +1,3 @@
+# 8.98.050 Severability.
+
+If any provision of this Chapter is found to be unconstitutional or otherwise invalid by any court of competent jurisdiction, that invalidity shall not affect the remaining provisions of this Chapter which can be implemented without the invalid provisions, and to this end, the provisions of this article are declared to be severable. The City Council hereby declares that it would have adopted this Chapter and each provision thereof irrespective of whether any one or more provisions are found invalid, unconstitutional or otherwise unenforceable. (ORD-19-0029(Emerg.) § 1, 2019)
