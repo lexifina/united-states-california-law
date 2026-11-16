@@ -1,0 +1,3 @@
+# E. Recreational Vehicles at Fraternal and/or Service Organizations.
+
+Overnight parking may be permitted at Fraternal or Service Organizations for their members. Areas used for this purpose shall be screened from the public right-of-way with a six-foot block wall, hedge, or building. Areas used for this purpose shall be located outside of required yard, and/or landscape areas. No individual Recreational Vehicle may park for more than 48 hours in any month on a site and shall not encroach into the public right-of-way. Outdoor camping is not permitted. Areas used for this purpose are not required to be paved.
