@@ -1,0 +1,3 @@
+# 8.08.150 Preventing Health Officer admittance prohibited.
+
+No person in charge of any building, premises, or part thereof shall refuse admission thereto to any inspector or other representative of the Health Department between the hours of nine o’clock (9:00 a.m.) in the morning and five o’clock (5:00 p.m.) in the afternoon of any business day when such inspector or other representative has announced his intention of entering such building, premises, or part thereof, for the purpose of inspecting it and ascertaining whether there exists therein or thereon any violation of the provisions of this Chapter; nor shall any person deny such access to such inspectors or representatives at any reasonable hour for purposes of quarantine. (Prior code § 5120.17)
