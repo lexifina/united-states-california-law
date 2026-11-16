@@ -1,0 +1,3 @@
+# 16.41.020 Acquisition agreement.
+
+The city shall, at the time of approval of the final map or parcel map, enter into an agreement to acquire such reserved area within two years after the completion and acceptance of all improvements required as a condition of such map, unless such period of time is extended by mutual agreement. The purchase price shall be the market value thereof at the time of the filing of the tentative map plus the taxes against such reserved area from the date of the reservation and any other costs incurred by the subdivider in the maintenance of such reserved area, including interest costs incurred on any loan covering such reserved area. (Ord. 3515 § 1, 1993)
