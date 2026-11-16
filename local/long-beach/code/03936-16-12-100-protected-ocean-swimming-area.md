@@ -1,0 +1,3 @@
+# 16.12.100 Protected ocean swimming area.
+
+"Protected ocean swimming area" means that portion of the Pacific Ocean within the limits of the City and within the near shore ocean area designated by the Director as a swimming area shoreward of a line marked with a series of white marker buoys located approximately eight hundred feet (800') apart and extending generally in an easterly and westerly direction approximately parallel to the shoreline of the City's public bathing beaches between the southerly prolongation of the westerly line of First Place and the southerly prolongation of the centerline of the westerly jetty of the Alamitos Bay entrance channel. (Ord. C-5625 § 6 (part), 1980: prior code § 7230(a))
