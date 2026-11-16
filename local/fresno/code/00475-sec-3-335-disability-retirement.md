@@ -1,0 +1,7 @@
+# SEC. 3-335. DISABILITY RETIREMENT.
+
+(a) Retirement of a member for disability shall be made by the Retirement Board upon medical examination as follows: Any member while in service, or within four months after the discontinuance of service, or while physically or mentally incapacitated for the performance of his duty, if such incapacity has been continuous from discontinuance of service, shall be examined by one or more physicians or surgeons selected by the Board, upon the Board's own motion, upon the application of the head of the office or department in which said member is employed, or upon the application of said member or of a person authorized to act in his behalf, stating that said member is physically or mentally incapacitated for the performance of duty and ought to be retired, provided, if his disability is not industrial, he shall be credited with ten or more years of service.
+
+(b) If such medical examination and other available evidence show, to the satisfaction of the Board, that the said member is physically or mentally incapacitated for the performance of duty, and that such incapacity is of permanent or extended duration, and that he ought to be retired, the Board shall retire the said member for disability forthwith.
+
+(c) The Board shall secure such medical service and advice as may be necessary to carry out the purpose of this section and of Section 3-337, and shall pay for such medical service and advice such compensation as the Board shall deem reasonable. (Added Ord. 5313, 1958, based on former Sec. 2-729).
