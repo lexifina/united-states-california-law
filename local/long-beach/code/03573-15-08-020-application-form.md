@@ -1,0 +1,3 @@
+# 15.08.020 Application form.
+
+The General Manager shall furnish to an applicant for a permit under this Chapter or the rules, regulations and charges governing water and sewer service a printed form of application. The applicant shall furnish the information which is necessary to complete the form and, if necessary, shall furnish such additional information as may be required by the General Manager so as to enable him to determine whether the proposed work or use complies with the provisions of this Chapter and the rules, regulations and charges governing water and sewer service and other statutes and ordinances pertaining to such work or use. (Ord. C-7173 § 10 (part), 1994: prior code § 7570.3)
