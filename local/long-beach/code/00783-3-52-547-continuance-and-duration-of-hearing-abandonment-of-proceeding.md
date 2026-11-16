@@ -1,0 +1,3 @@
+# 3.52.547 Continuance and duration of hearing—Abandonment of proceedings—Submission of special tax question to electors.
+
+The hearing may be continued from time to time, but shall be completed within six (6) months. At the conclusion of the hearing, the legislative body may abandon the proceedings or may, after passing upon all protests, submit the question of levying special tax within the area proposed to be annexed to the existing community facilities district to the qualified electors of the area proposed to be annexed, in the manner specified for elections in Subdivision 2 of this Division V. (Ord. C-6611 § 1, 1989)
