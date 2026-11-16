@@ -1,0 +1,4 @@
+# 15.48.030 Establishment.
+
+If, after such public hearing, the Council finds that it is in the general public interest to replace
+utility poles, overhead wires and associated overhead structures within the designated area, the Council shall adopt an ordinance creating an underground district requiring that all existing poles, overhead wires and associated overhead structures in such district shall be removed, that each property served from such poles, wires and associated overhead structures shall have installed, in accordance with the utility’s rules for underground service as approved by the Public Utilities Commission, all facility changes on the premises necessary to receive service from the underground facilities of the utility as soon as it is available, and authorizing the utility to discontinue overhead service. (Ord. C-7477 § 3, 1997: prior code § 7621)
