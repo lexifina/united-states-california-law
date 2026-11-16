@@ -1,0 +1,3 @@
+# 20.36.020 Airspace subdivision.
+
+"Airspace subdivision" is a three-dimensional subdivision of the space above or below a lot, or partially above and below a lot, having finite width, length, and upper and lower elevations, occupied by a building or portion thereof. Airspace subdivisions divide property ownership into three-dimensional spaces, often stacked upon one another. An airspace subdivision differs from a common interest subdivision development in that the owners of the airspace lots are not required to share interest in a common area within the map boundaries. (ORD-23-0051 § 1(Exh. A), 2023)
