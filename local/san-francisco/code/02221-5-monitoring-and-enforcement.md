@@ -1,0 +1,3 @@
+# (5) Monitoring and Enforcement.
+
+The Risk Manager shall maintain records on the use and effectiveness of this program, including but not limited to (1) the identities of the businesses and bonding companies participating in this program, (2) the types and dollar amounts of public work Contracts for which the program is utilized, and (3) the types and dollar amounts of losses which the City is required to fund under this program. The Risk Manager shall submit written reports to the Board of Supervisors every six months beginning January 1, 2015, advising the Board of the status of this program and its funding capacity, and an analysis of whether this program is proving to be useful and needed.
