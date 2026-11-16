@@ -1,0 +1,3 @@
+# 18.25.120 Evictions to avoid payment of relocation assistance.
+
+Owners shall not evict tenants to avoid their responsibility to pay relocation assistance to tenants under this chapter. Tenants receiving notices to terminate or quit from the property owner or owner’s agent within ninety (90) days of a notice of substandard building shall be presumed eligible and entitled to collect relocation assistance pursuant to this chapter. However, this presumption may be rebutted upon a showing by the owner that the tenant has caused or substantially contributed to the condition or conditions giving rise to the order to vacate. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
