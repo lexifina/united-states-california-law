@@ -1,0 +1,3 @@
+# 3.52.528 Optional notice of hearing.
+
+The City Council may also direct the City Clerk to give notice of the hearing by first-class mail to each registered voter and to each landowner within the proposed district. This notice shall be mailed at least ten (10) days before the hearing and shall contain the same information as is required to be contained in the notice published pursuant to Section 3.52.527, except that the entire text of the resolution of intention may be omitted if the date, number and fact of its adoption are shown and the proposed facilities and/or services are briefly described and the proposed amounts and method of apportionment of the special tax are shown. (Ord. C-6611 § 1, 1989)
