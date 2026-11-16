@@ -1,0 +1,3 @@
+# 5.91.140 Other legal requirements.
+
+This Ordinance provides minimum requirements for premium pay while working for a hiring entity during the COVID-19 emergency and shall not be construed to preempt, limit, or otherwise affect the applicability of any other law, regulation, requirement, policy, or standard that provides for higher premium pay, or that extends other protections to grocery workers; and nothing in this Ordinance shall be interpreted or applied so as to create any power or duty in conflict with federal or state law. Nothing in this Section shall be construed as restricting a grocery worker’s right to pursue any other remedies at law or equity for violation of their rights. (ORD-21-0004(Emerg.) § 1, 2021)
