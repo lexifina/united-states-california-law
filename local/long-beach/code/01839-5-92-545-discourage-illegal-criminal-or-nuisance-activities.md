@@ -1,0 +1,11 @@
+# 5.92.545 Discourage illegal, criminal, or nuisance activities.
+
+A. Every Adult-Use Cannabis Business shall take reasonable steps to discourage persons on the Site of the permitted premises, and within any parking areas under the control of the Adult-Use Cannabis Business, from engaging in illegal, criminal, or nuisance activities. For purposes of this Section, "illegal, criminal, or nuisance activities" includes, but is not limited to, disturbances of the peace, public intoxication, drinking alcoholic beverages in public or on the site of the permitted premises, smoking or ingesting cannabis goods in public or on the site of the permitted premises, illegal drug activity, vandalism, obstruction of the operation of a another business, harassment of passersby, gambling, prostitution, loitering, public urination, lewd conduct, drug trafficking, excessive loud noise, or any other behavior that adversely affects or detracts from the quality of life for adjoining residents, property owners, or businesses.
+
+B. Loitering prohibited. Loitering is prohibited on or around the premises or any area under control of the Adult-Use Cannabis Business. Adult-Use Cannabis Businesses shall prevent individuals from remaining on the premises or site of the Adult-Use Cannabis Business if they are not engaging in an activity directly related to the permitted operations of the Adult-Use Cannabis Business.
+
+C. Property maintenance. The site, premises, and all associated parking areas, including the adjacent area under the control of the Adult-Use Cannabis Business and any sidewalk or alley, shall be maintained in an attractive condition and shall be kept free of obstruction, trash, litter, and debris.
+
+D. Graffiti. Adult-Use Cannabis Businesses shall remove graffiti from the premises within forty-eight (48) hours of its occurrence.
+
+E. Nuisances. Commercial cannabis activity shall not adversely affect the health or safety of the nearby residents by creating dust, glare, heat, noise, smoke, vibration, or other negative impacts, and shall not be hazardous due to use or storage of materials, processes, products, chemicals, or wastes. Commercial Cannabis Activity shall not adversely affect health, safety, or welfare of any persons engaged in the operation of the Adult-Use Cannabis Business. (ORD-22-0015 § 4, 2022; ORD-18-0015 § 6(Exh. F), 2018)
