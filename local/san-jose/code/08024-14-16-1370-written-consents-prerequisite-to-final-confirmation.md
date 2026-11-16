@@ -1,0 +1,5 @@
+# 14.16.1370 Written consents - Prerequisite to final confirmation.
+
+Before the city council shall have acquired jurisdiction to finally confirm the proceedings, including the diagram, assessment and proposal, or to proceed further in such proceedings and to issue assessment readjustment bonds as provided in Section 7 of said act, there shall first be filed with the city clerk in said matter written consents and approvals of said assessment readjustment and bond refunding proceedings, including the diagram, assessment and proposal as preliminarily confirmed by the city council, and consenting to the completing of same and to the readjustment of assessments and the refunding of bonds in accordance therewith, signed by the owners of over one-half the area of lands in the district or districts being readjusted and refunded, and in the district created therefor. There shall also be filed with said city clerk like written consents and approvals signed by seventy-five percent or more of the owners of the outstanding bonds to be exchanged or paid.
+
+(Prior code § 2600.92.)
