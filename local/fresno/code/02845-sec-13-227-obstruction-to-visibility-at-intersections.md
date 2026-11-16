@@ -1,0 +1,7 @@
+# SEC. 13-227. OBSTRUCTION TO VISIBILITY AT INTERSECTIONS.
+
+(a) On property at any street corner formed by intersecting streets or on a curved street, it is hereby declared hazardous, a nuisance and unlawful to install, set out, or maintain, or to allow the installation, setting out, or maintenance of any sign exempted by Section 12-1710 from the sign permit requirement, fence, wall, hedge, shrubbery, natural growth or other similar obstruction to the view, higher than three feet above the level of the center of the adjacent intersection, within that triangular area between the property lines and a diagonal line joining points on the property lines, thirty feet from the point of their intersection, or in the case of rounded corners the triangular area between the tangents to the curve and a diagonal line joining points on said tangent thirty feet from the point of their intersection.
+
+(b) The foregoing subsections shall not apply to:
+
+(1) Buildings and other structures for which a permit is required under the Building Code of the city, public utility poles, fire hydrants, trees trimmed to the trunk to a line at least eight feet above the level of the intersection, saplings, plant species of open growth habits and not planted in the form of a hedge, which are so planted and trimmed as to leave at all seasons a clear and unobstructed cross-view for vehicular traffic on the curved or intersecting streets;
