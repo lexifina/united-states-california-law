@@ -1,0 +1,3 @@
+# SEC. 9-1807. CONSTRUCTION AND SANITARY REQUIREMENTS.
+
+A billiard room operating under the provisions of this article shall be so constructed and maintained that a clear and unobstructed view of the entire interior thereof may at all times be had from any entrance to such room. No partitions forming rooms, stalls, or other enclosures where the public congregates shall be permitted. This provision, however, shall not be construed to include the maintenance of washrooms, toilet rooms for proper purposes or the maintenance of closets for storing purposes exclusively. All billiard rooms shall be kept at all times in a clean, healthful and sanitary condition. (Added Ord. 6057, 1962).
