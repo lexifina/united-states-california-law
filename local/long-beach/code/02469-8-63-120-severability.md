@@ -1,0 +1,4 @@
+# 8.63.120 Severability.
+
+If any section, subsection, subdivision, paragraph, sentence, clause or phrase of this Chapter, or any part thereof is for any reason held to be unconstitutional or invalid or ineffective by any court of competent jurisdiction, such decision shall not affect the validity or effectiveness of the remaining portions of this Chapter or any part
+thereof. The City Council hereby declares that it would have passed each section, subsection, subdivision, paragraph, sentence, clause or phrase of this Chapter irrespective of the fact that one or more sections, subsections, subdivisions, paragraphs, sentences, clauses or phrases be declared unconstitutional or invalid or effective. To this end the provisions of this Chapter are declared to be severable. (ORD-18-0010 § 1, 2018)
