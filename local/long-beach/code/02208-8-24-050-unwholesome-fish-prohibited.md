@@ -1,0 +1,3 @@
+# 8.24.050 Unwholesome fish prohibited.
+
+No person conducting or carrying on any fish cannery in the City shall receive in such fish cannery, or upon the premises surrounding the same, any decomposed, tainted, corrupted, diseased or unwholesome fish, or any fish from which the head has been removed, or any fish from which all viscera, that is, all of the contents of the abdominal cavity, have not been previously removed; or shall have, keep or store in their cannery, or their property surrounding the same, any canned or cooked fish which, for any reason, is unsafe or unfit for human food; provided, however, that this provision shall not apply to the necessary accumulation of inedible product resulting from the ordinary methods of food preparation. (Prior code § 5550.17)
