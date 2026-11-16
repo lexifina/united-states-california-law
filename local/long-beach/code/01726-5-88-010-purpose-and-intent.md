@@ -1,0 +1,3 @@
+# 5.88.010 Purpose and intent.
+
+The City Council finds that a regulatory process is necessary for reviewing, approving and enforcing related business and public health codes for smoking lounges as defined in this Chapter. It is the intent of this Chapter to establish regulatory provisions that allow the City or such persons as the City may designate to regulate smoking lounges operating in the City. The issuance of any smoking lounge permit under this Chapter shall not be deemed permission or authorization for a business to operate in any manner otherwise prohibited by local, State or federal law. (ORD-09-0038, § 3, 2009)
