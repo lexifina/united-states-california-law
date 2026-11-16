@@ -1,0 +1,3 @@
+# 5.49.050 Voluntary overtime.
+
+A hotel employer shall not suffer or permit a hotel employee to work more than 10 hours in any workday unless the hotel employee consents. Consents must be written and signed by the hotel employee or communicated electronically through an account or number particular to the hotel employee. No consent is valid unless the hotel employer has advised the hotel employee in writing not more than 30 days preceding the consent that the hotel employee may decline to work more than 10 hours in any workday and that the hotel employer will not subject the hotel employee to any adverse action for declining. An assignment in excess of 10 hours in a work day due to an emergency shall not violate this section. (Measure WW § 1, 2018)
