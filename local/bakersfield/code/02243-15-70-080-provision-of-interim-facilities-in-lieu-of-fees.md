@@ -1,0 +1,3 @@
+# 15.70.080 Provision of interim facilities in lieu of fees.
+
+A builder of a residential development who would otherwise be required to pay fees to a school district pursuant to Section 15.70.040 of this chapter may, at his or her option and sole expense, provide interim facilities owned or controlled by the builder at a place designated by the governing board. These facilities shall be installed prior to or, at the governing board’s option, within ninety days of the issuance of building permits to the developer and shall remain in place for five complete school years. After the fifth year, the facilities shall be removed, and the school district’s property restored, at the builder’s sole expense. (Ord. 2780 § 1, 1982)
