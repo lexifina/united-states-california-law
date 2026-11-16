@@ -1,0 +1,3 @@
+# 2.06.050 Mayor’s expenses.
+
+The City Council finds that in the performance of official duties on behalf of the City, the Mayor is required to make certain expenditures for entertainment and other sundry purposes. The City Council further finds and determines that one hundred dollars ($100.00) per month is a reasonable amount to reimburse the Mayor for such out of pocket entertainment and sundry expenses: and subject to appropriation by the City Council, the Mayor shall be reimbursed at the rate of one hundred dollars ($100.00) per month for entertainment and sundry expenses without being required to furnish invoices, vouchers or other documentation. (Ord. C-5730 § 1, 1981: prior code § 2213)
