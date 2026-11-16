@@ -1,0 +1,3 @@
+# 8.26.110 Health hazards—Inspections and orders.
+
+The Health Officer shall make health and sanitary inspections of places of employment to determine whether any manufacturing process or procedure may have an adverse effect on the physical health of employees or members of the public. Where necessary, the Health Officer shall order the employer to take corrective action to protect the health and well being of employees and members of the public. Any person failing to comply with such an order from the Health Officer shall be guilty of a misdemeanor. (Ord. C-6326 § 1, 1986: Ord. C-5891 § 1 (part), 1982)
