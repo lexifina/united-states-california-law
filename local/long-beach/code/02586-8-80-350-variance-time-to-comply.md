@@ -1,0 +1,3 @@
+# 8.80.350 Variance—Time to comply.
+
+Within ninety (90) days following the effective date of this Chapter, the owner of any commercial or industrial source of sound may apply to the noise control office for a time variance to comply with the provisions of this Chapter. The Noise Control Officer shall have the authority, consistent with these Sections 8.80.340 through 8.80.360, to grant a time variance (not to exceed one hundred eighty (180) days from the effective date of this Chapter). The same procedures and considerations by the Noise Control Officer as provided in Section 8.80.340 shall likewise apply. (Ord. C-5371 § 1 (part), 1977: prior code § 4430.11(b))
