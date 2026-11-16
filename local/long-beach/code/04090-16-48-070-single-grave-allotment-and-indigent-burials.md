@@ -1,0 +1,3 @@
+# 16.48.070 Single grave allotment and indigent burials.
+
+A portion of the cemetery grounds shall be set aside as a single grave allotment, and another portion thereof shall be set aside for free burial of the remains of such persons who have no relatives, nor friends who are legally liable for the costs of the burial under the laws of the State, and who were indigent at the time of their demise. A permit for burial in the free burial ground shall only be issued in proper cases, after an investigation by the City Engineer and a determination that the free burial is warranted. (Prior code § 7440.7)
