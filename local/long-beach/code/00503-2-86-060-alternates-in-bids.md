@@ -1,0 +1,3 @@
+# 2.86.060 Alternates in bids.
+
+Notwithstanding anything to the contrary in the Public Contract Code, the City reserves the right to determine the lowest responsible bidder based on an analysis of the base bid and any one (1) or more alternates, in the City's sole discretion. Subsequent to the bid opening and a determination of the lowest responsible bidder based on such analysis, the City additionally reserves the right in its sole discretion to award a public works contract that adds one (1) or more alternates to the work even if those alternates were not used in the analysis to determine the lowest responsible bidder. (Ord. C-7819 § 1, 2002)
