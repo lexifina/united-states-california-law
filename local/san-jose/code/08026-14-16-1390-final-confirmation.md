@@ -1,0 +1,5 @@
+# 14.16.1390 Final confirmation.
+
+From and after said preliminary confirmation, the city council shall have continuing jurisdiction until and after the filing of said written consents and approvals as above provided, to finally confirm said proposal, assessment and diagram, and all proceedings had and taken pursuant to said resolution of intention. At such meeting, the city council shall adopt a resolution of final confirmation which shall find and determine that written consents have been so filed in the office of the city clerk as above provided, and shall order the refunding of said bonds in the manner herein and in said proposal provided. The validity, sufficiency and genuineness of said consents, and each thereof, and the finding and declaration of the legislative body thereon, shall be final and conclusive, unless action to test the validity thereof, or to attack or set aside or annul the same, is commenced as provided in Section 19 of said refunding act.
+
+(Prior code § 2600.94.)
