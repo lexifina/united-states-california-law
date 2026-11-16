@@ -1,0 +1,3 @@
+# 17.62.020 Incorporation by reference of state regulations.
+
+The provisions of SMARA (Public Resources Code Section 2710 et seq.), Public Resources Code Section 2207 (relating to annual reporting requirements), and the California Code of Regulations (Title 14, Division 2, Section 8, Subchapter 1, Section 3500 et seq.), as those provisions and regulations may be amended from time to time, are made a part of this chapter by reference with the same force and effect as if they were specifically contained in this chapter. Whenever the provisions of this chapter are more restrictive than correlative state provisions, this chapter shall prevail. (Ord. 3943 § 5, 1999; prior code § 17.75.020)
