@@ -1,0 +1,3 @@
+# 3.24.900 Administrative costs of system.
+
+All administrative costs of the retirement system, as determined and approved by the board, including staff salaries and indirect labor costs, shall be borne by and paid from the retirement fund. The payment of costs of staff salaries and indirect labor from the retirement fund shall be subject to such limitations on said costs as may be agreed upon by the city and the employee organizations representing members of this system and set forth in the appropriate memoranda of agreement. Costs for staff salaries and indirect labor in excess of said limitations, if any, shall be paid by the city. (Prior code § 2904.90; Ord. 23433.)
