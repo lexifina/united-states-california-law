@@ -1,0 +1,3 @@
+# 6.08.040 License—Late penalty.
+
+Penalties, which shall be established by the City Council by resolution, shall be added to the license fees established by the City Council by resolution for dogs and cats, if the required tag for a dog or cat is secured more than sixty (60) days subsequent to the required renewal date; provided, that no penalty shall be added for the securing of any license secured within sixty (60) days after the date on which the dog or cat for which the license is secured becomes subject to the provisions of this Chapter, nor shall any penalty be added for a license secured within sixty (60) days after the applicant becomes the person responsible for the dog or cat for which the license is bought. (ORD-10-0017, § 1, 2010)
