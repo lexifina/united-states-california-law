@@ -1,0 +1,3 @@
+# (a) Report.
+
+The Director shall prepare a report on development agreement negotiations between the applicant and the City and County of San Francisco (City), which report shall be distributed to the Commission and Board of Supervisors, and shall be available for public review 20 days prior to the first public hearing on the proposed development agreement. Said report shall include, for each negotiation session between the applicant and the City: (1) an attendance list; (2) a summary of the topics discussed; and (3) a notation as to any terms and conditions of the development agreement agreed upon between the applicant and the City.
