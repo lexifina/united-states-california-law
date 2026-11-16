@@ -1,0 +1,5 @@
+# 1.15.480 Time limits on challenges to ballot materials—Primary and special elections.
+
+A. For primary and special elections the City Clerk shall make a copy of the material referred to in Section 13307 available for public inspection in the City Clerk’s office for a period of ten (10) calendar days immediately following the filing deadline for submission of those materials. Any person may obtain a copy of the materials from the City Clerk during normal business hours for use outside of the City Clerk’s office. The City Clerk may charge a fee to any person obtaining a copy of the material. The fee may not exceed the actual cost incurred by the City Clerk in providing the copy.
+
+B. During the ten (10) calendar day public examination period provided by this Section, any voter of the jurisdiction in which the election is being held, or the elections official, may seek a writ of mandate or an injunction requiring any or all of the materials to be amended or deleted. The writ of mandate or injunction request shall be filed no later than the end of the public examination period. (ORD-23-0049 § 2(Exh. A), 2023)
