@@ -1,0 +1,3 @@
+# 10.56.050 Liability for damage.
+
+Any person, firm or agency granted a special permit, as provided in Section 10.56.040, shall be liable for all damages to any street, highway, bridge, or appurtenances thereto, including, but not limited to, guardrails, signs, traffic signals, streetlights, street trees and similar facilities, resulting from the operation, driving or moving of any vehicle which exceeds any of the limitations imposed by Division 15 of the California Vehicle Code. The permittee shall hold the City harmless from any liability occasioned by or resulting from operations under the special permit. (Prior code § 3470.7)
