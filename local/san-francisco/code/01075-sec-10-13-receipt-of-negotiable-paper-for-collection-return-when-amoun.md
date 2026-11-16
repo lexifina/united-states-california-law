@@ -1,0 +1,5 @@
+# SEC. 10.13. RECEIPT OF NEGOTIABLE PAPER FOR COLLECTION – RETURN WHEN AMOUNT IS INSUFFICIENT.
+
+In the event that the negotiable paper tendered under the provisions of the two preceding sections is insufficient in amount, or deficient in any other respect, it shall be returned to its sender not later than the next business day after its receipt. Each department and office shall maintain a register in which shall be chronologically recorded each item so returned. There shall also be recorded in the register the date, amount, identity of the negotiable paper, name and address of the sender, and the date and reason for its return.
+
+> (Ord. No. 2334(1939), Sec. 1)
