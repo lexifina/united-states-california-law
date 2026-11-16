@@ -1,0 +1,4 @@
+# 14.14.030 Public walkways occupancy permit—Application.
+
+A person desiring to occupy a public walkway under this Chapter shall file an application for such authorization with the City. The applications shall be on a form provided by the City or accessible from the City's website and shall be signed by the permittee or his/her duly authorized agent. Any person signing the application as an agent shall furnish a written authorization executed by the permittee designating the person signing the permit as the permittee's duly authorized agent for
+such purpose. Such authorization will remain in full force and effect until revoked by a written document signed by the permittee and filed with the City. Such application shall be accompanied by plans satisfactory to the City, which show in detail the proposed obstruction and method of securing it to public property including public infrastructure. (ORD-24-0002 § 14, 2024)
