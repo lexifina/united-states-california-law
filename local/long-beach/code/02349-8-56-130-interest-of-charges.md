@@ -1,0 +1,3 @@
+# 8.56.130 Interest of charges.
+
+If the amount of the charges as determined by the Board of Examiners, Appeals and Condemnation has not been paid within thirty (30) days of its decision, the payment shall thereupon become delinquent and a lien against the real property and the amount so determined shall thereafter bear interest at the rate of twelve percent (12%) per annum until paid. If no hearing is demanded as to the reasonableness of the charges, the payment shall become delinquent and a lien against the real property thirty (30) days after the notice of the charges for abatement is served by the Building Official; and such amount shall thereafter bear interest at the rate of twelve percent (12%) per annum until paid. (Ord. C-6104 § 1 (part), 1984)
