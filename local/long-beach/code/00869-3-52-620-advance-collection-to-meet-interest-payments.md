@@ -1,0 +1,3 @@
+# 3.52.620 Advance collection to meet interest payments.
+
+If it appears to the City Council that, according to the dates when taxes are collected in the City, there will be an insufficient amount on hand to pay the interest when due according to the method of collection provided by this Subdivision, the City Council may direct that such interest or some portion of it be collected in the year preceding that in which the same would otherwise be collected, and thereupon such interest or portion thereof shall be extended on the rolls for such preceding year and be due and collected therein. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
