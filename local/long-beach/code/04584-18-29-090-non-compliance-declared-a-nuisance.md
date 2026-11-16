@@ -1,0 +1,4 @@
+# 18.29.090 Non-compliance declared a nuisance.
+
+Failure to comply with any of the applicable requirements of this Chapter shall constitute a
+public nuisance that may be abated by a civil or criminal action, including the imposition of an administrative citation and penalties in accordance with Chapter 9.65 of this Code and recovery of administrative costs and fees incurred by the City in accordance with Chapter 9.37 of this Code. Any violation of this Chapter may be enforced by any method provided by this Code for the abatement of nuisances. The administrative citation process described herein does not preclude the City from recovering any other Code violation or nuisance abatement costs incurred by the City in performing its enforcement efforts relating to vacant lots. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-17-0025 § 1, 2017)
