@@ -1,0 +1,3 @@
+# 16.58.030 No-Strike Pledge requirement for Concession Operations.
+
+Prior to the execution of any new Concession Contract or Concession Contract Amendment with a Concessionaire, and as a condition precedent to such execution by the City, the Concessionaire shall have: (i) signed a labor peace agreement with each Labor Organization seeking to represent Concession Workers at the premises covered by the Concession Contract, and (ii) submitted to the City a copy of such labor peace agreement, executed by all of the parties. Each labor peace agreement must contain a No-Strike Pledge. (ORD-13-0030, § 1, 2013)
