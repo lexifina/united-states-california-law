@@ -1,0 +1,3 @@
+# 20.10.010 Dedication requirements for public street rights-of-way.
+
+As a requirement of approval of a subdivision map, a subdivider shall make provisions for dedication of necessary public rights-of-way and necessary easements within or adjacent to the subdivision as required by the Planning Commission or the Zoning Administrator in accordance with the design standards of this part. The dedication requirements shall not be waived unless the Planning Commission or the Zoning Administrator finds that such dedication will not be necessary for present or future usage. (ORD-23-0051 § 1(Exh. A), 2023)
