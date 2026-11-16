@@ -1,0 +1,3 @@
+# 18.20.190 Abatement charges.
+
+When a building has been demolished, altered or repaired by the Building Official at City expense as authorized by Section 18.20.150, or when the owner is responsible for incidental enforcement costs as provided by Section 18.20.180, the Building Official shall prepare a sworn statement showing the costs thereof. The Building Official shall thereupon give notice of the amount of such charges in the same manner as elsewhere provided in this chapter for service of notices. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
