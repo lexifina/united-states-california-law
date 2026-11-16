@@ -1,0 +1,5 @@
+# Exceptions:
+
+1. Except for unreinforced masonry buildings or structures, any existing lateral load-carrying structural element whose demand-capacity ratio with the addition is not more than 10 percent greater than its demand-capacity ratio with the addition ignored shall be permitted to remain unaltered. For purposes of calculating demand-capacity ratios, the demand shall consider applicable load combinations with design lateral loads or forces in accordance with Sections 1609 and 1613 of the California Building Code. For purposes of this exception, comparisons of demand-capacity ratios and calculation of design lateral loads, forces and capacities shall account for the cumulative effects of additions and alterations since original construction.
+
+2. Buildings of Group R occupancy with not more than five dwelling units used solely for residential purposes where the existing building and the alteration together comply with the conventional light-frame construction methods of the California Building Code or the provisions of the California Residential Code. (ORD-22-0033 § 1(Exh. A), 2022)
