@@ -1,0 +1,3 @@
+# 8.60.220 Billing—Establishment of procedures.
+
+The Director of Public Works is authorized to determine and establish such rules, procedures and methods as may be necessary or desirable to the implementation of Sections 8.60.200 through 8.60.230, and so as to provide for circumstances or situations for which no specific provision is included in Sections 8.60.200 through 8.60.230, and shall determine the interval for billing of such refuse collection service charges; provided that such billings shall not be less frequent than every four (4) months. (Ord. C-5595 § 1 (part), 1980: prior code § 5220.9(c))
