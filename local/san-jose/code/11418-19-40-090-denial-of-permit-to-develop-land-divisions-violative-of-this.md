@@ -1,0 +1,7 @@
+# 19.40.090 Denial of permit to develop - Land divisions violative of this title.
+
+A. The city shall not issue any permit or grant any approval necessary to develop any real property which has been divided, or which has resulted from a division in violation of the provisions of the Subdivision Map Act or of the provisions of this title if it finds that development of such real property is contrary to the public health or the public safety. The authority to deny such a permit or such approval shall apply whether the applicant therefor was the owner of record of the real property at the time of such violation or whether the applicant therefor is either the current owner of record or a vendee of the current owner of record pursuant to a contract of sale of the real property with, or without, actual or constructive knowledge of the violation at the time of the acquisition of his interest in such real property.
+
+B. If the city issues a permit or grants approval for the development of any such real property, it may impose those conditions that would have been applicable to the division of the property at the time the applicant acquired his interest in such real property, and which had been established at such time by the Subdivision Map Act or local ordinance enacted pursuant thereto, except that if a conditional certificate of compliance has been filed for record under the provisions of subsection B. of Section 19.40.100, only such conditions stipulated in that certificate shall be applicable.
+
+(Prior code § 9288; Ords. 18570, 19215.)
