@@ -1,0 +1,3 @@
+# A. Legal Non-Conforming Status.
+
+A use, structure, or site feature shall be designated as having Legal Non-Conforming status if it was lawfully established under the regulations of the jurisdiction in which it was located at the time of its establishment and has continuously remained in compliance with all terms and conditions imposed upon the use, structure, or site feature upon its establishment or imposed upon it any time thereafter, based on evidence provided by the property owner, tenant, or applicant. Legal Non-Conforming status shall also be assigned if non-conformities were created by a public improvement, such as a street widening project.
