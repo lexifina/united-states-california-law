@@ -1,0 +1,3 @@
+# SEC. 3-558. EFFECT OF CERTAIN AMENDMENTS.
+
+Certain amendments of this article have been effected by Ordinance No. 69-60. Any of such amendments to the contrary notwithstanding, every person having membership status in the System on the day preceding the effective date of such ordinance shall receive, upon his subsequent retirement for service or disability, a retirement allowance which shall be not less in amount than that to which he would have been entitled under this article as it read immediately prior to the effective date of such ordinance. The amendments of this article effected by such ordinance shall not operate to increase any pension or allowance in effect prior to the effective date of such ordinance. (Added Ord. 69-60, 1969).
