@@ -1,0 +1,7 @@
+# SEC. 25.1. UNDERGROUND STREET LIGHTING FACILITIES TO BE SHOWN ON PLANS, ETC., FOR NEW STREETS, SUBDIVISIONS.
+
+The Director of Public Works shall require that underground street lighting facilities, including standards, all associated wires, cables, conduits, junction boxes, services, and all connections therewith satisfactory to the Public Utilities Commission, be included in all plans, maps, plats and specifications, for the opening of new streets, tracts, districts or subdivisions, except when arrangements have been made by the Public Utilities Commission for installation of adequate overhead street lighting facilities on utility poles.
+
+> (Ord. No. 168-58, Sec. 1)
+
+---
