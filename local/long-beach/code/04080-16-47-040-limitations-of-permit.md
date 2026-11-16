@@ -1,0 +1,3 @@
+# 16.47.040 Limitations of permit.
+
+A commercial use permit will permit the business to pick up customers at the terminal in a designated and signed van, or other motor vehicle, but no nontenant rental car business shall operate more than two (2) designated motor vehicles on Airport property at the same time when both vehicles are needed to pick up or deliver customers to the Airport. Such businesses may have more than two (2) vehicles on Airport property at the same time if a need therefor is demonstrated to the Airport Manager and the Airport Manager grants prior written permission therefor to such business. (Ord. C-6508 § 1 (part), 1988)
