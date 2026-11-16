@@ -1,0 +1,3 @@
+# E. Design.
+
+The design shall be attractive so as to present a positive image of Long Beach to the traveling public, shall be appropriate to transient occupancy without conversion to long-term occupancy (more than thirty (30) consecutive days), and, where appropriate, shall contribute to an active retail frontage by providing stores, coffee shops or convenience retail on the ground story of major streets. Enriched materials, roof overhangs, windows and doors with jams and sills, architectural protrusions and other detailing and lush landscaping are desirable in making the design attractive. All designs shall also comply with the privacy standards of Section 21.31.240.
