@@ -1,0 +1,5 @@
+# 5.30.060 Permit—Revocation.
+
+A. Whenever the city manager finds that the holder of a permit under this chapter has violated any of the conditions or provisions of this chapter, or any other ordinance or law pertaining to his operations, or that the permit was obtained by misrepresentations, that he has failed to maintain the bond required by this chapter, or that said auction is being conducted in a manner which will be injurious to the peace, health, safety or welfare of the people of the city, he may revoke said permit upon giving the holder thereof forty-eight hours’ previous notice in writing by personal service upon him or upon the auctioneer conducting said auction, or by mail addressed to him at his place of business in the city, or the place where said auction is being conducted as shown on his application.
+
+B. It is unlawful for any person, firm or corporation to conduct an auction sale as defined in subsection A of Section 5.30.010 after his permit to do so has been revoked. (Prior code § 7.24.050)
