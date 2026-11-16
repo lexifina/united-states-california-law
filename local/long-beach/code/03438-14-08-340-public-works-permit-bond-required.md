@@ -1,0 +1,3 @@
+# 14.08.340 Public works permit—Bond required.
+
+In addition to the requirements set forth under Section 14.08.050, for excavations adjacent to the right-of-way, Permittee shall furnish a bond in an amount of one hundred and twenty-five percent (125%) of the total estimated cost of restoring the right-of-way to its original condition in the event of a failure of the lateral supports in the excavation site, as determined by the City Engineer. The bond may be a cash deposit, security equivalent to cash, or surety bond, provided in accordance with regulations issued by the City pursuant to Section 2.84.040. (ORD-19-0032 § 10, 2019; ORD-15-0003 § 6, 2015)
