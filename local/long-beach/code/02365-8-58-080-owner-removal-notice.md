@@ -1,0 +1,3 @@
+# 8.58.080 Owner removal notice.
+
+Every owner served with a notice or order to remove graffiti who upon his own account removes the graffiti from his lot shall upon completion of the work immediately give written notice thereof to the Building Official. Such notice shall be either delivered or mailed to the office of the Building Official. Upon receipt of such notice the Building Official shall cause the lot to be inspected, and if no graffiti exists thereon he shall issue the owner a certificate so stating. If graffiti still exists on the lot, he shall cause it to be removed and the cost will be assessed against the owner and tenant and become a lien on the property as if no such notice of removal was received from the owner. (Ord. C-6769 § 1 (part), 1990)
