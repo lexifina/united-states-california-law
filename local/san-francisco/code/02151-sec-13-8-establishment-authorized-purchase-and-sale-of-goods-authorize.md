@@ -1,0 +1,7 @@
+# SEC. 13.8. ESTABLISHMENT AUTHORIZED; PURCHASE AND SALE OF GOODS AUTHORIZED.
+
+Pursuant to the authority of Section 4025 of the Penal Code of California, the Sheriff is hereby authorized to establish, maintain and operate a store in each of the County Jails maintained by the City and County, and for such purpose to purchase food, confectionery, tobacco users' supplies, postage, writing materials and toilet articles and supplies out of such funds as may be set aside for such purposes; and to sell such goods, articles and supplies to the prisoners confined in the jail.
+
+- (Bill No. 872, Ord. No. 7.061(C.S.), Sec. 1)
+
+---
