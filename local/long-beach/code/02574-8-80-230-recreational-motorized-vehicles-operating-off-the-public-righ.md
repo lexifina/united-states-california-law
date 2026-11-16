@@ -1,0 +1,3 @@
+# 8.80.230 Recreational motorized vehicles operating off the public right-of-way.
+
+No person shall operate or cause to be operated any recreational motorized vehicle off a public right-of-way in such a manner that the sound level emitted therefrom violates the provisions of Sections 8.80.150 and 8.80.170. This Section shall apply to all recreational motorized vehicles, whether or not duly licensed and registered, including, but not limited to, commercial or noncommercial racing vehicles, motorcycles, go-carts, amphibious craft, campers, and dune buggies, but not including motorboats. (Ord. C-5371 § 1 (part), 1977: prior code § 4430.9(c))
