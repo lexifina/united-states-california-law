@@ -1,0 +1,3 @@
+# 13.44.190 Water pollution prohibited.
+
+No person shall throw, discharge or otherwise deposit or cause or permit to be placed into the waters of any fountain, pond, lake, stream, bay, pool or any body of water in or adjacent to any city park, or any tributary stream, storm sewer, sanitary sewer or drain flowing into such waters, any substance, matter or thing, liquid, solid or gas, which materially impairs the usefulness of such water for persons or the habitability of such water for any animal, bird, fish or reptile which drinks, swims in or otherwise uses said water. (Prior code § 4402.12; Ords. 18841, 23170.)
