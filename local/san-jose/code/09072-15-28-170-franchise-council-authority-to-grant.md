@@ -1,0 +1,5 @@
+# 15.28.170 Franchise - Council authority to grant.
+
+Whenever it deems such to be for the public good, the council, subject to other provisions of this chapter, may and is hereby empowered to grant, by ordinance, to any person, whether operating under an existing franchise or not a nonexclusive franchise to operate or carry on the business of distributing to people in the city, or to people in a certain area or areas in the city, television signals or radio signals by means of a cable system, and/or to construct, install or maintain within specified public streets in the city, or within other specified public property of the city, or, subject to approval of the owner of such private area, within any privately owned area in the city which has not yet become a public street but which is designated or delineated as a proposed public street on any tentative subdivision map which has been approved by the city, any equipment or facilities for distributing television signals or radio signals by means of a cable system.
+
+(Prior code § 10122.3; Ord. 22101.)
