@@ -1,0 +1,5 @@
+# 3.52.5221 Application of California Streets and Highways Code with respect to special taxes—Filings.
+
+A. Upon a determination by the legislative body that the requisite two-thirds ( $\frac{2}{3}$ ) of votes cast in an election held pursuant to Section 3.52.5217 are in favor of levying the special tax, the City Clerk shall record or cause to be recorded the notice of special tax lien provided for in Section 3114.5 of the California Streets and Highways Code, whereupon the lien of the special tax shall attach as provided in Section 3115.5 of the California Streets and Highways Code. The notice of special tax lien shall be recorded in the office of the County Recorder in each County in which any portion of the district is located.
+
+B. Division 4.5 (commencing with Section 3100) of the California Streets and Highways Code applies with respect to any special tax levied pursuant to this Division. This Division is a "principal act" as that term is defined in Section 3100 of the California Streets and Highways Code. (Ord. C-6611 § 1, 1989)
