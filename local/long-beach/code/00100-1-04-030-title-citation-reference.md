@@ -1,0 +1,3 @@
+# 1.04.030 Title—Citation—Reference.
+
+This recodified Code shall be known as the "Long Beach Municipal Code" and it shall be sufficient to refer to said Code as the "Long Beach Municipal Code" in any prosecution for the violation of any provision thereof or in any proceeding at law or equity. It shall be sufficient to designate any ordinance adding to, amending, correcting or repealing all or any part or portion thereof as an addition to, amendment to, correction or repeal of the "Long Beach Municipal Code." Further reference may be made to the titles, chapters, sections and subsections of the Long Beach Municipal Code and such references shall apply to that numbered title, chapter, section or subsection as it appears in this Code. (Ord. C-5831 § 1 (part), 1982)
