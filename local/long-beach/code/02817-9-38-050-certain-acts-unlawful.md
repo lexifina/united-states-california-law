@@ -1,0 +1,3 @@
+# 9.38.050 Certain acts unlawful.
+
+No person shall enter, occupy or use any part or area of any office, building, facility or service yard of the Department of Public Works to which the entry, access, occupancy or use has been withdrawn or limited by the City Manager pursuant to Section 9.38.030 unless a valid pass has been first obtained and is in the immediate possession of such person. The entry into or occupancy or use of any restricted area of the offices, buildings, facilities or service yards of the Department of Public Works without appropriate permission or in violation of any regulation issued pursuant to this Chapter is a misdemeanor. (Ord. C 5765 § 1 (part), 1981: prior code § 7496.4)
