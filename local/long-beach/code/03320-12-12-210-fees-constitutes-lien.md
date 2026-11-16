@@ -1,0 +1,4 @@
+# 12.12.210 Fees—Constitutes lien.
+
+Each and all of the fees required by this Chapter to be paid to the Director shall constitute a lien
+upon the well and related production equipment for which permits provided for in this Chapter are required, and upon the property on which the well is situated. The lien for any fee for the drilling permit shall attach when the work is commenced in connection with the operation for which the permit is required, and the lien for any fee for the well permit shall attach on the first (1st) day of July of the fiscal year for which the permit is required. Each lien shall have the effect of an execution duly levied against all such property on which the lien exists, and shall remain until the fee is paid or the property sold in payment thereof. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 2 (part), 1980: prior code § 3300.20)
