@@ -1,0 +1,3 @@
+# 13.04.580 San Antonio Street.
+
+The official plan lines on San Antonio Street between Twenty Fourth Street and King Road shall be and are those official plan lines designated and delineated upon that certain map entitled: "Official Plan Line Map, being a Part of the Street and Highway Plan of the Master Plan of the City of San José, showing and delineating the Official Plan Lines of San Antonio between Twenty Fourth Street and King Road." Said map is on file in the office of the city clerk, and said map together with all notations, information and data contained thereon, is hereby made a part of this section as if fully set forth herein; reference 15 hereby made to said map for full particulars regarding the matters shown thereon. (Prior code § 7104.53.)
