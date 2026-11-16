@@ -1,0 +1,3 @@
+# 8.40.040 Dating of food.
+
+All foods, other than tamales, intended to be sold hot and which are required to be kept hot or cold to prevent spoilage shall be marked to show the name of the day on which such food is placed on the mobile food vending vehicle. All foods, including tamales, which have been heated in the mobile food vending vehicle and which have not been sold on the day for which they are dated shall not be sold on subsequent days and shall be disposed of in a manner approved by the Health Officer. No such food shall be rewrapped, repackaged or redated. Plate lunches and cream pastries are prohibited from sale on mobile food vending vehicles. (Prior code § 5510.26)
