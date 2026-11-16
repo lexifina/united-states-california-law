@@ -1,0 +1,3 @@
+# 5.20.040 Permit—Application—Fee.
+
+Eligible organizations desiring to obtain a permit to conduct bingo games in the City shall file an application in writing therefor in the office of the Director of Financial Management. The application shall be accompanied by a fee determined by the City Council by resolution, one-half (½) of which is refundable if the application is denied. The issuing authority shall be the Chief of Police. The permit issued shall be for a term of one (1) year from the date of issuance, subject to renewal and an annual fee determined by the City Council by resolution. (ORD-10-0014, § 6, 2010; Ord. C-7423 § 16, 1996: Ord. C-6260 § 1 (part), 1986)
