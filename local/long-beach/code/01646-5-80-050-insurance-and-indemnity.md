@@ -1,0 +1,8 @@
+# 5.80.050 Insurance and indemnity.
+
+A. The applicant shall file with the Director of Financial Management insurance as prescribed in regulations issued by the City Manager pursuant to Section 2.84.040.
+B. The applicant shall maintain the insurance in full force and effect during the time any vehicles are operated pursuant to a permit issued under this Chapter. Failure to maintain such insurance shall be cause for suspension and revocation of a permit pursuant to Section 5.80.100.
+
+C. Prior to the issuance or renewal of a permit, the applicant or permittee shall execute an indemnity agreement on a form provided by the City which provides that, by the acceptance or use of the permit, permittee shall defend, indemnify and hold harmless the City, its officials, agents, and employees from and against any and all claims, demands, damage, causes of action, proceedings, loss, liability, costs and expenses (including reasonable attorney fees) (collectively in this Subsection, "claim") alleging injury to or death of persons or damage to property and that such injury, death or damage arises from or is attributable to or caused by the operations conducted pursuant to said permit and provides that permittee shall notify the City of any claim within ten (10) days.
+
+D. No person shall operate or permit the operation of any vehicle described in this Chapter unless there is, on file, insurance as prescribed in regulations issued by the City Manager pursuant to Section 2.84.040. (Ord. C-7934 § 12, 2004; Ord. C-7277, § 2, 1994; Ord. C-6317 § 1 (part), 1986; Ord. C-6305 § 1, 1986; Ord. C-6260 § 1 (part), 1986)
