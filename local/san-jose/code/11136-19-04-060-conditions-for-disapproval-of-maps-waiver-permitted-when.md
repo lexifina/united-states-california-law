@@ -1,0 +1,5 @@
+# 19.04.060 Conditions for disapproval of maps - Waiver permitted when.
+
+Whenever a tentative parcel or final map fails to comply with any of the requirements or conditions imposed by the Subdivision Map Act or this title (and in the case of a parcel map or final map, applicable at the time of approval of the tentative map), such maps shall be disapproved by the person or body authorized to approve such maps, provided that such disapproval shall be accompanied by a finding identifying the requirements or conditions which have not been met or performed; provided, that when such failure to comply occurs because of technical and inadvertent error which, in the determination of the director in the case of a tentative map, the city engineer in the case of a parcel map, and the city engineer or the city council on appeal in the case of a final map, does not materially affect the validity of the particular map in question, such failure to comply may be waived, and the map may be approved.
+
+(Prior code § 9205.1; Ords. 18750, 26386.)
