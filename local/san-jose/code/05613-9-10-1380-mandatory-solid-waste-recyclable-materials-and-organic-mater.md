@@ -1,0 +1,13 @@
+# 9.10.1380 Mandatory solid waste, recyclable materials, and organic materials collection.
+
+A. The Owner of a Commercial Premises or the Generator of Solid Waste at such Premises or the agent of the Owner or Generator shall subscribe to and pay for Solid Waste, Recyclable Materials, and Organic Materials collection services provided by a Solid Waste Collector authorized to provide Commercial Solid Waste collection services pursuant to Section 9.10.1350.
+
+B. The minimum level of service to which the Owner, Generator or agent shall subscribe shall be the number and size of Solid Waste containers suitable for Garbage collection and the frequency of collection which is necessary for the removal and disposal of all Solid Waste generated at the Premises, which shall be not less than one (1) time per week.
+
+C. The minimum level of service necessary for the collection of all Solid Waste, Recyclable Materials, and Organic Materials generated at any Commercial Premises in a seven (7)-day period shall be determined by the Owner, Generator or agent and the Solid Waste Collector. In the event the Owner, Generator or agent and the Solid Waste Collector do not agree on the minimum level of service necessary, such determination shall be made by the Director or the Health Officer and shall be a minimum of thirty-two (32) gallons of Recycling collection service and thirty-two (32) gallons of organics Recycling collection service for every one (1) cubic yard of Solid Waste generated per week. In other words, for every two (2) cubic yards of Solid Waste generated per week, there must be at least sixty-four (64) gallons of Recycling collection service and sixty-four (64) gallons or organics Recycling collection service per week. The Director or their designee may grant exemptions to this requirement if the business can demonstrate that they do not produce thirty-two (32) gallons of Organic Material or thirty-two (32) gallons of Recycling per week.
+
+D. The Director or their designee shall have the right to review the number and size of a Commercial Premises' containers and frequency of collection to evaluate adequacy of capacity provided for each type of collection service for proper separation and containment of materials. The responsible party of the commercial business shall adjust their service level for their collection services as requested by the Director or their designee.
+
+E. Nothing in this Chapter prohibits an Owner or a Generator of a commercial business from preventing or reducing discarded materials generation, managing Organic Material on site, or using a Community Composting site pursuant to 14 CCR Section 18984.9(c).
+
+(Ords. 24315, 24684, 24718, 26625, 30684.)
