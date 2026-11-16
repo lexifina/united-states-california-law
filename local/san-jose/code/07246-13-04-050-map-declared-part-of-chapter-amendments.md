@@ -1,0 +1,5 @@
+# 13.04.050 Map declared part of chapter - Amendments.
+
+The adoption of the aforesaid street and highway plan shall in all particulars have the full force and effect provided by law, and specifically by the provisions of the Conservation and Planning Act of the state. Said street and highway plan is set forth on that certain map entitled: "Major Street and Highway Plan, San José and Vicinity," being a part of the master plan of the city. Said map, together with all notations, information and data contained thereon, is hereby made a part of this chapter. Any amendments to said map shall be set forth on a series of section maps, each of which shall be entitled: "Section _______ of the Major Street and Highway Plan." Said section maps, together with all notations, information and data contained thereon, shall be made a part of this chapter. The city council hereby declares it to be its intention to amend this chapter from time to time by including therein such additions to the street and highway plan as public necessity and convenience may require.
+
+(Prior code § 7104.)
