@@ -1,0 +1,3 @@
+# D. Rent Increase Frequency Limit.
+
+Not more than one (1) Rent increase, including the Annual General Increase, any increase allowed under Chapter 13 of the Regulations, and any increase authorized by a final decision after a Petition may be imposed in any twelve (12)-month period. An increase in Rent authorized by a decision on a Petition filed pursuant to Section 17.23.350 C. or Part 8 of this Chapter may be imposed after notice has been provided pursuant to California Civil Code Section 827, if the decision states that the initial increase is exempt from the twelve (12) month interval requirement under this Section.
