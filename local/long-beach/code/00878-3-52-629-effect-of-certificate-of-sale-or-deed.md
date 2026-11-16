@@ -1,0 +1,5 @@
+# 3.52.629 Effect of certificate of sale or deed.
+
+If any parcel of land is sold for the nonpayment of taxes and of any installment of any assessment thereon, or of the penalties, interest or costs on the same, or for the nonpayment of any installment of the assessment or of the penalties,
+
+interest or costs on the same, any certificate of such sale and deed issued pursuant thereto is primary evidence of the regularity of all proceedings had prior thereto, and shall be conclusive evidence of all things of which Bonds issued upon the security thereof are conclusive evidence, and prima facie evidence of the regularity of all proceedings subsequent to the issuance of the Bonds, and such deed conveys to the grantee the absolute title to the lands described therein, free of all encumbrances, except the lien for other State, County and City taxes and unpaid installments, interest and penalties under the same proceeding and except all public improvement assessments which may have priority thereover. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
