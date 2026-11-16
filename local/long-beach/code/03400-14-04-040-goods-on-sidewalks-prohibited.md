@@ -1,0 +1,9 @@
+# 14.04.040 Goods on sidewalks prohibited.
+
+A. Except as provided in Chapters 5.73 and 14.14 herein, no person shall use any public sidewalk, public street, or that space between the public sidewalk and curb commonly known as parkway, or any space above any portion thereof, for displaying for sale, or for any other purpose, any goods or any other articles; or leave any goods, boxes, trucks, barrels, trunks or any other article or thing upon any public sidewalk, public street, or that space between the public sidewalk and curb commonly known as parkway, or any space above any portion thereof.
+
+B. Except as provided in Chapters 5.73 and 14.14 herein, no person shall use any public sidewalk or unimproved public walkway or that space between the public sidewalk and curb commonly known as parkway, or any space above any portion thereof, for displaying for sale, or for any other purpose, any goods or any other articles; or leave any goods, boxes, truck, barrels, trunks or any other article or thing upon any public sidewalk, or that space between the public sidewalk
+
+and curb commonly known as parkway, or any space above any portion thereof, for a longer time than is necessary for the removal thereof from the transporting vehicle, into the place of business or residence to which the same is intended to be removed, or from the place of business or residence to the transporting vehicle to which the same is intended to be removed, and in no case shall said items be left in place for more than sixty (60) minutes subject, however, to the following exception and that set out in Section 14.04.050:
+
+This Section shall not apply to electrical or other signs, garbage, waste, trash, awnings, balconies and other building projections otherwise regulated by this Code. (ORD-24-0002 § 13, 2024; Ord. C-6659 § 1, 1989: Ord. C-6347 § 2, 1987: Ord. C-5591 § 1 (part), 1980: prior code § 7532 (part))
