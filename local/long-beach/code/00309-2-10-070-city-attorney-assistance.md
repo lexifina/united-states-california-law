@@ -1,0 +1,3 @@
+# 2.10.070 City Attorney assistance.
+
+The City Attorney shall work closely with and advise the volunteer coordinator as to all matters relating to the volunteer program. Among other things, he/she shall cause the preparation of a concise statement of the City's legal position and responsibility relating to volunteers, which statement shall be available to all volunteers for their information. He/she shall also prepare a general purpose waiver form to be signed by all volunteers as a part of their indoctrination process and shall also assist in the preparation of all agreements entered into by the City relating to the use of volunteers. (Ord. C-7315 § 1, 1995)
