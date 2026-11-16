@@ -1,0 +1,3 @@
+# Chapter 18.49 shall apply to the repair, alteration, change of occupancy, addition and relocation of existing buildings and structures.
+
+K. Historical Building Code. The provisions of the California Historical Building Code adopted in Chapter 18.50 shall apply in permitting repairs, alterations and additions necessary for the preservation, restoration, reconstruction, rehabilitation, relocation or continued use of a qualified historical building or property when so elected by the private property owner. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
