@@ -1,0 +1,3 @@
+# 3.52.680 Repurchase of Bonds—Costs.
+
+The City Council may, by resolution, specify terms and conditions under which the City agrees to repurchase the Bonds. The City Council may secure a letter of credit or other instrument to secure payment or repurchase of any Bonds, and the resulting costs, including costs of initially securing, maintaining or making any payments arising from the exercise of a letter of credit or other instrument, may be treated as incidental expenses. The City Council may engage a remarketing agent and an indexing agent, subject to terms and conditions agreed to by the City Council, and the resulting costs may be treated as incidental expenses. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
