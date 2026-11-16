@@ -1,0 +1,4 @@
+# SEC. 7-307. APPLICATION FOR PERMIT.
+
+Every person desiring to engage in or conduct business as a seller within the city shall file with the Controller an application for a permit for each place of business. Every application for
+a permit shall be made upon a form prescribed by the Controller and shall set forth the name under which the applicant transacts or intends to transact business, the location of his place or places of business, and such other information as the Controller may require. The application shall be signed by the owner, if a natural person; in the case of an association, or partnership by a member or partner; in the case of a corporation, by an executive officer or some person specifically authorized by the corporation to sign the application, to which shall be attached the written evidence of his authority. (Orig. Ord. 3373; Am. Ord. 5308, 1958).
