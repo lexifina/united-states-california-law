@@ -1,0 +1,3 @@
+# 10.32.090 Enforcement hours/overnight parking prohibited.
+
+Preferential parking referenced in this Chapter shall be in effect and enforced on such days of the week and during such time periods as shall be determined by the City Council when designating each preferential parking district, provided that if the district is designated for overnight parking permits, the City Council shall, if it has not previously done so, thereupon adopt an ordinance providing that no vehicle shall be parked on any public street or alley within that area between the hours of two o’clock (2:00) a.m. and six o’clock (6:00) a.m. except as permitted by this Chapter. (Ord. C-6588 § 1 (part), 1989: Ord. C-5511 § 1 (part), 1979: prior code § 3410.610)
