@@ -1,0 +1,3 @@
+# 14.16.430 Advance of funds authorized when.
+
+The city council shall have the power to and may advance such amount as is required by the court to be deposited to obtain such immediate possession and use, and may reimburse the treasury for the amount so advanced from any assessment thereafter levied and collected from the sale of any bonds thereafter issued under the proceedings. Such amount may be advanced from either the general fund or from any fund available for the purpose of acquisition of public ways or property, or from any revolving fund created and administered as herein-after provided. (Prior code § 2600.15.)
