@@ -1,0 +1,11 @@
+# (a) Findings.
+
+(1) Indigenous peoples have lived upon this land since time immemorial. The City and County of San Francisco recognizes that the original inhabitants of the area now known as San Francisco were the Ramaytush Ohlone and that other neighboring tribes, like the Chochenyo Ohlone, Tamyen Ohlone, Karkin, Bay Miwok, Coast Miwok, and Patwin lived in the surrounding Bay Area. Despite the near decimation of indigenous peoples due to colonization and genocide, descendants of the original peoples continue to live in the Bay Area. The City especially recognizes and supports the campaign of the Muwekma Ohlone to become federally recognized, as reflected in Resolution No. 489-02.
+
+(2) San Francisco has a responsibility to oppose the systematic racism towards indigenous peoples in the United States, which perpetuates high rates of poverty and income inequality, exacerbates inequities in health and education, and contributes to numerous other social crises among Native Americans.
+
+(3) San Francisco recognizes the historic discrimination and violence inflicted upon indigenous peoples in the United States, including their forced removal from ancestral lands, and the deliberate and systematic destruction of their communities and culture. As a result of this forced removal, San Francisco has become home to one of the largest populations of urban Indians in the nation. The City values the progress our society has accomplished through their many contributions.
+
+(4) In 1977, a movement began to replace the Columbus Day holiday with a celebration known as Indigenous Peoples Day to recognize and commemorate the contribution of indigenous peoples to the United States and to condemn the atrocities that were committed against them. In 1992, the City of Berkeley, California became the first city to officially declare October 12 a “Day of Solidarity with Indigenous People” and symbolically renamed Columbus Day “Indigenous Peoples’ Day.” Since then, several states, cities, and towns have followed suit.
+
+(5) The San Francisco Human Rights Commission adopted and published a report titled “Discrimination by Omission,” written by a Native American Taskforce in 2007, that called for the City to recognize Indigenous Peoples Day.
