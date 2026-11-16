@@ -1,0 +1,7 @@
+# SEC. 3-546. DISABILITY RETIREMENT.
+
+(a) Retirement of a member for disability shall be made by the Retirement Board upon medical examination as follows: Any member while in the city-service, or within four months after the discontinuance of city-service, or while physically or mentally incapacitated for the performance of his duty, if such incapacity has been continuous from discontinuance of city-service, shall be examined by one or more physicians or surgeons selected by the Retirement Board, upon the Board's own motion, upon the application of the head of the office or department in which said member is employed, or upon the application of said member or of a person acting in his behalf, stating that said member is physically or mentally incapacitated for the performance of duty and ought to be retired provided he shall be credited with ten or more years of continuous city-service.
+
+(b) If such medical examination and other available evidence show, to the satisfaction of the Retirement Board, that the said member is physically or mentally incapacitated for the performance of duty and ought to be retired, the Retirement Board shall retire the said member for disability forthwith.
+
+(c) The Retirement Board shall secure such medical service and advice as may be necessary to carry out the purpose of this section and of Section 3-548, and shall pay for such medical service and advice such compensation as the Board shall deem reasonable. (Added Ord. 5313, 1958, based on former Section 2-837; Am. Ord. 5666, 1959).
