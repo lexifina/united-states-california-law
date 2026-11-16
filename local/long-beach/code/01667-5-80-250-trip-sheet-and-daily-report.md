@@ -1,0 +1,3 @@
+# 5.80.250 Trip sheet and daily report.
+
+The driver of every vehicle covered by this Chapter shall keep a complete and accurate record of each trip upon a daily trip sheet the form of which shall be approved by the City Manager, showing the time and place of origin and destination of the trip, the number of passengers carried, the mileage and the amount of fare collected and all telephone orders. This record shall be filed daily by the driver with the company by whom he is employed and such record shall be kept on file available for inspection by the City, or any of its agents or employees, for a period of not less than six (6) months. (Ord. C-6260 § 1 (part), 1986)
