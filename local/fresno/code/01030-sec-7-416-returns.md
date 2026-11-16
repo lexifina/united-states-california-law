@@ -1,0 +1,3 @@
+# SEC. 7-416. RETURNS.
+
+Each return filed by a seller shall show the total sales of property sold by him during the reporting period in respect of which he collected the tax hereby imposed. Each return filed by a purchaser shall show the total purchase price of the property purchased by him during the reporting period, in respect of which a tax is due under this article. All returns shall also show the amount of the taxes for the period covered by the return and such other information as the Controller deems necessary to the proper administration of this article. (Orig. Ord. 3669; Am. Ord. 5308, 1958).
