@@ -1,0 +1,4 @@
+# 14.16.440 Assessments or bonds to provide funds.
+
+In addition to the foregoing method for obtaining the amount necessary for such deposit required by the court in order that immediate possession and use may be had, the city council may make and levy an assessment, and issue and sell bonds as provided in Part 4 of this chapter. In such event, the city attorney shall report in writing to the city council the amount required to be so deposited. The city council may thereupon direct the superintendent of streets to make and file an assessment and diagram
+in which event proceedings shall be had in accordance with the preceding provisions of this Part 3 of Chapter 14.16, unless bonds are to be issued pursuant to Part 7, Plan C of this chapter, in which event proceedings shall be had as therein provided. (Prior code § 2600.16.)
