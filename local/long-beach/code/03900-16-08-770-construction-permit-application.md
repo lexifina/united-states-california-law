@@ -1,0 +1,3 @@
+# 16.08.770 Construction permit—Application.
+
+Except as provided in Section 16.08.780, only the fee owner of real property who resides upon the real property fronting on any waterway in the Long Beach Marina area may apply for and have issued to him a permit pursuant to Section 16.08.760 to construct and maintain a pier, float, or seawall mooring in front of and adjacent to the real property of the owner. Nothing contained in this Section shall be construed as creating an interest in property or the waters of the Long Beach Marina area which can be transferred or otherwise disposed of except in accordance with the provisions of Section 16.08.760. (Ord. C-5625 § 4 (part), 1980: prior code § 7224.3)
