@@ -1,0 +1,3 @@
+# 12.40.040 Jurisdiction and control.
+
+The director shall have full jurisdiction and control of the designation of types and varieties, planting, setting out, locating and placing of all trees, shrubs and plants in the streets, parks, parkways and public places of the city, and shall likewise have supervision, direction and control of the removal, relocation and replacement thereof; provided, however, that in making such determinations and exercising such control, he or she shall be limited to the trees, shrubs or plants designated on the then current official tree planting list. (Ord. 4122 § 1, 2003; prior code § 12.36.040)
