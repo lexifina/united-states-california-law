@@ -1,0 +1,3 @@
+# 8.76.150 Abatement by City—Charges—Collection.
+
+Upon receipt of such list the Tax Collector shall enter the charges shown thereon for each parcel of property upon the current tax roll and shall proceed to collect the charges in the same manner as municipal ad valorem taxes and penalties and interest for nonpayment thereafter shall attach as though such amounts were ad valorem taxes; provided, however, that no receipt for payment of ad valorem taxes appearing upon the tax roll as against a particular parcel shall be issued unless all such charges for nuisance abatement, and penalties thereon, entered upon that tax roll against the lot are first paid in full. (Ord. C-5354 § 1 (part), 1977: Ord. C-5225 § 1 (part), 1975: prior code § 4611.23 (b))
