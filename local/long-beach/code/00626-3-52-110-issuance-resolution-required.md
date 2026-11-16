@@ -1,0 +1,3 @@
+# 3.52.110 Issuance resolution—Required.
+
+The City Council, exercising the powers reserved to the City under the Constitution of the State of California and provisions of the Charter of the City, by resolution, may issue and sell revenue bonds when the public interest and necessity require; provided, however, that where the revenue bonds are to be issued for the purpose of any department of the City which has its own Board of Commissioners, the bonds, with the approval of the City Council expressed by resolution, may be issued and sold on behalf of the City by the Board of Commissioners of the department. (Ord. C-5971 § 1 (part), 1983: Ord. C-5618 § 2 (part), 1980: prior code § 2750)
