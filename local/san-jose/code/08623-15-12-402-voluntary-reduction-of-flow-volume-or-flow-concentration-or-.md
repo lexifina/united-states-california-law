@@ -1,0 +1,6 @@
+# 15.12.402 Voluntary reduction of flow volume or flow concentration or combination thereof.
+
+Whenever, between July 1st and October 1st of any calendar year, the five-day average hydraulic flow or BOD loading of the sewage treatment plant is determined to be within ninety-five percent of the aggregate operational capacity of the sewage treatment plant for a continuous period of not less than five days by the council of the City of San José or by the city manager pursuant to urgency declaration as hereinafter provided, then all industrial, commercial and residential users of the sewage treatment plant may be called upon to lessen voluntarily the
+interference or threatened interference with the operation of the sewage treatment plant posed by such hydraulic flows or BOD loadings by voluntarily reducing the volume of discharge or the concentration of discharge as requested by the city engineer.
+
+Such reduction should be calculated in accordance with a contingency plan to be known as the "Santa Clara Valley voluntary waste water conservation contingency plan" which shall be developed by a commission representing a broad cross-section of all users of the sanitary sewer system. Such commission may be appointed by the major within sixty days of the operative date of this section. (Ords. 20466, 20524.)
