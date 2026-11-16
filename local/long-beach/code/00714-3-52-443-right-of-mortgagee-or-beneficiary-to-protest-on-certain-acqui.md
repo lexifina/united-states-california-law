@@ -1,0 +1,3 @@
+# 3.52.443 Right of mortgagee or beneficiary to protest on certain acquisitions.
+
+If the proposed improvement includes the acquisition of any improvements constructed pursuant to the provisions of the Subdivision Map Act (commencing at Section 66410, California Government Code) and such improvements were financed, in whole or in part, from the proceeds of any loan secured by a mortgage or deed of trust upon any lands within the proposed assessment district, upon submission of evidence satisfactory to the City Council of the foregoing, the mortgagee or beneficiary under any such mortgage or deed of trust may protest in the same manner and to the same extent as the owner of such lands. (Ord. C-5971 § 1 (part), 1983)
