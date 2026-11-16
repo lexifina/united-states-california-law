@@ -1,0 +1,3 @@
+# 5.12.060 Alarm system permit—Application—Investigation.
+
+The Chief of Police shall conduct an appropriate investigation of the application for an alarm system permit. The permit shall be denied by the Chief of Police if the alarm system does not comply with the standards and regulations adopted pursuant to Section 5.12.110. Said permit shall be issued to the person possessing a permit to engage in business on the premises, or to the owner of such property, or to the owner or tenant of the property in the event such alarm system is installed on property used for residential purposes. (Ord. C-6260 § 1 (part), 1986)
