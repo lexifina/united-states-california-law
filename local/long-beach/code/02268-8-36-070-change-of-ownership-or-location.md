@@ -1,0 +1,6 @@
+# 8.36.070 Change of ownership or location.
+
+A. Any person who purchases any such business for which a permit has been obtained and is in force at the time of such sale may conduct and operate such business under such permit for a period of not to exceed thirty (30) days from and after the date of such sale, unless such permit is
+revoked or suspended as provided in this Chapter, and such purchaser shall, during the period of said thirty (30) days, apply for and obtain a permit in the manner provided by this Chapter; and provided further, that if any holder of any such permit changes or removes the location of his place of business, such holder may continue to conduct and operate such business under such permit for a period of not to exceed thirty (30) days from and after the date of such change or removal unless such permit is revoked or suspended as provided in this Chapter, and such holder shall, during the said period of thirty (30) days, apply for and obtain a permit in the manner provided by this Chapter.
+
+B. If such new permit is not applied for and obtained in the manner and within the time prescribed in this Section, such person shall be deemed to be conducting and operating such business without a permit from and after the expiration of such period of thirty (30) days. (Prior code § 5140.10)
