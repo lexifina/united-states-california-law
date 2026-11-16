@@ -1,0 +1,4 @@
+# 14.12.195 Maintenance of house connection sewer.
+
+All property owners shall maintain the house connection sewer from all points on their property to the public sewer. It is the responsibility of all property owners to repair any blockage of or damage to the house connection sewer. At the request of a property owner within the incorporated area, the city will repair that portion of the house connection sewer between the improved city right-of-way and the public sewer for a fee to be determined on a time and materials basis. At the request of a property owner in the unincorporated area where there is a connection to the city public sewer, the city will repair that portion of the house connection sewer between the
+right-of-way and the city public sewer for a fee to be determined on a time and materials basis. (Ord. 4740 § 1, 2013; Ord. 3939 § 6, 1999; Ord. 3667 § 1, 1995)
