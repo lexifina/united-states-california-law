@@ -1,0 +1,4 @@
+# 3.52.5618 Action to determine validity of bonds or special tax levy.
+
+Any action to determine the validity of bonds issued pursuant to this Division or the validity of any special taxes levied pursuant to this Division may be brought pursuant to Chapter 9 (commencing with Section 860 of Title 10 of Part 2 of the California Code of Civil Procedure) but shall,
+notwithstanding the time limits specified in Section 860 of the California Code of Civil Procedure, be commenced within thirty (30) days after the voters approve the issuance of the bonds or the special tax if the action is brought by an interested person pursuant to Section 863 of the California Code of Civil Procedure. Any appeal from a judgment in that action or proceeding shall be commenced within thirty (30) days after entry of judgment. (Ord. C-6611 § 1, 1989)
