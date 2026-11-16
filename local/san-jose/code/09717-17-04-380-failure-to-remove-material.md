@@ -1,0 +1,4 @@
+# 17.04.380 Failure to remove material.
+
+In addition to, or in lieu of, any other remedy the city may have, the director shall have the right to revoke or suspend the grading permit if the permittee or its contractors or subcontractors, agents, or employees doing work under the grading permit refuse to remove or fail to remove promptly any dirt, rock, refuse, or garbage that was dropped, deposited, placed, dumped, or spilled, thrown or has fallen off, or was tracked off any vehicle onto any street, highway, or public property of the City of San José by the permittee or its contractors or subcontractors, agents or employees doing work under the grading permit after a notice to permittee from the director to cease and desist from refusing to remove such material or failing to remove such material promptly.
+(Prior code § 8127; 17.04.280; Ord. 21719.)
