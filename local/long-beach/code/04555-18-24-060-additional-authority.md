@@ -1,0 +1,3 @@
+# 18.24.060 Additional authority.
+
+In addition to the enforcement remedies established in this chapter, the City shall have the authority to require the beneficiary, trustee, owner or owner of record of any property affected by this chapter, to implement additional maintenance and/or security measures including, but not limited to, securing any and all doors, windows or other openings, installing additional security lighting, increasing on-site inspection frequency, employment of an on-site security guard and/or other measures as may be reasonably required to secure and reduce the visual decline of the property. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
