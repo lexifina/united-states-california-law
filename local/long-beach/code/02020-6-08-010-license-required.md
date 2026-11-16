@@ -1,0 +1,9 @@
+# 6.08.010 License—Required.
+
+A. Dog license. No person responsible for any dog shall have such dog, male or female, over the age of four (4) months, within the City without at all times having upon such dog a collar or harness to which shall be securely fastened a tag as provided in this Chapter. Said tag may be issued at any time during the calendar year and may be issued for a period of twelve (12) months. The tag shall be obtained from the Director, inscribed with the letters and words "LONG BEACH" and with the serial number of the tag. The tax shall be sufficient only during the period for which the tag is issued.
+
+B. Cat license. No person responsible for any cat shall have such cat, male or female, over the age of four (4) months, within the City without at all times having upon such cat either a tag as provided in Subsection B.1. below, or a microchip as provided in Subsection B.2. below.
+
+1. Tag. The tag shall be securely fastened to a collar or harness as provided in this Chapter. Said tag may be issued at any time during the calendar year and may be issued for a period of twelve (12) months. The tag shall be obtained from the Director, inscribed with the letters and words "LONG BEACH" and with the serial number of the tag. The tag shall be sufficient only during the period for which the tag is issued.
+
+2. Microchip. In place of the tag and collar described in Subsection B.1. above, a person responsible for a cat may instead ensure that the cat bears an identifiable microchip. For the purposes of this Chapter, the term "microchip" shall mean the injection of an identification chip below the skin of an animal performed by a veterinarian, registered veterinary technician or other qualified staff. The person responsible for such cat shall obtain an annual license at such times and in the manner as specified in Section 6.08.030. (ORD-10-0017, § 1, 2010)
