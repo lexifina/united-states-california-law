@@ -1,0 +1,5 @@
+# 3.28.1449.11 Eligibility for subsequent disability retirement.
+
+Retirees reemployed under this Part 10A shall be eligible for service connected disability retirement under Section 3.28.1280 and for nonservice-connected disability retirement under Section 3.28.1290 where such disability occurs after reemployment. If not otherwise qualified under subsections A. or B. thereof for the purpose of this Part 10A, a former member of the Chapter 3.24 retirement system reemployed hereunder while on disability retirement and receiving a disability retirement allowance with accumulated contributions of five hundred dollars or more in the retirement fund shall be deemed a person reinstated within the meaning of Sections 3.28.1290.C., 3.28.420, 3.28.480.C., 3.28.480.F. and 3.28.420 as amended in Section 3.28.1320, notwithstanding that the disability retirement and disability retirement allowance continue, and neither cease nor are canceled, and there is no reinstatement from disability under Section 3.24.1290 or 3.24.1300.
+
+(Ord. 19839.)
