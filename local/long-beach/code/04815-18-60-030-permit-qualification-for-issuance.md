@@ -1,0 +1,3 @@
+# 18.60.030 Permit—Qualification for issuance.
+
+No moving permit shall be issued to any person unless the applicant therefore holds a valid unrevoked state house and building moving, wrecking contractor's license, and has filed with the City a bond or a liability or indemnity policy of insurance as required by the City for a building or structure mover's license. The provisions of this section shall not, however, be deemed to prohibit any general contractor or owner of any building or structure from obtaining a permit to move such building or structure from one location on a lot or parcel to a different location on the same lot or parcel. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
