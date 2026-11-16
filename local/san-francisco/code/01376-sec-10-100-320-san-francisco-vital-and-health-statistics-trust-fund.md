@@ -1,0 +1,7 @@
+# SEC. 10.100-320. SAN FRANCISCO VITAL AND HEALTH STATISTICS TRUST FUND.
+
+(a) Establishment of Fund. The San Francisco Vital and Health Statistics Trust Fund is established as a category two fund to accept deposits consisting of $1 out of each $2 fee imposed by existing law on birth, death, fetal death, marriage and marriage dissolution certificates, and collected by the Local Registrar, County Recorder or County Clerk, as the case may be.
+
+(b) Uses of Fund. Proceeds of this fund will defray the administrative costs of collecting these fees and other costs as follows: (1) administrative and personnel costs; (2) modernization of vital record operations, including improvement and automation of vital record systems; and (3) improvement in the collection and analysis of health-related death certificate information and other vital record analysis as appropriate.
+
+---
