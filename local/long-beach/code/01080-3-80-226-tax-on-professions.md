@@ -1,0 +1,3 @@
+# 3.80.226 Tax on professions.
+
+Every person engaged in the business of professions in the City of Long Beach shall pay an annual business license tax to the City consisting of a flat tax of two hundred forty-four dollars and fifty-eight cents ($244.58), plus an additional tax in the amount of nineteen dollars and five cents ($19.05) for each employee of such business based on its average number of employees (based upon CPI base year 2000). (Ord. C-7783 § 6, 2002: Ord. C-6837 § 4, 1990: Ord. C-6259 § 1 (part), 1986)
