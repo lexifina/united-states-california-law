@@ -1,0 +1,3 @@
+# 18.30.180 Alternative non-exclusive remedies.
+
+In addition to the remedies and penalties set forth herein, the City in its sole discretion, may also refer any qualifying property to the State Franchise Tax Board Substandard Housing Program to disallow income tax deductions claimed for interest, taxes, amortization, and depreciation related to substandard housing or to issue an Administrative Citation in accordance with Chapter 9.65 to any person or entity that violates the provisions of this Chapter. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
