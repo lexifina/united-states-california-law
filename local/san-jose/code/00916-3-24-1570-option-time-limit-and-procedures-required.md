@@ -1,0 +1,3 @@
+# 3.24.1570 Option - Time limit and procedures required.
+
+Each such member who is given the option hereinabove specified in Section 3.24.1560 must, if he desires to exercise said option and in order to exercise the same, file with the secretary of the retirement board a written statement, on a form to be furnished to him on his request by said secretary, declaring that he elects to exercise such option. The statement shall be filed as aforesaid on or before, and no later than, the ninetieth day immediately following the effective date of this Part 16, excepting, however, that any such member who on the effective date of this part is on temporary leave
