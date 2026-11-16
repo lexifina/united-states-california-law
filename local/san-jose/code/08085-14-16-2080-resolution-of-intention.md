@@ -1,0 +1,7 @@
+# 14.16.2080 Resolution of intention.
+
+The resolution of intention to apply the alternative method for the levy of the benefit assessment and/or the intention to reserve rights (if the city council wishes to reserve such rights) to elect whether to proceed either by bid or negotiated contract or contracts or combination rather than by bid only, such determination and election to be made for each year at the time the budget and assessment is approved for the year in question as provided in Sections 14.16.1890 through 14.16.2050 hereof, declared pursuant to Section 14.16.2070, shall contain a statement of the formula or formulae upon and by which annual assessment levies for the payment of said costs and expenses will be apportioned according to benefits among the several lots or parcels of property within said maintenance district and/or a statement of the intention to reserve rights (if the city council wishes to reserve such rights) to elect whether to proceed either by bid or negotiated contract or contracts or combination
+
+rather than by bid only, such determination and election to be made for each year at the time the budget and assessment is approved for the year in question. Said resolution shall instruct the director of public works to annually prepare a budget in accord with Section 14.16.1920 and Section 14.16.1930 above.
+
+(Prior code § 2600.197.2; Ords. 19651, 20145.)
