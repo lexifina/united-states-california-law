@@ -1,0 +1,3 @@
+# 3.80.320 Exemption—Religious and charitable organizations.
+
+Religious, charitable, educational, fraternal and philanthropical organizations operated not for a profit shall be exempt from the payment of any license tax provided in this Chapter. In order to establish eligibility for such exemption, each organization shall file with the Director of Financial Management proof of exemption from federal taxes in a form satisfactory to the Director. Any such organizations operating a particular business activity for profit, however, shall pay a license tax equal to one-half (½) of the regular business license tax for that particular business activity. (Ord. C-6325 § 5, 1986: Ord. C-6259 § 1 (part), 1986)
