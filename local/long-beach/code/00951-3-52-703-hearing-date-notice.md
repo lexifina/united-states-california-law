@@ -1,0 +1,3 @@
+# 3.52.703 Hearing—Date—Notice.
+
+On receipt of any report of the Treasurer under Section 3.52.702, the City Council shall fix a date for hearing thereon. The City Clerk shall give notice of the hearing by posting for seven (7) days. At the hearing, the City Council shall determine whether in its judgment there will ultimately be insufficient money in the redemption fund to discharge the unpaid Bonds and interest. If it determines that in its judgment there will be no such shortage, it shall direct the Treasurer to pay matured Bonds and interest as presented, and as provided in the resolution authorizing the issuance of the Bonds, as long as there is available money in the redemption fund. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
