@@ -1,0 +1,5 @@
+# 15.16.210 Council authority to contract for certain work - Contract terms govern rights when.
+
+The provisions of this chapter shall not be construed as limiting the power of the city council to contract with sanitation districts, political subdivisions or other public agencies of the state or with owners of real property where said real property is included within an assessment district formed by the city for the construction of sewers with reference to outside sewer connections. Nor shall said provisions be construed as prohibiting the city council from permitting, pursuant to contract, outside sewer connections to serve all or a part of a parcel of real property through which the city is given an easement for sewer line purposes, whenever such permission is given as a consideration for such easement or to prevent loss of any such easement. In all cases where such contracts are entered into, the terms and conditions with reference to connecting with the sewer system of the city as expressed in the contract shall govern the rights of the parties with reference thereto, rather than the provisions of this chapter.
+
+(Prior code § 7302.)
