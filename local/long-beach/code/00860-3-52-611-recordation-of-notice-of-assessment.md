@@ -1,0 +1,4 @@
+# 3.52.611 Recordation of notice of assessment.
+
+Upon the passage of the resolution provided for in Subsection 3.52.600.B, or upon modification of the Improvements or the assessment with respect to a particular parcel within Assessment District pursuant to Subsection 3.52.601.B, the City Clerk or Assessment Engineer shall record a notice of assessment, as provided in Section 3114 of the Streets and Highways Code, modified to reflect any annual assessment for administrative costs, whereupon the assessment shall attach as a lien upon the property assessed, as provided in Section 3115 of the Streets and Highways Code, except that the annual assessment for administrative costs shall become a lien at the same time the
+property tax becomes a lien each year. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
