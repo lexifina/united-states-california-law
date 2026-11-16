@@ -1,0 +1,4 @@
+# 7.60.580 Beehives situate in the OS open space, A agricultural, industrial, manufacturing districts and PD districts.
+
+Notwithstanding the provisions of Sections 7.60.510 and 7.60.570, beehives may be kept or maintained without the issuance of a permit on lots or parcels situate in the OS, A agricultural, industrial, manufacturing districts and PD districts zoned for such uses (excluding, however, such lots or parcels being used for residential or commercial legal nonconforming uses) provided such beehives are situate more than one hundred fifty (150) feet from any dwelling unit, excluding the dwelling unit on the lot or parcel whereon such hives are situate, and at least one hundred (100) feet from any public street or roadway or public access. The requirements of Section 7.60.570 B., D., and F. apply.
+(Ord. 28079.)
