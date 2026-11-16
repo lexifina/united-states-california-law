@@ -1,0 +1,5 @@
+# 8.16.050 Fruit and vegetables—Covering required.
+
+A. All fruits and vegetables exposed for sale, except the following: Irish spuds, sweet spuds, dry onion, beets, parsnips, carrots, garlic, peppers, cucumbers, eggplant, brussels sprouts, green lima beans, string beans, green peas, oyster plant, squash, pumpkin, watermelons, cantaloupes, casaba, bananas, oranges, tangerines, lemons, grapefruit, apples and pineapples, shall at all times be kept covered with gauze, screen wire, mosquito netting, or electric fan or fans to which ribbons of sufficient length are attached so as to protect the same from dirt, dust, flies and other insects; provided, however, that the provisions of this Section shall not apply to the handling of fruit or vegetables in the delivery thereof by wholesale dealers and produce men to the retailer when such fruit or vegetable is enclosed in sanitary boxes or cases, covered with canvas or burlap.
+
+B. All dried, candied or cured fruit shall at all times be kept in a glass case or under glass so as to protect the same from dust, dirt, flies and other insects. (Prior code § 5530.1)
