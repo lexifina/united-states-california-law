@@ -1,0 +1,3 @@
+# 15.40.240 Usage of service detrimental to others.
+
+The gas utility shall not furnish service to gas apparatus or appliances, the operation of which will be detrimental to the gas service being furnished to customers in the immediate vicinity or supplied from the same distribution system. The gas utility shall refuse to continue furnishing gas to any customer who uses an air blast apparatus without a check valve to prevent the possible return of air into the main, or who uses burners containing devices which may put a vacuum on the meter or gas system, or who uses gas at an unreasonably high rate during peak hours, or who, after being notified to discontinue the use of gas, shall continue to use the same. (Ord. C-5713 § 1 (part), 1981: prior code § 7461.24)
