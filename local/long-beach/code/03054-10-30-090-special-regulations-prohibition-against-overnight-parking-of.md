@@ -1,0 +1,3 @@
+# 10.30.090 Special regulations—Prohibition against overnight parking of certain vehicles.
+
+No person shall park any bus, camper, house car, trailer coach or any other vehicle adapted for human habitation or occupancy in any beach area parking lot between the hours of midnight (12:00 a.m.) and 5:00 a.m. without a permit issued by the Manager of the Marine Bureau pursuant to rules and regulations promulgated by the City Manager and approved by the City Council. The City Manager shall place and maintain or cause to be placed and maintained signs giving notice of the parking restrictions provided for in this Section. (Ord. C-5712 § 2 (part), 1981: prior code § 7310.8)
