@@ -1,0 +1,3 @@
+# 3.52.5115 Application of Division—Municipal officials—Powers and duties.
+
+This Division applies insofar as the City has the power to install or contribute revenue for any of the facilities or provide or contribute revenue for any of the services authorized under this Division. The officers of the City who have similar powers and duties as the municipal officers referred to in this Division shall have the powers and duties given by this Division to the municipal officials. Where no similar officer exists, the City Manager of the City shall appoint a person or designate an officer to perform the duties under this Division. (Ord. C-6611 § 1, 1989)
