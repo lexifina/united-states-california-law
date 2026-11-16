@@ -1,0 +1,3 @@
+# 15.20.230 Taylor Street Underground District No. 1.
+
+A. The council of the city hereby finds, determines and declares that the public health, safety and welfare require that poles and overhead wires be prohibited within that certain area hereinafter described and designated as an underground noon district and that existing poles and overhead wires be removed from such area on or before the date hereinafter specified. The area hereinabove mentioned in this section, which shall be known as the "Taylor Street underground district No. 1," is hereby designated as an underground district, said area being all that real property situate in the City of San José, County of Santa Clara, state of California, described as follows:
