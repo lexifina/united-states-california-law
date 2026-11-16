@@ -1,0 +1,3 @@
+# 3.52.430 Time of hearing.
+
+After passing on the report, the City Council by resolution shall appoint a time and place for hearing protests to the proposed improvement and shall direct the City Clerk to give notice of the hearing as provided in this Division, and shall designate a daily or weekly newspaper published and circulated in the City in which the notice shall be published. The first publication of said notice shall be made not less than ten (10) days prior to the date of the public hearing stated in said resolution. The hearing shall be held not less than twenty (20) days after the passage of the resolution. (Ord. C-5971 § 1 (part), 1983)
