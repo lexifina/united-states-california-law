@@ -1,0 +1,3 @@
+# 14.08.010 Duty to supply pure water.
+
+It shall be the duty of any person, firm or corporation furnishing water for domestic and/or other uses to the city and its inhabitants to supply pure, clean and wholesome water in quantities sufficient for the service to which the user is entitled, and to extend its mains to other or additional sources of water supply if and when its present sources are inadequate, insufficient, unclean, or unsuitable for the needs of its patrons in the city, and to keep its distributive system reasonably free from obstruction and foreign matters or substances, and to supply water to its patrons in sufficient quantities and under sufficient pressure for all ordinary and proper uses. (Prior code § 8.60.010)
