@@ -1,0 +1,5 @@
+# 12.08.280 Boundary changes—Notice.
+
+Notice of the public hearing shall be provided by mailing a notice to all owners of property within three hundred feet (300′) of the subject drilling site and by posting on the site. The owner of the properties entitled to receive shall be as provided on the latest equalized assessment roll of the County. The notice(s) to be posted shall be posted within ten feet (10′) of any street property line and shall be provided on each street frontage with not less than one (1) notice posted for each three hundred feet (300′) of street frontage and equally spaced along the frontage. If no street frontage exists, one (1) notice shall be posted at a
+
+conspicuous location on the site. Notices shall be mailed and posted not less than ten (10) days prior to the hearing date. Failure of any property owner to receive or failure of any member of the public to see the notice shall not invalidate any action taken on a request. Failure to mail notices or failure to post notices shall result in continuance of the hearing. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 2 (part), 1980: prior code § 3300.7(c))
