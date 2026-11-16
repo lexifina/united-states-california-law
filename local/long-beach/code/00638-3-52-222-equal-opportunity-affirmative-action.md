@@ -1,0 +1,3 @@
+# 3.52.222 Equal opportunity/affirmative action.
+
+The City shall require the participants and contractors or subcontractors engaged in the construction of a facility financed under this Division to provide equal opportunity for employment, without discrimination as to race, marital status, sex, color, religion, national origin or ancestry. The City shall also require that participants engaged in the acquisition, construction, installation, reconstruction, rehabilitation or improvement of a facility financed under this Division shall submit as a part of their applications hereunder an affirmative action program. (Ord. C-5971 § 1 (part), 1983)
