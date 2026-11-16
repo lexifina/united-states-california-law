@@ -1,0 +1,3 @@
+# 14.08.080 Public works permit—Defective work.
+
+If improvements are made under a permit and do not comply with the specifications and this Chapter, the City Engineer shall notify the person to whom the permit was granted and identify the defect or failure and the person shall, within a period of five (5) days after the service of the notice, proceed with reasonable diligence to remedy the defect or failure. If the person does not comply with the requirements of the notice, the City Engineer may order the improvements removed at the expense of the permittee and the permittee shall promptly reimburse the City for the cost of removal. (ORD-19-0032 § 10, 2019; Ord. C-7933 § 1, 2004)
