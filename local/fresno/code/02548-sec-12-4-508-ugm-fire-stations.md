@@ -1,0 +1,3 @@
+# SEC. 12-4.508. UGM FIRE STATIONS.
+
+A. PURPOSE. The purpose of this section is to insure the provision of fire service within the Urban Growth Management Area and to provide a means for the levying and collecting of fees to be used to construct, equip and furnish fire stations to serve fire service areas as may be established by Council. Such fees shall be calculated upon the premise, established by extensive experience within this city, that up to 5,000 residential units, or their equivalent, can be safely protected outside the primary service area of existing fire stations, provided such units are located within the five-mile running distance of an existing fire station.
