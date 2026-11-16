@@ -1,0 +1,3 @@
+# 8.80.370 Violation—Presumed.
+
+Any noise exceeding the level limit which can be attributed to a specific facility in a designated noise district as specified in Sections 8.80.150 through 8.80.180, or the prohibited actions specified in Sections 8.80.190 and 8.80.200 shall be presumed to be a violation of the provisions of these regulations. Enforcement of noise control regulations shall be undertaken only upon receipt of a written sworn complaint made by a person who resides or owns property within the noise district into which the alleged noise intrudes. (Ord. C-5371 § 1 (part), 1977: prior code § 4430.12(a))
