@@ -1,0 +1,5 @@
+# 18.05.050 Design professional in responsible charge.
+
+A. General. When it is required that documents be prepared by a registered design professional licensed in the State of California, the Building Official shall be authorized to require the owner to engage and designate on the permit application a registered design professional who shall act as the registered design professional in responsible charge. If the circumstances require, the owner may designate a substitute registered design professional in responsible charge who shall perform the duties required of the original registered design professional in responsible charge. The Building Official shall be notified in writing by the owner if the registered design professional in responsible charge is changed or is unable to continue to perform the duties.
+
+The registered design professional in responsible charge shall be responsible for reviewing and coordinating submittal documents prepared by others, including phased and deferred submittal items, for compatibility with the design of the building.
