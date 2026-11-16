@@ -1,0 +1,3 @@
+# 20.34.080 Right of first refusal.
+
+Upon the subdivision of the existing mobilehome park, any park resident who had established residency in the mobilehome park as of the date of the issuance of a subdivision public report from the Department of Real Estate shall have a right of first refusal to purchase the lot upon which the tenants mobilehome is located for a period of twelve (12) months from the date of issuance of the subdivision public report. The price to be paid by such existing resident for the lot under the tenants mobilehome shall be the initial offering price for that lot during the twelve (12) month right of first refusal period. (ORD-23-0051 § 1(Exh. A), 2023)
