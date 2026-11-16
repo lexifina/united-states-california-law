@@ -1,0 +1,3 @@
+# 16.08.420 Disposal of refuse.
+
+No person shall throw, discharge, dump, place, deposit or leave any refuse, rubbish, sewage, waste matter, dead animals, fish, shellfish, bait, putrefying matter, oil, spirits, flammable liquid, coal tar, residuary product of coal, petroleum, asphalt, bitumen, carbonaceous material or other offensive matter of any kind into the waters of or upon a bank, sidewalk, seawall, wharf, wharf road, street leading to a wharf, float, pier, harbor structure, or beach within the marinas and shall be civilly liable to the City for all actual damages in addition to the reasonable costs actually incurred in the cleaning or abating activities. (Ord. C-5625 § 4 (part), 1980: prior code § 7222.7)
