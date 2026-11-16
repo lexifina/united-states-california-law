@@ -1,0 +1,13 @@
+# 15.16.1170 Storm drainage fee - Installment payments permitted when.
+
+A. Notwithstanding anything herein in this Part 4 or in Part 3 to the contrary, any corporation which owns land and which would be deemed to be a nonprofit corporation under the corporations code of the state and any owner of one single-family dwelling unit, privileged and/or benefited in the manner described in Section 15. 16.910, claiming that payment of the storm drainage fee in one installment would cause financial hardship, may, at the time an application for permit to connect such land to the storm drainage system is made, apply to the city council for permission to pay the applicable storm drainage fee in installment payments instead of in one lump sum.
+
+B. The city council, after considering evidence presented on the matter and upon a finding that payment of the applicable storm drainage fee in one lump sum would cause said owner financial hardship, may (but in no event shall be required to), allow said owner to pay such fee under and pursuant to the terms of a written agreement between the city and said owner, which would bind said owner to pay such fee in no more than five annual installments at such rate of interest as the city council shall determine to be in the public interest (such interest rate not to exceed the maximum allowed by state statute). Pursuant to the terms of said agreement, said owner shall agree that the unpaid balance, plus interest, of such fee shall constitute a lien on the property. Under no circumstances shall an owner of one single-family dwelling unit be allowed more than one such installment agreement to be in effect under this Section 15.16.1170 at any time.
+
+C. Upon execution of said agreement, city shall cause a lien to be recorded on the property. Such written agreement for installment payments shall satisfy the "payment prerequisite" of Section 15.16.960. The first installment shall be due and payable at the time specified for payment of such fee in Section 15.16.930. The remaining outstanding balance shall be due and payable annually in principal plus interest payments beginning one year after payment of the first installment payment. The minimum annual installment payment of principal shall be twenty percent of the fee.
+
+D. Each such agreement shall provide that in the event the said nonprofit corporation or said owner of a single-family dwelling unit sells all or any part of the land, for which the connection is permitted, to any third person, all of the total remaining unpaid balance of the storm drainage fee, including interest, shall be due and payable prior to the close of escrow of said sale.
+
+(Prior code § 7399.4; Ord. 22099.)
+
+---
