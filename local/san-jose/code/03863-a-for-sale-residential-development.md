@@ -1,0 +1,5 @@
+# A. For-Sale Residential Development:
+
+1. Off-site for-sale inclusionary units numbering no less than twenty percent (20%) of the total dwelling units in the Residential Development shall be made available for purchase at an Affordable Housing Cost to those households earning no more than one hundred ten percent (110%) of the Area Median Income; or
+
+2. Off-site rental inclusionary units numbering no less than five percent (5%) of the total dwelling units in the Residential Development shall be made available for rent at an Affordable Housing Cost to Moderate Income Households earning no more than eighty percent (80%) of the Area Median Income, off-site rental inclusionary units numbering no less than five percent (5%) of the total dwelling units in the Residential Development shall be made available for rent at an Affordable Housing Cost to Lower Income Households earning no more than sixty percent (60%) of the Area Median Income, and off-site rental dwelling units numbering no less than ten percent (10%) of the total dwelling units in the Residential Development shall be made available for rent at an Affordable Housing Cost to Very Low Income Households.
