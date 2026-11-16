@@ -1,0 +1,8 @@
+# 5.58.090 Massage Establishment Permit reapplication.
+
+A. Whenever a Massage Establishment Permit application has been denied or a Massage Establishment Permit has been revoked, no other such application or permit shall be considered for a period of one (1) year from either the date notice of the denial or revocation was mailed, or the date of the final decision of the City Council, whichever is later.
+
+B. For the purposes of this Section, the massage establishment business license and the Massage Establishment Permit shall be one and the same, and in the event one is suspended, denied or revoked, the other is simultaneously and automatically deemed suspended, denied or revoked.
+
+C. This Section applies to any person whose Massage Establishment Permit was revoked or whose Massage Establishment Permit application was denied who later becomes a director or officer of a corporation, profit or nonprofit, or a member of a partnership, or a person owning or possessing fifty percent (50%) or more of the shares of a corporation, who seeks to obtain a new Massage Establishment Permit. This shall also apply to a corporation, profit or nonprofit, whose permit was revoked or application denied, and to any of its directors or officers or to any person who owned fifty percent (50%) or more of its shares, who
+attempts by way of a new corporation or by the use of their individual names or by becoming a member of a partnership or a director, officer or person owning or possessing fifty percent (50%) or more of the shares in another corporation to obtain a new Massage Establishment Permit. Whenever any Massage Establishment Permit is suspended, the provisions of this Section shall apply to the permittee during the period of suspension. (ORD-18-0018 § 1, 2018)
