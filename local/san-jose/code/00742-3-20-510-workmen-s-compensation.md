@@ -1,0 +1,3 @@
+# 3.20.510 Workmen's compensation.
+
+The retirement allowances payable under this chapter shall not be additional to any compensation allowed pursuant to the Workmen's Compensation Insurance and Safety Act of 1917 of the state, and amendments thereto, heretofore or hereafter adopted. In each instance where a person is granted a retirement allowance hereunder, and who is receiving compensation under and pursuant to the provisions of said Act, there shall be paid from said retirement fund an amount which, when added to the compensation allowed under the Act, will equal the total monthly allowance herein provided for. In cases where the compensation allowed under the Act is greater than the retirement allowance, no payments shall be made from the retirement fund as
