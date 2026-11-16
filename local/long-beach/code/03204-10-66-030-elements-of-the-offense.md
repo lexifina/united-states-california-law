@@ -1,0 +1,3 @@
+# 10.66.030 Elements of the offense.
+
+No person, having driven a motor vehicle past a traffic control point established pursuant to this Chapter twice within any four (4) hour period, and having received written notice that further driving past the traffic control point will constitute a violation of this Chapter, shall drive past that control point within the time period in which cruising controls are in effect. Each successive trip past the traffic control point shall constitute a separate violation of this Chapter, and no additional notice shall be required prior to issuance of a second or subsequent citation. (Ord. C-6648 § 1 (part), 1989)
