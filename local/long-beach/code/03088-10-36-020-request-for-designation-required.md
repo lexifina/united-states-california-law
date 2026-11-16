@@ -1,0 +1,3 @@
+# 10.36.020 Request for designation required.
+
+The City Council shall not find and declare that any particular privately owned and maintained off-street parking facility within the City is generally held open for use of the public for purposes of vehicle parking, pursuant to authority granted by Section 21107.8 of the California Vehicle Code, except after receipt of a prior written request therefor from the owner or operator of the off-street parking facility and holding a public hearing thereon preceded by ten (10) days' prior written notice of the hearing to the owner and operator of the off-street parking facility. (Ord. C-5547 § 1 (part), 1979; prior code § 3410.701)
