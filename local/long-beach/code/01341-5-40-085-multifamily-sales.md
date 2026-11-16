@@ -1,0 +1,3 @@
+# 5.40.085 Multifamily sales.
+
+Multifamily sales, as defined in this Chapter, shall be subject to all of the provisions of this Chapter, except that the multifamily sale permit application shall include a list of all participating addresses and shall contain the signature of a resident of each of those addresses. Participating in a multifamily sale shall constitute one (1) of the two (2) garage sales permitted at each street address during each calendar year for single-family dwellings, and as one (1) of the one (1) per quarter, not to exceed four (4) per calendar year per street address, for multifamily dwellings. (Ord. C-7634 § 9, 1999)
