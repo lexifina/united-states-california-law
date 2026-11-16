@@ -1,0 +1,3 @@
+# 2.69.020 Emergency defined.
+
+As used in this Chapter, "emergency" means the actual or threatened existence of conditions of disaster or of extreme peril to the safety of persons and property within this City caused by such conditions as air pollution, fire, flood, storm, epidemic, riot, or earthquake, or other conditions, including conditions resulting from war or imminent threat of war, but other than conditions resulting from a labor controversy, which conditions are or are likely to be beyond the control of the services, personnel, equipment, and facilities of this City, requiring the combined forces of other political subdivisions to combat. (Prior code § 2350.1)
