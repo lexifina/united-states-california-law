@@ -1,0 +1,10 @@
+# 20.10.090 Improvement security—Release.
+
+The improvement security hereunder shall be released in the following manner:
+
+A. Security given for faithful performance of any act or agreement shall be released upon the final completion and acceptance of the act or work, subject to the provisions of Subsection B hereof.
+
+B. The City Council or the Director of Public Works may release a portion of the security in conjunction with the acceptance of the performance of the act or work as it progresses, upon application therefor, by the subdivider; provided, however, that no such release shall be for an amount less than thirty percent (30%) of the total improvement security given for faithful performance of the act or work, and that the security shall not be reduced to an amount less than ten percent (10%) of the total improvement security given for faithful performance until final completion and acceptance of the act or work. In no event shall the City Council or the Director of Public Works authorize a release of the improvement security which would reduce such security to an amount below that required to guarantee the completion of the act or work and any other obligation imposed by this part, the Subdivision Map Act, or the improvement agreement.
+
+C. Security securing the payment to the contractor, subcontractors, and persons furnishing labor, materials or equipment may, after passage of the time within which claims of lien are required to be recorded pursuant to Article 3 (commencing with Section 3114) of Chapter 2 of Title 15 of Part 4 of Division 3 of the Civil Code and after acceptance of the work, be reduced to an amount not less than the total claimed by all claimants for whom claims of lien have been recorded and notice thereof given in writing to the legislative body, and if no such claims have been recorded, the security may be released in full.
+D. No security given for the guarantee or warranty of work shall be released until the expiration of the period thereof. (ORD-23-0051 § 1(Exh. A), 2023)
