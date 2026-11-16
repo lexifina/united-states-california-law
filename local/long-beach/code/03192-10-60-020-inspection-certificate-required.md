@@ -1,0 +1,3 @@
+# 10.60.020 Inspection certificate required.
+
+No person shall operate a school bus on either a public street or elsewhere unless there is posted therein where it may be readily observed a certificate issued by the California State Highway Patrol to the effect that on a certain date, which shall be not more than one (1) year prior to the date of such operation, the highway patrol carefully and thoroughly inspected the school bus and determined that the design, mechanical condition and equipment thereof then complied with all statutes, rules and regulations then applicable to public school buses. (Prior code § 6245.1)
