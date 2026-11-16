@@ -1,0 +1,7 @@
+# 3.52.5624 Amount of proceeds and investments in funding fund.
+
+The proceeds of the refunding bonds and the earnings thereon shall be in an amount sufficient to meet either the requirements of Subsection 3.52.5624.A or 3.52.5624.B of this Section at the time of issuance of the refunding bonds, as certified by a certified public accountant licensed to practice in this State.
+
+A. The proceeds (including any amounts in any reserve fund established for the bonds to be refunded not needed for purposes of the refunding bonds) and investments, together with any interest or other gain to be derived from any such investment, shall be in an amount sufficient to pay the principal, interest, and redemption premiums, if any, on the refunded bonds as they become due or at designated dates prior to maturity and the costs of issuance of the refunding bonds.
+
+B. The proceeds (including any amounts in any reserve fund established for the bonds to be refunded not needed for purposes of the refunding bonds) and investments, together with any interest or other gain to be derived from any such investment, shall be in an amount sufficient to pay the principal, interest, and redemption premiums, if any, on the refunding bonds prior to the maturity of the bonds to be refunded or prior to a designated date or dates before the maturity of the bonds to be refunded, the principal and any redemption premiums due on the refunded bonds at maturity or upon that designated date or dates, and the costs of issuance of the refunding bonds. (Ord. C-6611 § 1, 1989)
