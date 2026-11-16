@@ -1,0 +1,3 @@
+# B. Toilet and Bathing Facilities.
+
+The Homeless Shelter site shall be provided with at least one toilet and one bathing facility for every 15 occupants of each gender. The Enforcing Agency may permit different types and ratios of toilet and bathing facilities, including portable toilets and lavatories, and mobile showers for bathing facilities. The approval shall be based upon a finding that the type and ratio of toilet and bathing facilities are sufficient to process the anticipated volume of sewage and wastewater, while maintaining sanitary conditions for the occupants of the Homeless Shelter.
