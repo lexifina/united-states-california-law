@@ -1,0 +1,7 @@
+# SEC. 15-5021. BUILDING PERMIT.
+
+Before commencing any work pertaining to the erection, construction, reconstruction, moving, conversion, or alteration of any structure or any addition to any structure, including the grading of land and the demolition of a structure, a Building Permit shall be secured from the Department.
+
+A. **Form.** Application for a Building Permit shall be made on a form provided by the Department and shall be accompanied by accurate information and dimensions as to the size and location of the lot; the size and location of the buildings on the lot; the dimensions of all yards and open spaces; and such other information as may be necessary for the enforcement of these regulations. Where complete and accurate information is not readily available from existing records, the Department may require the applicant to furnish a survey of the lot prepared by a licensed surveyor.
+
+B. **Conformance with Associated Planning Entitlements.** Prior to issuance of a Building Permit, site plans, elevations, construction documents, and other information provided with a Building Permit application shall be determined to substantially conform to the project plans which were approved with a Development Permit, Conditional Use Permit, or other entitlement for the project by the Director. Substantial inconsistencies between Building Permit application information and approved plans, as determined by the Director, may be subject to revocation of Planning permits or rejection of the Building Permit application.
