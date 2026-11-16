@@ -1,0 +1,7 @@
+# 11.40.200 Downtown business parking meter district.
+
+A. There is established a Downtown Business Parking Meter District, which also shall be known as Parking Meter District No. 1(a).
+
+B. The Downtown Business Parking Meter District shall consist of all streets within and including the following boundaries: Beginning from the northeast corner of East Julian Street and North Fifth Street, heading southward along the east side of North Fifth Street to the northeast corner of Fifth and East St. John Street, then heading eastward to include the north side of East St. John Street to the centerline of North Tenth Street at St. John Street, then heading southward along the centerline of Tenth Street until the centerline of East San Carlos Street at the intersection of East San Carlos Street and Tenth Street, then heading westward along the centerline of San Carlos Street (through San José State University along the abandoned centerline of East San Carlos Street) to the intersection of West San Carlos Street and Woz Way, and then heading northward along the east side of Highway 87, but not including Highway 87, to the north side of Bassett Street, then heading eastward along the north side of Bassett Street to North First Street, then heading southward along the east side of North First Street to Julian Street, then heading eastward along the north side of Julian Street to the point of origination.
+
+(Ords. 26733, 28643, 28763.)
