@@ -1,0 +1,5 @@
+# 3.28.560 Exclusions and exceptions - Part-time employees.
+
+Anything elsewhere to the contrary notwithstanding, no person appointed or employed as a part-time employee shall become or be a member of this plan because of such appointment or employment, or because of any service rendered pursuant to any such appointment or employment, unless he or she became or becomes a member of this plan under and pursuant to the provisions of Section 3.28.400 through 3.28.440, inclusive, or unless, having become a member of this plan under any of the foregoing sections of this part, and while rendering such full-time city service for the city as qualifies him or her to continue as a member of this plan, he or she discontinues such full-time service and, without a break in service, continues to render or does render city part-time service of a kind and nature not excluded or excepted by the provisions of Sections 3.28.460 through 3.28.550, inclusive, of this part.
+
+(Prior code § 2904.1166; Ord. 27838.)
