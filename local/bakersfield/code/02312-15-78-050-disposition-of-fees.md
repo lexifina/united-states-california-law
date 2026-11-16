@@ -1,0 +1,3 @@
+# 15.78.050 Disposition of fees.
+
+The city will hold H.M.F. collected by it, and any fines collected pursuant to Section 15.78.090 of this chapter, in a separate trust for payment of habitat mitigation trust activities as identified in the MBHCP implementation management agreement, which include, but are not limited to, the cost of land acquisition, land endowment, habitat management land improvement, public facilities mitigation and administration of the HCP program. Funds shall be transferred to the implementation trust for use in implementation of the MBHCP upon request by the implementation trust. (Ord. 4470 § 2, 2007; Ord. 4046 § 2, 2002)
