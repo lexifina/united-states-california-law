@@ -1,0 +1,3 @@
+# 3.04.120 Source of moneys in fund.
+
+The roads program utility franchise fee and surcharge fund shall have deposited therein the additional utility franchise fees, the utility surcharge recovery portion fees and the future utility surcharge fees, if any, received or to be received by the city, from Pacific Gas & Electric Company and Southern California Gas Company, respectively, pursuant to the franchise granted to Pacific Gas & Electric and Southern California Gas Company, respectively, as compensation for the use of the city’s streets, and any other utility surcharge revenues that may result from the establishment or renewal of other gas or electricity franchise agreements and that will be received by the city, for the city’s roads program. (Ord. 4726 § 1, 2013)
