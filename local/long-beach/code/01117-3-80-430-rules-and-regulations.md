@@ -1,0 +1,3 @@
+# 3.80.430 Rules and regulations.
+
+The Director of Financial Management is hereby delegated the authority, and may, from time to time, promulgate such administrative rules and regulations as may be necessary and proper to effectuate the purposes of this Chapter and to facilitate the Director’s responsibility to administer and enforce its regulations. The scope of the Director’s delegated authority shall include, but not be limited to, rules and regulations relating to apportionment of the business license tax, computation of the average number of employees for one (1) or more classifications of businesses and defining the nature of a change of business ownership and its impact on any existing business license under this Chapter. (Ord. C-6259 § 1 (part), 1986)
