@@ -1,0 +1,3 @@
+# A. Equivalency.
+
+An applicant shall provide replacement housing units which are equivalent to the units displaced in terms of size, measured by the number of bedrooms and income range served, for persons of very low, low and moderate incomes. Subject to the approval of the Director of Development Services, and upon a showing that provision of equivalent units is not feasible, an applicant may provide replacement housing in a mix of household sizes and incomes. The mix shall be proportional to the City-wide housing need, as established in the most current General Plan Housing Element and housing assistance plan.
