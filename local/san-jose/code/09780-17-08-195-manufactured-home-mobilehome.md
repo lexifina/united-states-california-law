@@ -1,0 +1,3 @@
+# 17.08.195 Manufactured home; mobilehome.
+
+"Manufactured home" means a structure, transportable in one or more sections, which is built on a permanent chassis and is designed for use with or without a permanent foundation when attached to the required utilities. Manufactured home includes "mobilehome" as defined in Section 788.3 of the California Civil Code, but does not include "recreational vehicle" as defined in Section 799.29 of the California Civil Code and Section 18010 of the California Health and Safety Code or "commercial coach" as defined in Section 18001.8 of the California Health and Safety Code. (Ord. 28512.)
