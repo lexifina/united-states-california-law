@@ -1,0 +1,3 @@
+# 2.81.040 Compliance with regulations required.
+
+No person shall enter or use any part of the public safety building to which the access or use has been withdrawn or limited by the City Manager without first fully complying with the regulations prescribed by the City Manager pursuant to Section 2.81.030, or unless a valid pass has been first obtained and is in the immediate possession of such person. Violation of any such regulation or entry into or use of any restricted area of the public safety building without permission or in a manner other than that prescribed by the City Manager is a misdemeanor. (Ord. C-5936 § 1, 1983; prior code § 7495.4)
