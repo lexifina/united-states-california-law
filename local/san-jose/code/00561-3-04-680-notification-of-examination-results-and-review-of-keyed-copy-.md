@@ -1,0 +1,12 @@
+# 3.04.680 Notification of examination results and review of keyed copy of written portion of examination.
+
+A. Except as otherwise provided, any candidate who has taken a written examination or the written portion of an examination may, within seven calendar days from and after the date of completion of such written examination, but only on any such days when the office of the director is open for public business, review a keyed copy of the examination in the office of the director. Review of the keyed copy of the examination by any candidate shall be limited to the purpose of requesting review of such items in the examination as the candidate may believe are incorrectly or improperly keyed. Candidates may, within said seven-calendar-day period of review, file with the director a written protest against any item contained in the keyed copy, citing the item or items against which the protest is directed and stating in detail the reason for such appeal, the relief requested, and the grounds therefor. After the expiration date of said seven-calendar-day period, the director shall review the protested items and make such adjustments in the scoring key by correction or elimination of any of the protested items as the director deems appropriate.
+
+B. Each candidate who files a written protest pursuant to the provisions of this section shall be given written notice by mail of the director's decision thereon.
+
+C. Within five working days after the date on which notice of decision of the director is mailed, any candidate who has filed a protest as above provided may appeal from an unfavorable determination by the director of his or her protest by filing written notice of such with the commission. Such written notice of appeal shall state the protested questions which were determined by the director adversely to the candidate's protest. Within ten calendar days of filing of any such appeal, the commission shall review the determination of the director that is the subject of the appeal, and may make such adjustments in the scoring key of the examination as it deems appropriate by correction or elimination of protested answers.
+
+D. Nothing contained in this section shall be deemed to apply to or to give to any candidate
+the right to review any continuous examination, any standardized examination, or any standardized portion of any examination.
+
+(Prior code § 2005.9; Ords. 20670, 24330, 26850.)
