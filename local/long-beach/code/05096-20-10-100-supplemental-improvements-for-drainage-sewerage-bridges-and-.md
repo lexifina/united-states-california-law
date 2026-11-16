@@ -1,0 +1,5 @@
+# 20.10.100 Supplemental improvements for drainage, sewerage, bridges, and major thoroughfares.
+
+A. If the City or the Water Department has adopted a local drainage plan or map as required for the imposition of fees therefor or has established an area of benefit for bridges or major thoroughfares as provided in this Title, the City or the Water Department may impose a reasonable charge on property within the area benefitted and may provide for the collection of said charge as stated herein. The City or the Water Department may enter into reimbursement agreements with a subdivider who constructs said bridges or thoroughfares and the charges collected therefore may be utilized to reimburse the subdivider as herein stated.
+
+B. Reimbursement Agreements. If the subdivider has installed any supplemental improvements as required by the City, the subdivider shall be reimbursed for that portion of the cost of such improvements equal to the difference between the amount it would have cost the subdivider to install such improvements to serve the subdivision only and the actual cost of such improvements pursuant to this part. (ORD-23-0051 § 1(Exh. A), 2023)
