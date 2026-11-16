@@ -1,0 +1,15 @@
+# HOUSING
+
+B. Pursuant to Government Code section 8698.4, where the City anticipates a need to vary from the requirements of the Emergency Housing Appendices it must provide findings stating why the standards in the Emergency Housing Appendices cannot be met and stating how the standards in this ordinance protect health and safety, which findings are summarized in this Section.
+
+C. Homeless Shelters may be established in locations which do not have running water available, which may make it difficult or impossible to meet the requirement for running water in Emergency Housing Appendices Section P110.3, potentially preventing the use of the location for a Homeless Shelter and hindering mitigation of the shelter crisis. Where running water is not available on the property, portable toilets and lavatories and mobile washing and bathing facilities shall be provided consistent with the adopted guidelines, subject to the approval of the applicable official of the Enforcing Agency (as defined in Part 2) as being sufficient to protect health and safety.
+
+D. Tents and other non-hard sided structures shall have privacy locks required by Emergency Housing Appendix P Section P103.5 made available to the occupants where installation of such locks cannot be accomplished due to the physical limitations of the tents and other non-hard sided structures, the locks provided shall be intended to protect health and safety.
+
+E. Authority for alternative compliance and/or modifications that are reasonably equivalent to or more restrictive than the requirements in the Emergency Housing Appendices by the applicable official of the Enforcing Agency where the original requirements cannot reasonably be met, provided that the applicable official has determined that the modifications protect health and safety.
+
+F. The City has determined that consistent with providing improved circumstances possible for the largest number of homeless persons during the shelter crisis, that for a single-occupancy buildings and structures, the minimum square footage required by Emergency Housing Appendix P Section P103.3 shall be reduced to 53 square feet, which is adequate.
+
+G. A large number of the City's homeless occupy vehicles including Recreational Vehicles, where they live and store their remaining possessions and the vehicles that they occupy often do not include the capacity to provide heating and would exclude these recreational vehicles from a Homeless Shelter allowed for safe parking due to this lack would have a negative impact on the health and safety of the occupants and would prevent, hinder, or delay the mitigation of the effects of the Shelter Crisis, and the City cannot reasonably retrofit these resident's vehicles to provide heating, thus the City has determined that where a vehicle is owned or controlled by the occupant, not the City, it shall be presumed to provide adequate heating required by Emergency Housing Appendix P, Section P103.6 unless the applicable official of the Enforcing Agency determines that it is not water-tight and sealing it is not possible.
+
+(Ord. 30969.)
