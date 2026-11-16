@@ -1,0 +1,3 @@
+# SEC. 12-707. BUILDING SETBACK LINE.
+
+All building setback lines as designated by Chapter 12 of this Code, shall be measured from the official plan lines as set forth on maps on and after the effective date of said maps. Building setback lines as measured from the official plan lines shall be in the amount as designated for the respective zoning classifications in said Chapter 12. Building setback lines indicated on an official plan line map shall be in the amount as indicated on said maps without regard to the zoning classification of the property in question and shall pre-empt the latter. In the absence of an official plan line, the building setback line shall be measured from the property line. (Orig. Ord. 3807; Am. Ord. 68-164, 1968).
