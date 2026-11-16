@@ -1,0 +1,8 @@
+# C. Within established parking district. If the site to be developed or expanded is located within a parking district established pursuant to the laws of the State of California or local ordinances, the required parking spaces shall be provided as follows:
+
+1. For a new development on a lot with gross lot area less than five thousand (5,000) square feet, or for any expansion of an existing building, the development may, in lieu of providing all or part of required off-street parking on-site or within six hundred feet (600') of the site, pay a fee to the parking district based on the cost of providing such parking. The amount of the in lieu fee shall be established by the City Council by resolution and shall be reviewed periodically to assure its adequacy to cover the cost of providing parking under this provision.
+
+2. For a new development on a lot with gross lot area of five thousand (5,000) square feet or more, a minimum of fifty percent (50%) of the required parking shall be provided on the site, or within six hundred feet (600') of the site. The remaining required parking may be provided by an in lieu fee as described above.
+3. All existing parking provided for or leased by any business shall hereinafter be the minimum required for the existing use on that site. If the parking now required exceeds that established pursuant to Subsection 21.41.226.A, the parking now provided may not be reduced below that required in Table 41-1C.
+
+(ORD-05-0039 § 1, 2005; Ord. C-7777 § 2, 2001; Ord. C-7619 § 4, 1999; Ord. C-7247 § 22, 1994: Ord. C-6684 § 30, 1990: Ord. C-6533 § 1 (part), 1988)
