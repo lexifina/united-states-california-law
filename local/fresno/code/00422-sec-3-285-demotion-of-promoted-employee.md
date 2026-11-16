@@ -1,0 +1,3 @@
+# SEC. 3-285. DEMOTION OF PROMOTED EMPLOYEE.
+
+The appointing officer, subject to the approval of the Chief Administrative Officer and the provisions of the Charter, may demote a promotional appointee who has attained permanent status in a promotive position to the position he occupied on a permanent status prior to his promotional appointment, for any cause for which he might have been suspended or removed from such position. Any employee demoted pursuant to this section shall be served with an order of demotion in the same manner as provided in this article for orders of removal, and the same rights and procedures for answer and hearing shall apply. (Rep. and Added Ord. 6128, 1962; based on former Sec. 2-1657).
