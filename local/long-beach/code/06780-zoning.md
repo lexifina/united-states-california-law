@@ -1,0 +1,3 @@
+# ZONING
+
+G. Alternative analysis. Applications for the establishment of new Wireless Telecommunications Facilities inside Residential (R) or Institutional (I) zoning districts, Residential/Institutional Planned Development (PD) Districts, and residential or institutional General Plan Land Use Districts (LUDs) shall be accompanied by a detailed alternatives analysis that demonstrates that there are no feasible alternative nonresidential, non-institutional sites or combination of nonresidential, non-institutional sites available to eliminate or substantially reduce significant gaps in the applicant service provider's coverage or network capacity;
