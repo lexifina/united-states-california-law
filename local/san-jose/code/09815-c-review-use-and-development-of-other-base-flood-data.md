@@ -1,0 +1,3 @@
+# C. Review, use and development of other base flood data.
+
+When base flood elevation data has not been provided in accordance with Section 17.08.510, the floodplain administrator shall obtain, review, and reasonably utilize any base flood elevation and floodway data available from a federal or state agency, or other source, in order to administer Part 5. A base flood elevation may be obtained using one of two methods from the FEMA publication, FEMA 265, Managing Floodplain Development in Approximate Zone A Areas - A Guide for Obtaining and Developing Base (100-year) Flood Elevations, latest version.
