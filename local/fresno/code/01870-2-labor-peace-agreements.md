@@ -1,0 +1,3 @@
+# (2) Labor Peace Agreements.
+
+A commercial cannabis business or cannabis retail business with five (5) or more employees shall sign a labor peace agreement allowing employees to join or form a union without interference. At the time of application filing, or within thirty (30) days of its fifth (5th) hire, the commercial cannabis business or cannabis retail business shall sign such labor peace agreement and provide a copy of the executed agreement to the City Manager or designee(s). If such agreement is not received, the application shall be denied or the commercial cannabis business permit shall be revoked in accordance with Section 9-3321 of this Article.
