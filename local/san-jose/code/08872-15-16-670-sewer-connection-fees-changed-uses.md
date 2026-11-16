@@ -1,0 +1,5 @@
+# 15.16.670 Sewer connection fees - Changed uses.
+
+Whenever any land in the city connected after the effective date of the ordinance codified in this part to the sanitary sewer system of the city is thereafter devoted to a new or different use, and the sanitary sewer connection fee which, at the time such land is devoted to such new and different use, applies to such new and different use is higher than the fee which, at the time such land is devoted to such new and higher use, applies to the use on which the last connection fee was paid, the owner of such land shall, each time said land is devoted to such a new and different use, be required to pay the amount of the sanitary sewer connection fee which applies 0 such new and different use at the time such land is devoted to such new and different use, provided that at the time of such payment such person shall receive credit for the sanitary sewer connection fee which, at the time such land is devoted to such new and different use, applies to the use on which the last connection fee was paid.
+
+(Prior code § 7373.)
