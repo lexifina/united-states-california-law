@@ -1,0 +1,3 @@
+# 10.28.100 Purpose of compensation.
+
+The payment required to be made by depositing money or an alternate form of payment into a parking meter as provided in this Chapter are declared to be necessary to compensate the City for the expense incurred in furnishing facilities, equipment, supervision and regulation required by such parking, and is found to be a reasonable fee for the privilege, voluntarily exercised by owners, operators, managers or drivers of vehicles, of parking the vehicles within the parking spaces, in conformity with the provisions of this Chapter. (ORD-07-0003 § 1 (part), 2007)
