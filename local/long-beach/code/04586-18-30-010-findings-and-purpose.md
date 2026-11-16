@@ -1,0 +1,11 @@
+# 18.30.010 Findings and purpose.
+
+A. The Long Beach City Council finds and declares the desire to safeguard the stock of decent, safe, and sanitary rental housing in the City through a partnership of property owners, tenants, the City, and the community.
+
+B. The City Council recognizes that the preservation of existing rental housing stock is important. Rental housing provides needed housing for many and is a valuable asset that must be preserved and maintained. The City has significant interest in ensuring that rental housing remains a desirable housing option for its citizens.
+
+C. Even though most rental housing in the City meets building and safety code requirements, overtime, housing may deteriorate due to circumstance or intentional or unintentional neglect by property owners, managers, and tenants. This deterioration may result in substandard conditions that adversely affect the economic values of neighboring structures, and that are hazardous to the public health and safety. In some cases, property owners choose not to make the necessary repairs because of cost, and tenants do not report the deficiencies.
+
+D. California law requires that all rental housing properties comply with the minimum standards for public health, safety, and welfare. One (1) effective way to seek compliance with those standards is through routine periodic inspections of all rental housing properties and education of property owners and tenants regarding their respective rights and responsibilities. Accordingly, it is the intent of the Long Beach City Council to enact the provisions of this Chapter as the basis for establishing a Proactive Rental Housing Inspection Program aimed at securing City-wide compliance of rental housing properties with minimum standards. City-wide compliance will reduce and prevent blight and ensure that all persons who live in rental housing units are provided decent, safe, and sanitary housing.
+
+E. As such, the City calls for the regulation and continuation of the self-funding, pro-active inspection programs for residential rental properties consisting of four (4) or more dwelling units, known as the Proactive Rental Housing Inspection Program. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
