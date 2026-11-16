@@ -1,0 +1,3 @@
+# 16.43.100 Alternative enforcement procedures.
+
+It is a misdemeanor, subject to the penalties applicable to misdemeanors, for the Owner/Operator of an aircraft to exceed any established SENEL limit without a reasonable basis for believing that the aircraft employed would comply with the applicable SENEL limit. Owner/Operators of scheduled Flights utilizing aircraft which comply with the standards of FAR Part 36 Stage 3 shall be presumed, for the purposes of this Section, to possess a reasonable basis for believing that such aircraft can be operated in compliance with applicable SENEL limits. (ORD-25-0005 § 1, 2025; Ord. C-7320 § 2, 1995)
