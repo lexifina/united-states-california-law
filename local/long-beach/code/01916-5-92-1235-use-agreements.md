@@ -1,0 +1,3 @@
+# 5.92.1235 Use agreements.
+
+A. The Principal licensee and the Operator Licensee(s) may take part in a use agreement which may allocate responsibility for providing and maintaining commonly used equipment and services, including, but not limited to, security systems, fire monitoring and protection services, and waste disposal services. However, such agreement is not binding on the City and the City may take enforcement action against either the principal licensee or the Operator Licensee(s), regardless of the allocation of responsibility in the use agreement. (ORD-22-0015 § 4, 2022; ORD-21-0023 § 15, 2021)
