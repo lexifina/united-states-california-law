@@ -1,0 +1,5 @@
+# 5.02.310 Effect of adoption on unexpired certificate.
+
+A. Neither the adoption of this chapter nor its superseding of any portion of any other ordinance of the city shall in any manner be construed to affect prosecution for violation of any other ordinance committee prior to the effective date of the ordinance codified in this chapter, nor be construed as a waiver of any business tax or any penal provision applicable to any such violation, nor be construed to affect the validity of any bond or cash deposit required by any ordinance to be posted, filed, or deposited, and all rights and obligations, thereunto appertaining shall continue in full force and effect.
+
+B. Where a business tax certificate for revenue purposes has been issued to any person by the city and the tax paid for the business for which the business tax certificate has been issued under the provisions of any ordinance heretofore enacted and the term of such business tax certificate has not expired, then the business tax prescribed for the business by this chapter shall not be payable until the expiration of the term of such unexpired business tax certificate. (Ord. 3371 § 1, 1991)
