@@ -1,0 +1,5 @@
+# 3.52.5113 Special tax—Property acquired by public entity through negotiated transaction or by gift or devise—Voluntary application of special tax.
+
+If property not otherwise exempt from a special tax levied pursuant to this Division is acquired by a public entity through a negotiated transaction, or by gift or devise, the special tax shall, notwithstanding Section 3.52.551, continue to be levied on the property acquired and shall be enforceable against the public entity that acquired the property.
+
+Notwithstanding any other provision of this Division, any public agency other than a City, county or school district may subject property owned by it to the levy of special taxes, if it shall certify to the City Council: (a) its agreement to do so, (b) that it intends to dispose of such property by transfer to a nongovernmental agency at some time in the future, and (c) that it agrees to cooperate in the sale of the property if necessary to obtain funds to pay any special taxes levied upon such property. (Ord. C-6611 § 1, 1989)
