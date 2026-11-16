@@ -1,0 +1,6 @@
+# SEC. 10.100-253. RECREATION AND PARKS FISH AND GAME PROPAGATION FUND.
+
+(a) Establishment of Fund. For the purpose of carrying out the provisions of Sections 13000 et seq. of the Fish and Game Code of the State, insofar as the provisions of such section apply to the expenditure of moneys by the City and County for propagation and conservation of fish and game, the Recreation and Parks Fish and Game Propagation Fund is established as a category four fund into which shall be paid, all and singular, the moneys to which the City and County is entitled under and pursuant to the provisions of Sections 13000 et seq. of the Fish and Game Code of the State.
+(b) Use of Fund. The fund, as provided in Section 13100 of the Fish and Game Code, are to be expended for the propagation and conservation of fish and game within or outside the City and County, or for educational and youth activities relating to fish and game. These funds shall not be expended for the protection or preservation of domestic livestock or poultry or for predator control unless the action is undertaken to benefit wildlife.
+
+---
