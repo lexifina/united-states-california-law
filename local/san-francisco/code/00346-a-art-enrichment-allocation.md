@@ -1,0 +1,7 @@
+# (a) Art Enrichment Allocation.
+
+Before proposing a bond issue or making a request for an appropriation for the construction of any of the projects set forth in Subsection (c) below, the officer, board or commission concerned shall add thereto for the art enrichment of the proposed construction, two percent of the gross estimated construction cost, exclusive of the items proposed for such art enrichment. Where funding eligibility is limited by law or funding agency rules, the art enrichment allocation shall be based upon two percent of eligible construction costs.
+
+If the officer, board or commission concerned determines that two percent of the gross estimated construction cost is inappropriate for art enrichment, such officer, board or commission shall submit its recommendation regarding the art enrichment budget and the basis for its determination to the Arts Commission for the Arts Commission’s review. If the officer, board or commission concerned is unable to resolve the matter with the Arts Commission, the matter shall be submitted to the Mayor by the Arts Commission for final determination within 60 days from the date the recommendation is made.
+
+Failure of the Arts Commission to submit the matter to the Mayor for resolution within such time shall be deemed equivalent to the Arts Commission’s acceptance of the recommendation made by the officer, board or commission concerned.
