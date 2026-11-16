@@ -1,0 +1,18 @@
+# 14.15.020 General requirements.
+
+A. No person shall use or occupy the public walkway or other right-of-way with any obstruction for providing a parklet without first obtaining a written permit from the City through its Department of Public Works; provided, however, the permit shall be obtained from the City Council if (1) the proposed parklet will occupy more than ten percent (10%) of the available parking spaces within a two-block radius, (2) is opposed as described in Section 14.15.030 of this Chapter, or (3) will be for uses other than dining, entertainment, seating, planting, landscaping, lighting, shade, bicycle parking and/or artwork. Permits are not transferable. This Chapter shall not be applicable to any activity performed pursuant to and permitted by other Chapters of this Code.
+
+B. Permits may only be issued to owners of property directly adjoining that portion of the public walkway and/or other right-of-way upon which the obstruction is to be located, or to lessees of such property with the consent of the property owner.
+
+C. Permits for providing a parklet may only be issued for obstructions in areas located outside the coastal zone, unless a separate Local Costal Permit has been issued for such obstructions subject to the terms of this Chapter.
+D. Permits for providing a parklet may only be issued if the vehicular speed limit of the adjoining street is no more than twenty-five miles per hour (25 mph), unless (1) traffic calming improvement(s) are constructed as required by the City Engineer or Traffic Engineer or (2) a permanent curb extension is constructed per City standards, which complies with all sidewalk dining requirements of Chapter 14.14 (Occupation of Public Walkways) and is otherwise approved by the Director of Public Works. If a permanent curb extension is constructed in accordance with this Section, then the noticing requirements of Section 14.15.030 of this Chapter shall apply.
+
+E. The permit may be suspended or canceled at any time at the discretion of the Director of Public Works, in the event that it is determined that the obstruction would interfere with street improvement activities, construction activities, cleaning efforts or other similar activities. The permit may also be suspended at any time, if, in the discretion of the City Engineer or Fire Marshal, the obstruction threatens the public health or safety.
+
+F. Permits may contain restrictions for hours of the day or days of the week during which the obstruction may occupy a public walkway and/or other right-of-way as determined by the Director of Public Works in his or her discretion.
+
+G. Permits shall be issued for an initial period not to exceed one (1) year. Upon expiration, a new permit must be obtained on the basis of a new application, or a renewal permit must be obtained. Notwithstanding the above, such permits may be terminated by the City upon thirty (30) days’ notice of the City Engineer.
+
+H. The Director of Public Works or designee is authorized to renew an existing permit in good standing for additional one (1) year periods provided either: (1) the applicant is not seeking any modification of the existing permit; or (2) any modification sought by either the applicant, the City Engineer or the Fire Marshal is deemed by the Director of Public Works to be a "minor modification of an existing permit", as defined in Section 14.15.010.
+
+I. No permit obtained under this Chapter shall excuse the permittee’s obligation to obtain and comply with any other permit or license required by the City or any other regulatory agency. (ORD-23-0002 § 1, 2023; ORD-18-0031 § 2, 2018)
