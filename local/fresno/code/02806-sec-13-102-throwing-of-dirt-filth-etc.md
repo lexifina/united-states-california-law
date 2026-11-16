@@ -1,0 +1,3 @@
+# SEC. 13-102. THROWING OF DIRT, FILTH, ETC.
+
+No person shall throw or deposit, or permit to be thrown or deposited any dirt, paper, filth, sweepings of any store, house, shop or office, or any ashes, shavings, filth water, offal, straw, wood, stones, earth, manure, refuse matter or rubbish of any kind whatsoever, into any street or public place. No person or persons having control of premises from which any of the aforesaid articles shall be or may have been thrown or deposited in any street, or public place shall fail to remove the same therefrom within four hours after receiving knowledge thereof. (Orig. Ord. 1076).
