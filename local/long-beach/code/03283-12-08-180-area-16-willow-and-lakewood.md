@@ -1,0 +1,6 @@
+# 12.08.180 Area 16—Willow and Lakewood.
+
+Area 16 is that portion of the City described as follows:
+
+Beginning at the intersection of the centerline of Lakewood Boulevard with the centerline of Willow Street; thence north 0° 05′ 53″ east along the centerline of Lakewood Boulevard a distance
+of 745.53 feet; thence westerly at right angles to said centerline of Lakewood Boulevard to a point in a line 66 feet westerly of, measured at right angles and parallel to, the centerline of said Lakewood Boulevard, said point being true point of beginning of this description; thence south 0° 05′ 53″ west a distance of 100.53 feet; thence south 34° 33′ 48″ west a distance of 106.39 feet to the beginning of a tangent curve concave to the north-west and having a radius of 155.00 feet; thence southwesterly along said curve a distance of 180.34 feet to line tangent; thence north 78° 46′ 20″ west a distance of 492.63 feet to the beginning of a tangent curve concave easterly and having a radius of 145.00 feet; thence northwesterly and northeasterly along said curve through an angle of 180° 00′ 20″ a distance 455.54 feet to a line tangent; and thence south 78° 46′ 00″ east a distance of 657.68 feet to the true point of beginning of this description. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 2 (part), 1980: prior code § 3300.6 (part))
