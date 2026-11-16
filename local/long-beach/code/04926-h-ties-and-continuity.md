@@ -1,0 +1,36 @@
+# H. Ties and continuity.
+
+All parts of the structure included in the scope of Subsection 18.70.050.B shall be interconnected and the connection shall be capable of resisting the seismic force created by the parts being connected. Any smaller portion of a building shall be tied to the remainder of the building with elements having a strength of 0.1833 times the tributary dead load of the smaller portion.
+A positive connection for resisting a horizontal force acting parallel to the member shall be provided for each beam, girder or truss included in the lateral load path. This force shall not be less than 0.08 times the combined tributary dead and live loads or as required by the lateral load path transfer, whichever is greater.
+
+I. Collector elements. Collector elements shall be provided which can transfer the seismic forces originating in other portions of the building to the elements within the scope of Subsection 18.70.050.B that provide resistance to those forces.
+
+J. Horizontal diaphragms. The analysis of shear demand or capacity of an existing plywood or diagonally sheathed horizontal diaphragm need not be investigated unless the diaphragm is required to transfer lateral forces from the lateral-resisting elements above the diaphragm to other lateral-force-resisting elements below the diaphragm due to offset in placement of the elements. Wood diaphragms in structures that support floors or roofs above shall not be allowed to transmit lateral forces by rotation or cantilever. However, rotational effects shall be accounted for when unsymmetric wall stiffness increases shear demands.
+
+EXCEPTION: Diaphragms that cantilever twenty-five percent (25%) or less of the distance between lines of lateral-force-resisting elements from which the diaphragm cantilevers may transmit their shears by cantilever provided that rotational effects on shear walls parallel and perpendicular to the load are accounted for.
+
+K. Shear walls. Shear walls shall have sufficient strength and stiffness to resist the tributary seismic loads and shall conform to the special requirements of this subsection.
+
+1. Gypsum or plaster products. Gypsum or plaster products shall not be used to provide lateral resistance.
+
+2. Wood structural panels.
+
+a. Drift limit. Wood structural panel shear walls shall meet the story drift limitation of Subsection 18.70.050.F. Conformance to the story drift limitation shall be determined by approved testing or calculation or analogies drawn therefrom and not the use of an aspect ratio. Calculated deflection shall be in accordance with Section 2305.3 of the California Building Code adopted in Chapter 18.40 and twenty-five percent (25%) shall be added to account for inelastic action and repetitive loading. Contribution to the deflection from the anchor or tie down slippage shall also be included. The slippage contribution shall include the vertical elongation of the metal, the vertical slippage of the connectors and compression or shrinkage of the wood elements. The vertical slippage shall be multiplied by the aspect ratio and added to the total horizontal deflection. Individual shear panels shall be permitted to exceed the maximum aspect ratio provided the story drift and allowable shear capacities are not exceeded.
+
+b. Openings. Openings are permitted in shear walls if they do not exceed fifty percent (50%) of the height or width of the shear wall. The remaining portion of the shear wall shall be strengthened for the transfer and increase of all shearing forces caused by the opening. The resulting shear wall shall be analyzed as a mosaic of shear-resisting elements. Blocking and steel strapping shall be employed at the corners of the opening to transfer forces from discontinuous boundary elements into adjoining panel elements.
+
+The effects of openings on the stiffness of the shear wall shall be demonstrated to comply with the requirements of Subsection 18.70.050.F. The stiffness shall be calculated using the properties of the different shear elements making up the shear wall or it shall be demonstrated by approved testing. When shear walls cannot be made to conform to the requirements of this section because of existing openings, the openings shall be relocated or reduced in width to meet the strength and stiffness requirements of the lateral loads. Relocated and altered openings shall comply with the emergency escape requirements in Chapter 10 of the California Building Code adopted in Chapter 18.40. Relocated and altered openings shall comply with the light and ventilation requirements in Chapter 12 of the California Building Code adopted in Chapter 18.40 or Chapter 3 of the California Residential Code adopted in Chapter 18.41 unless otherwise approved by the Building Official.
+
+c. Wood species of framing members. Allowable shear values for wood structural panels shall consider the species of the framing members. When the allowable shear values are based on Douglas Fir-larch framing members and framing members are constructed of other species of lumber, the allowable shear values shall be multiplied by the appropriate factors determined in accordance with Chapter 23 of the California Building Code adopted in Chapter 18.40.
+
+3. Mechanical penetrations. Mechanical penetrations in shear walls that exceed the provisions of Chapter 23 of the California Building Code adopted in Chapter 18.40 or the California Building Code adopted in Chapter 18.40 or the California Residential Code adopted in Chapter 18.41 shall be accounted for in the design or the shear wall shall be analyzed as two separate walls on each side of the penetration.
+
+4. Substitution for three-inch nominal width framing members. Two (2) two-inch nominal width framing members shall be permitted in lieu of any required three-inch nominal width framing member when the existing and new framing member are of equal dimensions, are connected as required to transfer the in-plane shear between them and the sheathing fasteners are equally divided between them.
+
+5. Hold-down connectors.
+
+a. Expansion anchors in tension. Expansion anchors that provide tension strength by friction resistance shall not be used to connect hold down devices to existing concrete or masonry elements. Expansion anchors shall be permitted to provide tension strength by bearing.
+
+b. Required depth of embedment. The required depth of embedment or edge distance for the anchor used in the hold down connector shall be provided in the concrete or masonry below any plain concrete slab unless satisfactory evidence is submitted to the Building Official that shows that the concrete slab and footings are of monolithic construction.
+
+c. Required preload of bolted hold-down connectors. Bolted hold down connectors shall be preloaded to reduce slippage of the connector. Preloading shall consist of tightening the nut on the tension anchor after the placement but before the tightening of the shear bolts in the panel flange member. The tension anchor shall be tightened until the shear bolts are in firm contact with the edge of the hole nearest the direction of the tension anchor. Hold down connectors with self-jigging bolt standoffs shall be installed in a manner to permit preloading. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
