@@ -1,0 +1,12 @@
+# 9.12.240 Manner of abatement.
+
+A. Unless otherwise provided by the city council, the fire chief may have said work of abatement on or in front of each lot or parcel performed by himself and his assistants, deputies and employees; or, in lieu thereof, he may have such work performed by contract awarded by him to a contractor; provided, that the total amount required to be paid by the city pursuant to any such contract shall not exceed three thousand dollars per parcel or lot; and provided further, that before awarding any such contract he shall solicit not less than three informal bids or quotations therefor, and the price agreed to be paid pursuant to the contract shall not exceed the lowest responsible bid or quotation received by him for such work, the contract may cover work performable on or in front of one or more lots or parcels or both; and in the event it covers work on or in front of more than one lot or parcel, the cost thereof may be apportioned between the lots or parcels on an area or other reasonable basis.
+
+B. In lieu of the above, the city council may in its discretion have the above-mentioned work performed by contract awarded by the city council on the basis of competitive bids let to the lowest responsible bidder pursuant to the procedure set forth in Section 1217 of the Charter
+of the City of San José. In such event, the contractor shall keep an account of the cost of abatement on or in front of each lot or parcel and shall render an itemized report in writing to the fire chief showing the cost of abating the nuisance on or in front of each separate lot or parcel or both.
+
+C. All work of abatement, whether done by the fire chief or by contract, shall be done under the supervision of the fire chief.
+
+D. Such work, if performed by the fire chief, his assistants, deputies, or employees, may be done by discing, rototilling, plowing, burning or any other means which the fire chief deems reasonable and necessary under the circumstances. If such work is to be performed by a contractor pursuant to an award made by the fire chief, the work shall be performed in such of said manners as may be specified by the fire chief in said contract, except that no burning shall be permitted by such contractor. If the work is to be done by a contractor pursuant to the contract awarded by the city council, the work shall be performed in such a manner as is specified in the contract.
+
+(Prior code § 3200.34; Ord. 20750.)
