@@ -1,0 +1,6 @@
+# 3.64.120 Delinquent payment penalty.
+
+A. If any operator fails or refuses to remit to the business license section the proper amount of the tax required to be collected and paid under this Chapter on or before the last day of the month following the month in which said taxes were collected by the operator, and up to a period of thirty (30) days thereafter, shall have added to such tax a penalty of twenty-five percent (25%) of the amount of the tax, in addition to the amount of the tax, which penalty shall immediately become a part of the tax due for collection purposes.
+
+B. Any operator who fails or refuses to remit to the business license section the proper amount of the tax required to be collected and paid under this Chapter for any period more than thirty (30) days following the date on which the remittance first became delinquent shall pay a delinquency penalty of fifty percent (50%) of the amount of the tax in addition to the amount of the tax, which penalty shall immediately become part of the tax due for collection purposes.
+C. An additional penalty of one percent (1%) per month shall be assessed on the tax remaining unpaid more than sixty (60) days following the date on which the remittance first became delinquent. (Ord. ORD-05-0010 § 22, 2005: Ord. C-5584 § 1, 1980: Ord. C-5508 § 1, 1979: prior code § 2454)
