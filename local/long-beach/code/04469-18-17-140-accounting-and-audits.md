@@ -1,0 +1,6 @@
+# 18.17.140 Accounting and audits.
+
+A. For each subfund established pursuant to Section 18.17.090, the City shall, within sixty (60) days of the close of each fiscal year, make available to the public the beginning and ending balance for the fiscal year, and the Transportation Improvement Fees, interest and other income and the
+amount of expenditures by public facility and the amount of refunds made during the fiscal year. The City Council shall review this information at the next regularly scheduled public meeting not less than fifteen (15) days after the availability of the information required hereby.
+
+B. Any applicant may request an audit of the Transportation Improvement Fee in order to determine whether the fee exceeds the amount reasonably necessary to provide the transportation improvements to serve development at the level of service set forth in the traffic mitigation program. Upon such request for an audit, the City Council may request the City auditor to conduct an audit to determine whether the Transportation Improvement Fee is reasonable. Any costs incurred by the City in having an audit conducted may be recovered from the applicant who requests the audit. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
