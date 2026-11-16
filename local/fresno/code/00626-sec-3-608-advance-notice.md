@@ -1,0 +1,5 @@
+# SEC. 3-608. ADVANCE NOTICE.
+
+(a) Except as provided in subsection (b) of this section, advance written notice shall be given by the Director to each recognized employee organization affected by any ordinance, rule, resolution, or regulation directly relating to matters within the scope of representation and proposed to be adopted by the Director, by the Council, or by any board or commission of the city, and each such organization shall be given the opportunity to consult with the Director prior to such adoption.
+
+(b) In cases of emergency when the Director or the Council or any board or commission of the city adopts immediately an ordinance, rule, resolution, or regulation directly relating to matters within the scope of representation without prior notice or consultation with a recognized employee organization, the Director shall provide such notice and opportunity to consult at an early practicable time following the adoption of such ordinance, rule, resolution, or regulation. (Added Ord. 72-1, 1972).
