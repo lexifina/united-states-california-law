@@ -1,0 +1,3 @@
+# 3.52.695 Surrender—Payment—Premium—Failure to surrender for payment.
+
+If notice of advanced maturity is given, the Bond shall mature and become payable on the date fixed for maturity in the notice. The Treasurer shall set aside to the credit of the Owner of the Bond the amount of principal and accrued interest then due on the Bond together with the redemption premium and the Bond shall then be deemed to have matured and interest shall cease to accrue on the Bond. The amount so set aside shall on the date fixed for maturity in the notice and upon the surrender and cancellation of the Bond be paid to the holder or Owner of the Bond. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
