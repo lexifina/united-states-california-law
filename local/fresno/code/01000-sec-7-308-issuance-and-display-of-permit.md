@@ -1,0 +1,3 @@
+# SEC. 7-308. ISSUANCE AND DISPLAY OF PERMIT.
+
+After compliance with Section 7-307 by the applicant, the Controller shall grant and issue to each applicant a separate permit for each place of business. A permit is not assignable and is valid only for the person in whose name it is issued and for the transaction of business at the place designated therein; provided, however, a change of location may be endorsed upon the permit by the Controller. The permit shall at all times be conspicuously displayed at the place for which issued. No fee shall be charged for the issuance of, or the endorsement of a change of location of a permit. (Orig. Ord. 3373; Am. Ord. 5308, 1958).
