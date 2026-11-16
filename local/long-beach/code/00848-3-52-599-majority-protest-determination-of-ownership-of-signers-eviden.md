@@ -1,0 +1,3 @@
+# 3.52.599 Majority protest—Determination of ownership of signers—Evidence considered.
+
+If it shall be necessary, in order to find whether a majority protest exists, to determine whether any or all of the signers of written protests are the Owners of property to be assessed, the City Council shall make such determination from the last equalized assessment roll, any written evidence submitted with a written protest and any other evidence received at the hearing. The City Council shall be under no duty to obtain or consider any other evidence as to ownership of property and its determination of ownership shall be final and conclusive. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
