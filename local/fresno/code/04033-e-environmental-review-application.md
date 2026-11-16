@@ -1,0 +1,3 @@
+# E. Environmental Review Application.
+
+If the proposed project is not exempt from environmental review, the applicant shall submit an application for environmental review. After receiving an environmental review application and required studies, the Director shall determine whether to require preparation of an Environmental Impact Report (EIR), Negative Declaration or Mitigated Negative Declaration or whether the project is within the scope of a Master EIR, or other appropriate document authorized by CEQA. In order to make this determination, the Director shall prepare or cause the preparation of an Initial Study at the applicant's expense.
