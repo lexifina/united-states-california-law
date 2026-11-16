@@ -1,0 +1,10 @@
+# 8.29.050 Litter—Prevention from scattering—Hauling.
+
+A. Persons placing litter in authorized public or private receptacles shall do so in such a manner as to prevent it from being carried or deposited by the elements upon any public place or private premises.
+
+B. It is unlawful for any person, firm or corporation to move, carry, haul or transport or to cause to be moved, carried, hauled or transported any sawdust, dirt, sand, gravel, rock or other loose substance on, along or over any street within the city save and except under the conditions set forth in this section:
+
+1. All boxes, carts, wagons, trucks, vehicles or other receptacles used in moving, carrying, hauling or transporting any sawdust, dirt, sand, gravel, rock or other loose substances on, along or over any street within the city, shall be so constructed as to be sufficiently tight and strong to prevent any sifting, leaking, spilling, or blowing therefrom, and no sawdust, dirt, sand, gravel, rock or other loose substances shall be moved, carried, hauled or transported on, along or over any of said streets unless the same is in such box, cart, wagon, truck,
+dray or other vehicle so constructed, and no person while moving, carrying, hauling or transporting any such substance on, along or over any such street shall allow or permit the same to shift, leak, spill or blow dirt upon any such street or other public or private property.
+
+2. Upon unloading or dumping any box, cart, wagon, truck, vehicle or other receptacle which has been used in moving, carrying hauling or transporting any sawdust, dirt, sand, gravel, rock or other loose substance and before leaving the place of such unloading or dumping and before going on, along or over any street within the city, the person or persons in charge thereof shall remove or cause to be removed therefrom and from every part thereof all loose sawdust, dirt, sand, gravel, rock or other loose substance to such an extent that the same will not spill, fall or go on or upon any such street or other public or private property. (Ord. 3070 § 2, 1986)
