@@ -1,0 +1,5 @@
+# 21.51.235 Home occupations.
+
+A. **Intent.** A home occupation permit is intended for home enterprises that are incidental to the use of the dwelling unit and does not change the principal character or use of the dwelling. The home occupation shall be compatible with surrounding residential uses and not have characteristics associated with the use that would reduce the surrounding residents’ enjoyment of their neighborhood. As an ancillary activity to those uses permitted in the applicable residential zone in which the subject site is located, the following home-based businesses may be conducted at the site:
+
+1. **Professional Office Uses.** A professional office use is a business whose principal product is information, management or design, including but not limited to, accounting, architecture, artist/talent management and promotion, brokerage, business/financial management, computer programming and software development, consulting, direct sales (incl. internet sales), credit/financial counseling, drafting and illustration, engineering, fashion design, interior decoration
