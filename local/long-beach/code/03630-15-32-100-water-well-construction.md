@@ -1,0 +1,5 @@
+# 15.32.100 Water well—Construction.
+
+A. All water wells hereafter drilled, dug, or bored, shall have a durable, watertight casing which shall extend to a depth that will exclude contamination or pollution by surface drainage and undesirable groundwater and extend at least eighteen inches (18") above the surrounding natural ground level at the well site after drilling and until the pump is permanently mounted.
+
+B. All gravel-packed wells shall have an outside water-tight casing meeting the requirements of Subsection A of this Section. The top of the space between the outer and inner casings shall be closed or sealed to exclude surface drainage. The space between the outer casing and the drill hole shall be sealed as required by Section 15.32.040. When an additional pipe is provided for a gravel chute, the top thereof shall extend above the floor or ground level and be fitted with a tight cap or lid unless in a locked room or an enclosure which is locked, bolted or screwed on tightly. (Prior code § 5710.9)
