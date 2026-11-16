@@ -1,0 +1,3 @@
+# 3.04.070 Public hearings.
+
+Before adoption of the budget, the City Council shall hold one (1) or more public hearings on the City Manager's recommended budget. At the meeting at which the budget message and recommended budget are submitted as provided in Section 3.04.030, the City Council shall determine the place and time of the public hearings on the budget, and shall cause a notice of the hearings to be published in accordance with law. At such public hearings all interested persons shall be given an opportunity to be heard regarding program priorities, revenue estimates, proposed expenditures or any other matter relating to the adoption of the budget. (Ord. C-5669 § 1 (part), 1981: prior code § 2670.6)
