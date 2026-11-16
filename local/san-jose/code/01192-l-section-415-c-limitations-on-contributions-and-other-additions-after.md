@@ -1,0 +1,21 @@
+# L. Section 415(c) limitations on contributions and other additions. After-tax member contributions or other annual additions with respect to a member may not exceed the lesser of forty thousand dollars (as adjusted pursuant to Section 415(d) of the Internal Revenue Code) or one hundred percent of the member's compensation.
+
+1. Annual additions are defined to mean the sum (for any year) of employer contributions to a defined contribution plan, member contributions, and forfeitures credited to a member's individual account. Member contributions are determined without regard to rollover contributions and to picked-up employee contributions that are paid to a defined benefit plan.
+
+2. For purposes of applying Section 415(c) of the Internal Revenue Code and for no other purpose, the definition of compensation where applicable shall be compensation actually paid or made available during a limitation year, except as noted below and as permitted by Treasury Regulation Section 1.415(c)-2, or successor regulation; provided, however, that member contributions picked up under Section 414(h) of the Internal Revenue Code shall not be treated as compensation.
+
+3. Compensation shall be defined as wages within the meaning of Section 3401(a) of the Internal Revenue Code and all other payments of compensation to an employee by an employer for which the employer is required to furnish the employee a written statement under Sections 6041(d), 6051(a)(3) and 6052 of the Internal Revenue Code and shall be determined without regard to any rules under Section 3401(a) of the Internal Revenue Code that limit the remuneration included in wages based on the nature or location of the employment or the services performed (such as the exception for agricultural labor in Section 3401(a)(2) of the Internal Revenue Code).
+
+a. However, for limitation years beginning after December 31, 1997, compensation shall also include amounts that would otherwise be included in compensation but for an election under Section 125(a), 402(e)(3), 402(h)(1)(B), 402(k), or 457(b) of the Internal Revenue Code. For limitation years beginning after December 31, 2000, compensation shall also include any elective amounts that are not includible in the gross income of the member by reason of Section 132(f)(4) of the Internal Revenue Code.
+
+b. For limitation years beginning on and after January 1, 2008, compensation for the limitation year shall also include compensation paid by the later of two and one-half months after a member’s severance from employment or the end of the limitation year that includes the date of the member’s severance from employment if:
+
+i. The payment is regular compensation for services during the member’s regular working hours, or compensation for services outside the member’s regular working hours (such as overtime or shift differential), commissions, bonuses or other similar payments, and, absent a severance from employment, the payments would have been paid to the member while the member continued in employment with the employer; or
+
+ii. The payment is for unused accrued bona fide sick, vacation or other leave that the member would have been able to use if employment had continued; or
+
+iii. Payments pursuant to a nonqualified unfunded deferred compensation plan, but only if the payments would have been paid to the member at the same time if the member had continued employment with the employer and only to the extent that the payment is includible in the member’s gross income.
+
+Any payments not described in Subparagraph b. above are not considered compensation if paid after severance from employment, even if they are paid within two and one-half months following severance from employment, except for payments to the individual who does not currently perform services for the employer by reason of qualified military service (within the meaning of Section 414(u)(1) of the Internal Revenue Code) to the extent these payments do not exceed the amounts the individual would have received if the individual had continued to perform services for the employer rather than entering qualified military service.
+
+An employee who is in qualified military service (within the meaning of Section 414(u)(1) of the Internal Revenue Code), shall be treated as receiving
