@@ -1,0 +1,32 @@
+# PERSONNEL
+
+ii. The annual amount of the straight life annuity commencing at the same annuity starting date that has the same actuarial present value as the form of benefit payable to the member, computed using a five percent interest assumption (or the applicable statutory interest assumption) and (i) for years prior to January 1, 2008, the applicable mortality tables described in Treasury Regulation Section 1.417(e)-1(d)(2) (Revenue Ruling 2001-62 or any subsequent Revenue Ruling modifying the applicable provisions of Revenue Rulings 2001-62), and (ii) for years after December 31, 2007, the applicable mortality tables described in Section 417(e)(3)(B) of the Internal Revenue Code (Notice 2008-85 or any subsequent Internal Revenue Service guidance implementing Section 417(e)(3)(B) of the Internal Revenue Code); or
+
+b. For a benefit paid in a form to which Section 417(e)(3) of the Internal Revenue Code applies (such as a lump sum benefit), the actuarially equivalent straight life annuity benefit that is the greatest of:
+
+i. The annual amount of the straight life annuity commencing at the annuity starting date that has the same actuarial present value as the particular form of benefit payable, computed using the interest rate and mortality table, or tabular factor, specified in the plan for actuarial equivalence;
+
+ii. The annual amount of the straight life annuity commencing at the annuity starting date that has the same actuarial present value as the particular form of benefit payable, computed using a five and one-half percent interest assumption (or the applicable statutory interest assumption) and (i) for years prior to January 1, 2008, the applicable mortality table for the distribution under Treasury Regulation Section 1.417(e)-1(d)(2) (the mortality table specified in Revenue Ruling 2001-62 or any subsequent Revenue Ruling modifying the applicable provisions of Revenue Ruling 2001-62), and (ii) for years after December 31, 2007, the applicable mortality tables described in Section 417(e)(3)(B) of the Internal Revenue Code (Notice 2008-85 or any subsequent Internal Revenue Service guidance implementing Section 417(e)(3)(B) of the Internal Revenue Code); or
+
+iii. The annual amount of the straight life annuity commencing at the annuity starting date that has the same actuarial present value as the particular form of benefit payable (computed using the applicable interest rate for the distribution under Treasury Regulation Section 1.417(e)-1(d)(3) (the thirty-year Treasury rate (prior to January 1, 2007, using the rate in effect for the month prior to retirement, and on and after January 1, 2007, using the rate the in effect for the first day of the plan year with
+a one-year stabilization period)) and (i) for years prior to January 1, 2008, the applicable mortality rate for the distribution under Treasury Regulation Section 1.417(e)-1(d)(2) (the mortality table specified in Revenue Ruling 2001-62 or any subsequent Revenue Ruling modifying the applicable provisions of Revenue Ruling 2001-62), and (ii) for years after December 31, 2007, the applicable mortality tables described in Section 417(e)(3)(B) of the Internal Revenue Code (Notice 2008-85 or any subsequent Internal Revenue Service guidance implementing Section 417(e)(3)(B) of the Internal Revenue Code), divided by 1.05.
+
+G. Benefits for which no adjustment of 415(b) limit is required. For purposes of this section, the following benefits shall not be taken into account in adjusting these limits:
+
+1. Any ancillary benefit which is not directly related to retirement income benefits;
+
+2. That portion of any joint and survivor annuity that constitutes a qualified joint and survivor annuity;
+
+3. Any other benefit not required under Section 415(b)(2) of the Internal Revenue Code and treasury regulations thereunder to be taken into account for purposes of the limitation of Section 415(b)(1) of the Internal Revenue Code.
+
+H. Other adjustments in 415(b) limitation.
+
+1. In the event the member's retirement benefits become payable before age sixty-two, the limit prescribed by this section shall be reduced in accordance with treasury regulations pursuant to the provisions of Section 415(b) of the Internal Revenue Code, so that such limit (as so reduced) equals an annual straight life benefit (when such retirement income benefit begins) which is equivalent to a one hundred sixty thousand dollar (as adjusted) annual benefit beginning at age sixty-two, using assumptions described under the treasury regulations.
+
+2. In the event the member's benefit is based on at least fifteen years of service as a full-time employee of any police or fire department or on fifteen years of military service, the adjustments provided for in Subsection H.1. above shall not apply.
+
+3. The reductions provided for in Subsection H.1. above shall not be applicable to income received from a governmental plan (i) as a result of the recipient becoming disabled by reason of personal injuries or sickness or (ii) by the beneficiaries, survivors, or the estate of an employee as the result of the death of the employee.
+
+I. Less than ten years of participation adjustment for 415(b) limitations. The maximum retirement benefits payable to any member who has completed less than ten years of participation shall be the amount determined under Subsection E. multiplied by a fraction, the numerator of which is the number of the member's years of participation and the denominator of which is ten. The reduction provided by this subsection cannot reduce the maximum benefit below ten percent. The reduction provided for in this subsection shall not be applicable to pre-retirement disability benefits or pre-retirement death benefits.
+
+J. Ten thousand dollar limit. Notwithstanding the foregoing, the retirement benefit payable with respect to a member shall be deemed not to exceed the 415 limit if the benefits payable, with respect to such member under this plan and under all other qualified defined benefit pension plans to which the member's employer contributes, do not exceed ten thousand dollars for the applicable limitation year
