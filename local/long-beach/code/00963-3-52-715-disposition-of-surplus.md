@@ -1,0 +1,3 @@
+# 3.52.715 Disposition of surplus.
+
+If there is a surplus remaining in the redemption fund after payment of all Bonds and the interest thereon, that surplus shall first be applied to repayment to the City of any advances made by the City, and also of any costs incurred by it under Subdivision 2 and Subdivision 3. The remainder shall be repaid in accordance with the provisions of Section 3.52.714 to persons paying supplemental assessments, if any, and the balance may be proportionately credited upon the final installments due upon the assessments securing the Bonds and repaid to those persons whose assessments have been previously paid or may be transferred to the General Fund of the City. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
