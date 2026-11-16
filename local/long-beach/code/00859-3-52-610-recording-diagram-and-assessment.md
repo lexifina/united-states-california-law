@@ -1,0 +1,3 @@
+# 3.52.610 Recording diagram and assessment.
+
+The Assessment Engineer shall record or cause to be recorded the diagram and assessments received pursuant to Section 3.52.609 in a book to be kept for that purpose in his or her office. Upon the date of such recordation, the assessment shall become due and payable in accordance with its terms, except that the City Council may provide in the resolution adopted pursuant to Section 3.52.600 that all or any portion of the assessment becomes due and payable on the dates necessary for payment of the Bonds which represent the assessment or portion thereof. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
