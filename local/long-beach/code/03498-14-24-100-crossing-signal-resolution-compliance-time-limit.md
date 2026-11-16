@@ -1,0 +1,3 @@
+# 14.24.100 Crossing signal resolution—Compliance—Time limit.
+
+A certified copy of the resolution ordering shall be served upon each of the railroad companies named in the resolution of necessity in the same manner as the service of a summons, and thereafter the railroad company or companies shall station the flagmen within fifteen (15) days after the service of the certified copy of the resolution ordering, or shall commence, within the fifteen (15) days, and thereafter diligently prosecute to completion, the placing of the automatic warning signals or signal bells, as the case may be. (Prior code § 7534.12)
