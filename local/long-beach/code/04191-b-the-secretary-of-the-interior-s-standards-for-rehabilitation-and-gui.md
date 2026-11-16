@@ -1,0 +1,3 @@
+# B. The Secretary of the Interior's "Standards for Rehabilitation and Guidelines for Rehabilitating Historic Buildings" are incorporated by reference, and shall serve as standards and guidelines
+
+for future exterior changes to the sign. All exterior changes, whether or not they require a building permit, shall require a Certificate of Appropriateness from the Cultural Heritage Commission. Any exterior alterations, modifications or repair of the sign shall be consistent with the character-defining architectural features, and shall not adversely affect the historical materials, design or detailing. (Ord. C-7345 § 1, 1995)
