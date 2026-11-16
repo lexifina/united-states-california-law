@@ -1,0 +1,3 @@
+# 14.08.290 Relocation of existing interferences.
+
+Permittee shall move and relocate all interferences, including trees, poles, street lighting systems, parking meters, sewers, storm drain appurtenances and culverts located within the area of work which will interfere with the facilities, at the permittee's expense. Permittee shall obtain consent of the owner of the interference for the removal or relocation and shall furnish to the City Engineer satisfactory evidence of all necessary arrangements for removal or relocation of the interference prior to the issuance of the permit. (ORD-19-0032 § 10, 2019; Ord. C-7933 § 1, 2004)
