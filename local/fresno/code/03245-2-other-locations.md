@@ -1,0 +1,3 @@
+# 2. Other Locations.
+
+Active spaces, such as individual dwelling unit entrances, cinemas/theaters, eating and drinking establishments, offices, personal services, general retail, or residential or office lobbies, or shall occupy no less than 60 percent of building frontage along public streets. Inactive and utilitarian spaces, such as storage, utility rooms, or facilities which are occupied infrequently shall not occupy more than 50 percent of the building frontage along public streets. Sites with frontage on multiple streets may not be required to meet this standard along the street with the lowest functional classification or least visual prominence, at the discretion of the Review Authority.
