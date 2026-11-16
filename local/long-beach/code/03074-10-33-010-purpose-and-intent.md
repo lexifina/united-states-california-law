@@ -1,0 +1,3 @@
+# 10.33.010 Purpose and intent.
+
+This Chapter is enacted pursuant to authority granted by California Vehicle Code Sections 22507 and 22507.5, to alleviate serious problems in certain residential areas of the City due to temporary construction activities which may displace normal parking patterns and lead to the parking of motor vehicles on streets by nonresidents thereof for extended periods of time, and the ignoring of public transit alternatives to automobile travel available to said nonresidents, resulting in neighborhood decline in said areas by reason of traffic congestion, noise, air pollution, traffic hazards and inability of residents therein to park their motor vehicles near their residences. (ORD-12-0017(Emerg.) § 1, 2012)
