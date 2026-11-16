@@ -1,0 +1,9 @@
+# 10.46.150 Hearing on charges.
+
+A. Within fifteen (15) days from the date of the notice to pay, the property owner, or any person having an interest in the matter may demand a hearing on the reasonableness of such charges. The demand shall be in writing and filed with the Building Official. It shall describe the property involved, the reasons for objecting, and the address of the applicant for service of notices in connection with such hearing.
+
+B. The Building Official shall set a date for hearing such protest by the Board of Examiners, Appeals and Condemnation within a reasonable time. The Building Official shall send written notice of such hearing to the person whose name appears on the current equalized assessment roll as the owner of the premises involved. Such service may be made either by personal delivery of the notice or by depositing it in the United States mail, postage prepaid, as certified, first class mail, return receipt requested, addressed to the owner at the most recent address appearing on the assessment roll, or if no address appears on the roll, such service may be made by posting the notice in a conspicuous place upon the property. Proof of the service of the notice shall be made by affidavit of the person making the service, and the affidavit shall be sufficient for all purposes.
+
+C. At the time set for such hearing, the Board shall hear all evidence pertinent to the reasonableness of such charges and shall then either confirm or modify the charges. The decision of the Board shall be final.
+
+D. A copy of the Board’s determination shall be served by mail upon the owner of the affected premises. Service shall be completed at the time of its deposit in a receptacle maintained by the United States Postal Service, with postage fully prepaid. (Ord. C-6606 § 2 (part), 1989)
