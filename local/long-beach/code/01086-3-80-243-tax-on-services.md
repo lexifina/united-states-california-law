@@ -1,0 +1,5 @@
+# 3.80.243 Tax on services.
+
+A. Every person engaged in the business of services in the City shall pay an annual business license tax to the City consisting of a flat tax of two hundred forty-four dollars and fifty-eight cents ( $244.58), plus an additional tax in the amount of twelve dollars and seventy cents ($ 12.70) for each employee of such business based on its average number of employees (based upon CPI base year 2000).
+
+B. Every independent contractor engaged in the business of services which are secondary to another service business located at the same address shall pay an annual business license tax to the City consisting of a flat tax of one hundred fifty dollars ( $150.00), plus an additional tax in the amount of twelve dollars and seventy cents ($ 12.70) for each employee of such business based on its average number of employees (based upon CPI base year 2000). The independent contractor’s business shall be customarily incidental and/or necessarily related to the principal business in order to be eligible for this lesser tax rate. (Ord. C-7783 § 11, 2002: Ord. C-6837 § 9, 1990: Ord. C-6259 § 1 (part), 1986)
