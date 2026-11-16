@@ -1,0 +1,6 @@
+# 15.44.220 Permit—Transfer.
+
+A. Permittee shall not sell, lease, assign or transfer any of the rights or privileges authorized by any permit or permit supplement issued pursuant to the provisions of this Chapter, or pursuant to Ordinances C 2843 or C 2998 prior to their repeal, or any facilities installed pursuant thereto, unless approved by order of the City. Any purported or attempted sale, lease, assignment or transfer thereof, without the approval, regardless of whether made voluntarily or otherwise, is void and of no effect and transfers none of the rights or privileges authorized by the permit or permit supplement.
+
+B. In the event such a sale, lease assignment or transfer is approved by the City as provided in this Section, then and in that event the permit or
+permit supplement shall, upon acceptance thereof by the permittee's successor in interest, be binding upon the successor to the same extent and in like manner as upon permittee. Such acceptance by permittee's successor in interest shall be evidenced by its filing with the Department of Public Works of a faithful performance bond in similar form and amount as required in Section 15.44.230 and an insurance policy in compliance with the provisions of Section 15.44.190. (Ord. C 6398 § 1 (part), 1987)
