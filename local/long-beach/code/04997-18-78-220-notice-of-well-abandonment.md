@@ -1,0 +1,7 @@
+# 18.78.220 Notice of well abandonment.
+
+A. Well Abandonment Request and Equivalency Standard Review. The Development Coordinator or designee, including, but not limited to, the City’s Peer Review consultant, shall review the Well Safety Evaluation report and other relevant information provided by the applicant for well(s) that are submitted for Well Abandonment Requests and Equivalency Standard considerations in order to determine if the well abandonment is adequate to prevent hydrocarbons from reaching the surface of the well. The determination shall be based on, at a minimum, a review of a history of all work performed on the well, and an independently constructed detailed wellbore diagram showing the current condition of the well;
+
+B. Safety Assessment Letter. The Development Coordinator or designee, including, but not limited to, a Peer Review Consultant, shall provide a Safety Assessment Letter based on provided relevant project documentation to determine if the well(s) abandonment complies with the equivalency abandonment standard;
+
+C. Inspections. Field inspections for the well abandonment will be based on receiving a final CALGEM approval letter for wells that will be abandoned to current CALGEM standards. For a well abandonment that will be submitted through the City’s "Equivalency Standards", a certification letter shall be required from the projects Qualified Professional Engineer. (ORD-22-0033 § 1(Exh. A), 2022; ORD-21-0018 § 1, 2021)
