@@ -1,0 +1,5 @@
+# SEC. 12-708. ENCROACHMENTS.
+
+(a) **Buildings.** No building, structure, or other improvement other than landscaping or paving, whether publicly or privately owned, shall hereafter be erected, altered in any manner, moved in or placed within the official plan lines of streets and highways as adopted pursuant to or by this article, or closer to the street lines than the building setback lines as determined by the zoning ordinance or as established by map approved by the city, and no permit or approval therefor shall be issued by any official or employee of the city, except that alterations or signs on existing structures which do not enlarge the sign or the structure by adding to, enlarging or extending said structure into the area lying between the existing street property line and the official plan line may be approved.
+
+(b) **Minor Structures.** This section shall not apply to gardens or to other yard uses, or to yard fences or non-permanent structures otherwise permitted under this Code. (Rep. and Added Ord. 68-164, 1968).
