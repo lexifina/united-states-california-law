@@ -1,0 +1,3 @@
+# 3.80.130 Average number of employees.
+
+As used in this Chapter, "average number of employees" means the average number of persons employed daily in the person's business for the period of one (1) year and shall be determined by ascertaining the total number of hours of service performed by all employees during the preceding year, dividing the total number of hours of service thus obtained by the number of hours of service constituting a day's work (according to the custom and bylaws governing such employments), and by again dividing the sum thus obtained by the number of business days in each year. In computing the average number of employees, fractions of numbers shall be excluded. (Ord. C-6259 § 1 (part), 1986)
