@@ -1,0 +1,9 @@
+# 10.04.050 Parking control checker authority.
+
+A. Employees of the City employed in the classification of parking control checker, or such other classifications as approved by the appointing authority, are authorized and shall, in accordance with the applicable provisions of the Vehicle Code, have the duty to issue notices of violation of any statute of the State or any ordinance of the City or appropriate regulations issued thereunder relating to the standing or parking of a vehicle.
+
+B. Parking control checkers are designated and authorized to remove or cause the removal of a vehicle from a highway or other public property in accordance with the provisions of Sections 22651 and 22669 of the Vehicle Code, when said employees have been duly designated, authorized and assigned to perform such duties by the Chief of Police.
+
+C. Parking control checkers are authorized to regulate and direct traffic in accordance with the provisions of Section 21100 of the Vehicle Code, when said employees have been duly assigned or appointed to perform such duties.
+
+D. Nothing in this Section is intended to operate either in addition to or in contravention of Title 3, Chapter 4.5, of the Penal Code which expressly designates those persons who are classified as peace officers. Further, nothing in this Section is intended to or shall operate to change or shall have the effect of changing the status of the officers and employees authorized to act pursuant to this Section from public or miscellaneous officers and employees to individual peace officers or safety members or classes of peace officers or safety members for purposes of retirement, workers' compensation or similar injury or death benefits to which said officer or employee would not have been entitled as a public or miscellaneous officer or employee prior to the adoption of this Section. (Ord. C-7930 § 1, 2004; Ord. C-6125 § 1, 1985; Ord. C-5302 § 1, 1977; prior code § 3410.4.2.)
