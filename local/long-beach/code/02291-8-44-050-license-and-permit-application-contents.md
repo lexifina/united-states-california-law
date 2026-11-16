@@ -1,0 +1,3 @@
+# 8.44.050 License and permit - application contents.
+
+Every person desiring to carry on or conduct the business of a food facility in the City shall make a written application to, and upon forms furnished by, the Health Officer. Such application shall be verified and state the name and address of the applicant, the address at which the business is proposed to be carried on, a brief description of the nature of the business, products to be prepared or sold, equipment, method of operations, name under which, and places where the applicant conducted any similar business, if any, within twelve (12) months immediately preceding the date of the application. (ORD-24-0002 § 10, 2024; Prior code § 5510.15)
