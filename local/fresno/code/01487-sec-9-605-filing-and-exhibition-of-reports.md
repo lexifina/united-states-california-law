@@ -1,0 +1,3 @@
+# SEC. 9-605. FILING AND EXHIBITION OF REPORTS.
+
+No pawnbroker or secondhand dealer, or any agent or employee of such pawnbroker or secondhand dealer, shall fail, refuse or neglect to file a report, as required herein, in the manner, form, at the time and in all respects in accordance with the requirements of this article or shall fail, refuse or neglect to exhibit to the Chief of Police, or to any member of the Police Department, or to any officer authorized by law, immediately upon demand, any such record or report, or any goods, wares and merchandise, including radios for use in or upon automobiles, so purchased or received by such pawnbroker or secondhand dealer, or by any agent or employee of such pawnbroker or secondhand dealer. (Orig. Ord. 2600).
