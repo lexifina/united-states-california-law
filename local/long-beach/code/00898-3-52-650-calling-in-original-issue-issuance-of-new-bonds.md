@@ -1,0 +1,3 @@
+# 3.52.650 Calling in original issue—Issuance of new Bonds.
+
+If the City Council calls in the original issue of outstanding Bonds, the City Council may direct the Treasurer to, and the Treasurer shall thereupon, advance the maturity of the outstanding Bonds bearing interest in the manner provided in Subdivision 3, notwithstanding the fact that there may not be surplus moneys in the redemption fund with which to pay the same. New Bonds shall be issued in an aggregate amount equal to the total balance of the reassessment unpaid and shall bear interest from the date of recordation of the reassessment at the rate fixed by the City Council. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
