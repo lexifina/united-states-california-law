@@ -1,0 +1,7 @@
+# 3.60.070 Operative date of exemptions.
+
+A. Subsections 3.60.050.B.4 and 3.60.060.B.3 shall become operative on January 1st of the year following the year in which the State Board of Equalization adopts an assessment ratio for State-assessed property which is identical to the ratio which is required for local assessments by Section 401 of the Revenue and Taxation Code, at which time Subsections 3.56.050.B.3 and 3.56.060.B.2 shall become inoperative.
+
+B. In the event that Subsections 3.60.050.B.4 and 3.60.060.B.3 become operative and the State Board of Equalization subsequently adopts an assessment ratio for State-assessed property which is higher than the ratio which is required for local assessments by Section 401 of the Revenue and Taxation Code, Subsections 3.60.050.B.3 and 3.60.060.B.2 shall become operative on the first day of the month following the month in which such higher ratio is adopted, at which time Subsections 3.60.050.B.4 and 3.60.060.B.3 shall become inoperative until the first day of the month following the month in which the Board again adopts an assessment ratio for State-assessed property which is identical to the ratio required by local assessments by Section 401 of the Revenue and Taxation Code, at which time Subsections 3.60.050.B.4 and 3.60.060.B.3 shall again become operative and Subsections 3.60.050.B.3 and
+
+3.60.060.B.2 shall become inoperative. (Prior code § 2416.1)
