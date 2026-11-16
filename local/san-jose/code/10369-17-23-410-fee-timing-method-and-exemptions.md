@@ -1,0 +1,11 @@
+# 17.23.410 Fee - Timing, method and exemptions.
+
+A. Timing and Method. The fee imposed pursuant to Section 17.23.400 shall be paid at the time at which the residential occupancy permit fee, if applicable, is due and paid under Title 17 of this Code, provided that the fee may also be collected by a supplemental billing, or collected in an alternative manner if so provided in the Regulations. Said fee may be included as an Operating Expense under the definition contained in Section 17.23.820. The City Manager shall report to the City Council no less than once each year regarding the City Manager's recommendation and the recommendation of the Commission as to the amount of such fee necessary to recover the costs of administering this Chapter. The amount of the fee shall be determined by resolution of the City Council adopted from time to time. The fee shall not exceed the amount found by the City Council to be necessary to administer this Chapter, and the Council's finding in this regard shall be final. Payment by the Landlord of the fee shall be made at the same time and in conjunction with the residential occupancy permit fee, or in an alternative manner if so provided in the Regulations and the Director of Finance is hereby authorized to collect said fees in this manner.
+
+B. Late Payment. Whoever fails, for more than thirty (30) days after date of notice, to pay the fee required hereunder shall, in addition to said fee, pay an additional late charge assessment as determined by resolution of the City Council. No portion of any charge or fee for late payment or submission authorized by this Section, or any portion thereof, may be passed-through to the Tenant.
+
+C. Fee Credit Upon Transfer. In the event the residential occupancy permit is transferred to a subsequent owner of the Rental Unit for which the fee has been paid, the subsequent owner shall be deemed to have paid said fee for the Rental Unit.
+
+D. Fee Exemptions. The Regulations shall provide procedures and standards for a Landlord to prove eligibility for fee exemptions for Rent Stabilized Units based on claims of owner occupied units or units exempt pursuant to the definition provided in Section 17.23.167.B, Rent Stabilized Unit.
+
+(Ord. 30032.)
