@@ -1,0 +1,3 @@
+# 20.90.925 User-defined TDM strategy.
+
+A. Alternative Compliance. An applicant may apply for a User-Defined TDM Strategy as an alternative to those contained in the menu of TDM Strategies in the TDM Program Standards. This process shall be incorporated into the initial development permit or ministerial permit. The decision-making authority shall be the official or body designated to approve that development entitlement or ministerial permit. In the case where the applicant elects to replace an approved TDM plan with a user defined TDM strategy and no other development or ministerial permit would be required, the Director of Planning or the Director's designee, in consultation with the TDM Coordi-
