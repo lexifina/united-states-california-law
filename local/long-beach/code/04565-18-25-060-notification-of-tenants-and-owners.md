@@ -1,0 +1,10 @@
+# 18.25.060 Notification of tenants and owners.
+
+A. When the Building Official issues a notice of substandard building, notice of intent to order building vacated or an order to vacate in accordance with Sections 18.20.120 or 18.20.140, the Building Official shall notify the Department of Development Services of the issuance of the orders and the Department of Development Services shall inform the tenant households in writing of the procedure to apply for relocation assistance, what the tenant household's rights are, and who to contact with questions regarding relocation assistance. The Department of Development Services shall also inform the tenant household that the household may request payment of relocation assistance from the City in accordance with Section 18.25.090, if the owner fails, neglects, or refuses to make the required relocation payments in accordance with this chapter. Relocation assistance information shall be provided to tenant households in English, Spanish, Korean and Khmer to insure the information is accessible to limited English proficiency persons.
+
+B. The Department of Development Services shall also inform the property owner that failure to make required relocation payments within ten (10) days of notice may result in the City making payments on behalf of the owner, and that failure to reimburse the City for all payments made and other costs and penalties incurred shall result in a lien being placed on the owner's property.
+
+C. The issuance of an order to vacate shall not relieve the property owner of any legal obligations, including any obligation to provide any notice imposed by any provisions of federal, State, or local laws or ordinances.
+
+D. At the time a notice of substandard building is issued in accordance with Section 18.20.120,
+the City shall also notify the property owner of the obligation to pay tenant relocation if required repairs are not made within the time specified in the notice of substandard building. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
