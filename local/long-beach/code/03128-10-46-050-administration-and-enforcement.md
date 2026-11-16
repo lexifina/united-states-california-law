@@ -1,0 +1,3 @@
+# 10.46.050 Administration and enforcement.
+
+Except as otherwise provided in this Chapter, the provisions of this Chapter may be administered and enforced by the Building Official, the Director of Public Works or any other City official designated by the City Manager. In the enforcement of this Chapter, such official and his deputies may enter upon private or public property to examine a vehicle or parts thereof, or obtain information as to the identity of a vehicle and to remove or cause the removal of a vehicle or parts thereof declared to be a nuisance pursuant to this Chapter. (Ord. C-6114 § 1 (part), 1984; prior code § 3410.304)
