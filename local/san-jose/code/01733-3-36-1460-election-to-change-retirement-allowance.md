@@ -1,0 +1,3 @@
+# 3.36.1460 Election to change retirement allowance.
+
+Subject to the provisions of this chapter, and subject particularly to the provisions of Section 3.36.1463 of this part, a member of this plan may elect, in the manner and within the time specified in Section 3.36.1461, to have the actuarial equivalent of any retirement allowance and survivorship allowance to which such member (the term "member" in Part 9.5 includes tier 2 member, unless specifically stated otherwise) and such member's eligible spouse or domestic partner are entitled under this plan applied in accordance with any of the optional settlements specified in this part. (Ords. 24170, 27712, 29266, 29879.)
