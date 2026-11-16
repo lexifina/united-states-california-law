@@ -1,0 +1,7 @@
+# 12.08.190 Area 17—Airport west.
+
+Area 17 is that portion of the City described as follows:
+
+That portion of the Rancho Los Cerritos as per map recorded in Book 2, page 202, of patents, in the Office of the County Recorder more particularly described as follows:
+
+Beginning at a point on the southerly line of that certain railroad right-of-way, 20 feet wide, marked "not a part of this Subdivision" on map of Tract No. 8084 as recorded in Book 171, pages 24 to 30 inclusive, of maps in the Office of said County Recorder, said point being the northwesterly corner of that certain parcel vested in the City by final order of condemnation recorded in Book 27785, page 47, official records in the Office of said County Recorder; thence south 0° 02′ 35″ east along the westerly line of said condemnation parcel 5.00 feet to a point on the southerly line of an easement for the construction and maintenance of slopes, as granted to Los Angeles & Salt Lake Railroad Company by deed recorded in Book 6753 page 323, official records, last said point being the true point of beginning; thence south 89° 57′ 25″ west 150.00 feet along the southerly line of said easement; thence south 0° 02′ 35″ east 200.00 feet; thence north 89° 57′ 25″ east 200.00 feet; thence north 0° 02′ 35″ west 200.00 feet; thence south 89° 57′ 25″ west 50.00 feet to the true point of beginning. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 2 (part), 1980: prior code § 3300.6 (part))
