@@ -1,0 +1,5 @@
+# B. Scope.
+
+This chapter requires the alteration, repair, replacement or addition of structural elements and their connections to meet the strength and stiffness requirements herein. The lateral load path analysis shall include the resisting elements and connections from the wood diaphragm above any soft, weak or open front wall lines to the foundation soil interface or reinforced concrete slab or masonry wall supporting elements below. The top story of any building need not be analyzed. The lateral load path analysis for added structural elements shall also include evaluation of the allowable soil bearing and lateral pressures in accordance with Section 1803 of the California Building Code adopted in Chapter 18.40.
+
+**EXCEPTION:** When an open front, weak or soft wall line exists due to parking at the ground level of a two-level building and the parking area is less than twenty percent (20%) of the ground floor level, then only the wall lines in the open, weak or soft directions of the enclosed parking area, need comply with the provisions of this chapter.
