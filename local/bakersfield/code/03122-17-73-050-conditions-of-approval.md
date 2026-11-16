@@ -1,0 +1,3 @@
+# 17.73.050 Conditions of approval.
+
+In granting a request for reasonable accommodation, the development services director or his/her designee, or other body in whom decision making responsibility is vested under the provisions of this code, may impose any conditions of approval deemed reasonable and necessary to ensure that the reasonable accommodation would comply with the findings. The conditions shall also state whether the accommodation granted shall be removed in the event that the person for whom the accommodation was requested no longer resides on the site. (Ord. 5174 § 10, 2024; Ord. 5044 § 1, 2021)
