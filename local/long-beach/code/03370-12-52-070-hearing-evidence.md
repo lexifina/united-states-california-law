@@ -1,0 +1,4 @@
+# 12.52.070 Hearing—Evidence.
+
+At the hearing the permittee shall be given an opportunity to present whatever competent, relevant and material evidence he or she may desire to submit, either through witnesses or by the production of books, records or other documentary evidence, including evidence upon any questions relating to the revocation or suspension of such permit or to the curing of any default for which the permit was ordered revoked or suspended. The City Council shall not be bound by technical rules of evidence, nor shall any informality in any of the proceedings upon the hearing, or in the matter of taking testimony, invalidate or affect any order or decision of the City Council, and the hearing shall be conducted in accordance with the provisions of
+Chapter 2.93. The City Council shall have the right to adjourn the hearing from time to time. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 3 (part), 1980: prior code § 3300.69)
