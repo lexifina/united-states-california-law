@@ -1,0 +1,3 @@
+# 10.10.040 Right turn against stop signal prohibition authorized.
+
+No driver of any vehicle shall make a right turn against a red or stop signal at any intersection where a sign prohibiting such turn has been erected by the City Traffic Engineer, whether or not such vehicle has first stopped at the entrance to the crosswalk on the near side of such intersection or, if there is no crosswalk, at the entrance to any such intersection. The City Traffic Engineer is authorized and directed to erect an appropriate sign at any intersection controlled by an automatic signaling device where an engineering study indicates such right turn against a red or stop signal to be undesirable from a traffic congestion or hazard standpoint. (ORD-09-0021, § 15, 2009; Prior code § 3410.28)
