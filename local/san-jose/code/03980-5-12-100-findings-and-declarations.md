@@ -1,0 +1,9 @@
+# 5.12.100 Findings and declarations.
+
+The City Council finds and declares as follows:
+
+A. On a per capita basis, San José has one of the largest unsheltered populations of any major city in the United States. The 2023 Point in Time Homeless Census identified a total of 6,266 unstably housed individuals residing in San José on any given night. Out of the total, 4,386 persons were unsheltered (e.g., residing on the street, in vehicles, in abandoned buildings, or in encampment areas). Of these 4,366 persons, it is estimated that 20% are sheltering in vehicles.
+
+B. The primary obstacle to reducing or ending homelessness in San José remains the shortage of permanent affordable housing. In addition to a shortage of permanent affordable housing opportunities in San José, there is insufficient temporary homeless shelter capacity. According to a 2021 report by the Santa Clara County’s Office of Supportive Housing, Santa Clara County emergency shelters located in the City of San José and elsewhere in the county have the capacity to provide 1,113 shelter beds on any given night. It is anticipated that the 2023 Continuum of Care Housing Inventory Count will show the City’s progress on providing shelter beds when it is published including 2,376 emergency shelter beds in Santa Clara County, of which 1,916 are located in San José.
+
+C. Over the last several years, the City of San José and its partners have pursued many innovative programs to address the need for homeless housing including: creating a pipeline of permanent supportive housing and rapid re-housing units; and repurposing hotels and motels for the purpose of emergency interim housing, eviction prevention programs constructing longer term emergency interim housing; safe parking programs and providing winter warming centers to offer life-saving temporary shelter in City community facilities. Despite these actions, thousands of people are still living
