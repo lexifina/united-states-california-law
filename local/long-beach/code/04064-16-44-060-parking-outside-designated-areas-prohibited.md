@@ -1,0 +1,3 @@
+# 16.44.060 Parking outside designated areas prohibited.
+
+No person operating or in charge of any aircraft shall at any time stop, park or let stand and leave unattended any aircraft in or on any area of the Long Beach Airport which is outside the marked boundaries of any leasehold premises situated at the Long Beach Airport, or outside those areas designated for the parking of aircraft by the Director of Aeronautics, except with prior written authorization of the Director of Aeronautics. The registered owner of any aircraft stopped, parked, or left standing in any area in violation of this Section shall be deemed prima facie responsible for the violation, and subject to the penalty therefor. (Ord. C-5285 § 1, 1977: prior code § 7420.85)
