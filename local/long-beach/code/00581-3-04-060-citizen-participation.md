@@ -1,0 +1,3 @@
+# 3.04.060 Citizen participation.
+
+It shall be the policy of the City Council to encourage active citizen participation in the annual budget process. In addition to public hearings required by this Chapter, individual Councilmembers are encouraged to conduct such neighborhood meetings on the recommended budget as are necessary to assist the Councilmembers in representing the interests of the citizens of Long Beach. Whenever additional public hearings on fiscal matters are required by State or federal law, the City Council shall combine such hearings with regular budget hearings, to the extent possible, in order to ensure complete and comprehensive consideration of the City's fiscal plan. (Ord. C-5669 § 1 (part), 1981: prior code § 2670.5)
