@@ -1,0 +1,13 @@
+# 16.52.480 The American Hotel.
+
+Pursuant to the provisions of Chapter 2.63 and with the recommendation of the Planning Commission, the City Council designates the following building as an historical landmark in the City: The American Hotel.
+
+A. Location, description and reasons for designation. Located at 224-230 East Broadway in the City of Long Beach, the American Hotel is one of the oldest surviving commercial buildings in downtown Long Beach, and the second oldest one documented. Built in 1905, it is evidence of the first phase of Long Beach's commercial development in the early 1900s. It exemplifies mixed-use development typical of that period, with commercial shops on the ground floor and residential use on the upper two (2) floors. The Broadway facade shows characteristics of the Romanesque Revival style, popular in the 1890s. The broad, flat piers dividing the Broadway facade, the rusticated stone keystones and semicircular arches are typical of that style. This is a unique example of that style in Long Beach.
+
+The American Hotel is one of the oldest commercial buildings in downtown Long Beach. Along with the 1906 First National Bank of Long Beach Building at First and Pine (now being restored and renovated), and the recently renovated Masonic Temple at 228 Pine (1903), it is a rare surviving commercial building from the early 1900s. It commemorates the early commercial development of downtown Long Beach, which makes it worthy of preservation.
+
+B. General guidelines and standards for any changes. The "Standards for Rehabilitation and Guidelines for Rehabilitating Historic Buildings" prepared by the Secretary of the Interior (Revised, 1983), as amended, are incorporated by reference, and the following additional guidelines and standards as recommended by the Cultural Heritage Commission are adopted:
+
+Any alterations, modifications or repair of the above structure shall be done so in keeping with its historic character, and any alteration, modifications or changes shall follow the Secretary of Interior's Standards for Rehabilitation and Guidelines for Rehabilitating Historic Buildings.
+
+No environmental changes shall be permitted to the exterior of the building unless a Certificate of Appropriateness has been applied for and approved by the Cultural Heritage Commission or by the City Planning Commission, upon appeal, authorizing such environmental changes. Nothing in this Section shall be deemed to restrict internal modifications to the building not visible externally, but should the modernization of the ground floor storefronts be removed, the ground floor renovation should be externally consistent in materials and design with the historical period of the building. (Ord. C-6672 § 2, 1989)
