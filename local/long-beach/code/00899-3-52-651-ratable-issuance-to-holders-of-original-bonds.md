@@ -1,0 +1,3 @@
+# 3.52.651 Ratable issuance to holders of original Bonds.
+
+Except as otherwise provided in the Resolution of Intention, upon the surrender of the outstanding Bonds, the new Bonds shall be issued ratably to the holders of the original outstanding Bonds. Each holder of such original Bonds shall be entitled to such proportion of the new Bonds as the total amount of the principal and interest due him on his original Bonds, upon the date of the recordation of the reassessment, bears to the total amount of the principal of the new Bonds. In making distribution, the City Council may assign the different Bonds and allot maturities in such manner as to it shall seem equitable. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
