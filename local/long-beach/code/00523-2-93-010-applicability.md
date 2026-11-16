@@ -1,0 +1,3 @@
+# 2.93.010 Applicability.
+
+This Chapter applies to the conduct of all hearings, appeals or investigations held by the City Council, the Planning Commission or the Board of Examiners, Appeals and Condemnation pursuant to this Code or any other applicable law where oral evidence or testimony is received and where personal or property rights are involved. This Chapter does not apply to and is not intended to infringe upon the right of a citizen to petition his government for redress. This Chapter applies to all City personnel who testify or present evidence in a hearing. (Ord. C-5232 § 1 (part), 1976: prior code § 2780)
