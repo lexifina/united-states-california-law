@@ -1,0 +1,3 @@
+# 3.36.230 Option for fire training officer who was drill master on February 1, 1962.
+
+That certain person who on February 1, 1962 held the position of drill master in the fire department and upon abolition of such position was appointed to the position of fire training officer, is hereby given an option to become subject to the provisions of this chapter if he or she has continuously from February 1, 1962, to and including the date of exercise of the option granted by this section, held such positions of drill master and fire training officer. Said person, in order to exercise said option, shall on or before November 15, 1968, file with the secretary of the retirement board a
