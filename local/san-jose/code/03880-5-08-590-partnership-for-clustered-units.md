@@ -1,0 +1,15 @@
+# 5.08.590 Partnership for clustered units.
+
+The inclusionary housing requirement in Section 5.08.400 may be satisfied by the construction of clustered rental affordable housing on the site of the Residential Development in lieu of constructing the affordable units within the Residential Development, if the City Manager determines that all of the following criteria, as implemented by in the Inclusionary Housing Guidelines, are met:
+
+A. Location and Proximity. The clustered Inclusionary Units shall be located in close proximity to the Residential Development building envelope, either on the same site or a contiguous site. If the Inclusionary Units are separated from the Residential Development by a street or road, the width of the road shall not exceed sixty (60) feet and shall include a crosswalk to facilitate pedestrian travel between the Residential Development and the Inclusionary Units.
+
+B. The clustered Inclusionary Units shall be included in an Affordable Housing Development with financing that requires that they be located on a separate legal parcel from the Market Rate Units.
+
+C. Minimum Contribution Agreement. If the Applicant is not an Affordable Housing Developer, the Applicant shall enter into an agreement with an Affordable Housing Developer and City, consistent with the Inclusionary Housing Guidelines which provides for a minimum contribution by the Applicant not less than seventy-five percent (75%) of the Residential Development's projected in lieu fee amount and a timeline for obtaining and closing construction financing and commencing construction prior to the earlier of the issuance of the first Certificate of Occupancy for the Residential Development or five (5) years.
+
+D. Collateralized In Lieu Fee Security. In the event that the Affordable Housing Developer and the Applicant wish to execute an agreement that allows for the closing of construction financing and commencing of construction after the time periods in Subsection C or such that timeline is not met, the Applicant shall secure its obligations to the City by means of a letter of credit or escrow account in the amount of the in lieu fee, acceptable to the City in form and substance.
+
+E. Standards. The clustered Inclusionary Units shall comply with standards of Section 5.08.470, except the standard prohibiting geographical concentration. If the clustered Inclusionary Units are provided on contiguous property, they may be provided with equivalent amenities and open space in lieu of access to the amenities and open space in the Residential Development required by Section 5.08.470.
+
+F. Percentage of Inclusionary Units and Affordability. Either (i) Five percent (5%) of the total Dwelling Units in the Residential Development shall be made available for rent at an Affordable Housing Cost to Moderate Income Households earning up to one hundred percent (100%) of Area Median Income, five percent (5%) of the total Dwelling Units in the Residential Development shall be made available for rent at an Affordable Housing Cost to Lower Income Households and five percent (5%) of the total Dwelling Units in the Residential Development
