@@ -1,0 +1,3 @@
+# 9.36.100 Severability.
+
+It is declared to be the intention of the city council that the subsections, paragraphs, sentences, clauses and phrases of this section form an interrelated program for dealing with the problem of graffiti and vandalism within the city, but that such subsections, paragraphs, sentences, clauses and phrases are distinct and severable and, in the event that any subsections, paragraphs, clauses and phrases are declared unconstitutional, invalid or unenforceable by any court of competent jurisdiction, such unconstitutionality, invalidity or unenforceability shall not affect any of the remaining subsections, paragraphs, clauses or phrases of this chapter. (Ord. 3517 § 2, 1993)
