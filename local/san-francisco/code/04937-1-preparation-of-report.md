@@ -1,0 +1,3 @@
+# (1) Preparation of Report.
+
+By no later than June 30, 2021, the Mayor’s Office of Housing and Community Development (“MOHCD”) shall prepare and submit to the Board of Supervisors and the Mayor a Cultural, History, Housing, and Economic Sustainability Strategy Report (“CHHESS Report”) for the District. The CHHESS Report shall include a demographic and economic profile of the District, including past, current, and future trends; analyze and record the tangible and intangible elements of the District’s cultural heritage; identify areas of concern that could inhibit the preservation of the District’s unique culture; and propose as appropriate legislative, economic, and other solutions and strategies to support the District.
