@@ -1,0 +1,6 @@
+# 18.63.030 Alternative Building Standards Manual.
+
+A. Although other chapters or sections of the Long Beach Municipal Code and the most recently adopted edition of the California Building Standards Code are applicable to new construction or a change of use or occupancy, the use of the Alternative Building Standards Manual may be permitted to provide alternative regulations for adaptive reuse projects that meet the applicability requirement of Section 18.63.020.
+B. The Building Official and Fire Code Official shall prepare, maintain, and update, as deemed necessary and appropriate, the Alternative Building Standards Manual and shall include technical information and implementation parameters, alternative compliance for technical infeasibility, as well as other rules, requirements and procedures as the City deems necessary, for implementing the provisions of this chapter.
+
+C. The Building Official and Fire Code Official shall develop, as deemed necessary and appropriate, in cooperation with other City departments and stakeholders, informational bulletins, training manuals and educational materials to assist in the implementation of this chapter. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
