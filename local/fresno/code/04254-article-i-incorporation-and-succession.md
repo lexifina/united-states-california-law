@@ -1,0 +1,13 @@
+# ARTICLE I INCORPORATION AND SUCCESSION
+
+**SEC. 100. NAME AND BOUNDARIES.** The City of Fresno, hereinafter termed the City, shall continue to be a municipal corporation under its present name of "City of Fresno." The boundaries of the City shall be the boundaries as established at the time this Charter takes effect, or as such boundaries may be changed thereafter in the manner authorized by law.
+
+**SEC. 101. SUCCESSION, RIGHTS AND LIABILITIES.** The City of Fresno shall continue to own, possess and control all rights and property of every kind and nature owned, possessed or controlled by it at the time this Charter takes effect and shall be subject to all its debts, obligations, liabilities and contracts.
+
+**SEC. 102. ORDINANCES.** All lawful ordinances, resolutions, rules and regulations, or portions thereof, in force at the time this Charter takes effect, and not in conflict or inconsistent herewith, are hereby continued in force until the same shall have been duly repealed, amended, changed or superseded by proper authority.
+
+**SEC. 103. CONTINUANCE OF PRESENT OFFICERS AND EMPLOYEES.** The appointive officers of the City, except members of boards and commissions, and the employees of the City under the preceding Charter shall continue to perform the duties of their respective offices and employments without interruption and for the same compensations and under the same conditions until the appointment of their successors or until they are specifically relieved of their duties, but subject to the provisions of this Charter.
+
+**SEC. 104. TRANSFER OF RECORDS AND PROPERTY.** All records, property and equipment of any office, department or agency, or part thereof, all of the powers and duties of which are assigned to any other office, department or agency by or pursuant to this Charter, shall be transferred and delivered to the office, department or agency to which such powers and duties are so assigned. If part of the powers and duties of any office, department or agency or part thereof is assigned to another office, department or agency by or pursuant to this Charter, all records, property and equipment relating exclusively thereto shall be transferred and delivered to the office, department or agency to which said powers and duties are so assigned.
+
+**SEC. 105. OPERATIVE DATE OF CHARTER.** For the purpose of nominating and electing the first Mayor and first Councilmen, the provisions of this Charter shall become operative when the concurrent resolution of the legislature approving this Charter is filed with the Secretary of State. For all other purposes this Charter shall become operative at twelve o'clock noon on the first Tuesday next following the date of the election of the first Mayor and
