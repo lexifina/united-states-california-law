@@ -1,0 +1,3 @@
+# 3.52.490 Rules of construction.
+
+This Division shall be liberally construed in order to effectuate its purposes. No error, irregularity, informality and no neglect or omission of any officer, in any procedure taken under this Division, which does not directly affect the jurisdiction of the City Council to order the work or improvement, shall avoid or invalidate such proceeding or any assessment for the cost of work done thereunder. The exclusive remedy of any person affected or aggrieved thereby shall be by appeal to the City Council in accordance with the provisions of this Division. (Ord. C-5971 § 1 (part), 1983)
