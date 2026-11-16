@@ -1,0 +1,3 @@
+# 14.20.100 Violation—Summary removal.
+
+Any newsrack installed, used or maintained in violation of the provisions of Sections 14.20.080 and 14.20.090 shall be summarily removed and stored in any convenient place by the City Manager or a City officer or employee designated by him or her. Upon failure of the owner to claim the newsrack and pay the expenses of removal and storage within thirty (30) days after removal, the newsrack shall be deemed to be unclaimed property in possession of the Police Department and may be disposed of pursuant to provisions of Section 2.78.020. (Ord. C-7929 § 1, 2004)
