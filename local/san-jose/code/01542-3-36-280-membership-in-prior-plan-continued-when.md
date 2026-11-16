@@ -1,0 +1,7 @@
+# 3.36.280 Membership in prior plan continued when.
+
+All persons who, on the effective date of this chapter, are members of the police and fire department retirement plan described in Chapter 3.32 and do not exercise in the manner and within the time hereinabove specified their option of becoming subject to the provisions of this chapter, or who are not hereinabove given any such option or who are otherwise excluded from membership in the retirement plan as described in this chapter, are not and shall not be deemed to be subject to the provisions of this chapter and shall not be entitled to any benefits paid pursuant to this chapter. All such persons, however, shall remain members of the police and fire department retirement plan as described in Chapter 3.32 of this Code, subject to the provisions of said chapter and applicable provisions of the charter of the city, and the benefits being paid on the effective date hereof to or on account of any persons pursuant to Chapter 3.32 shall be continued at their existing rates in accordance with the provisions of said Chapter 3.32, and shall be paid from the retirement fund maintained in accordance with this chapter. Notwithstanding anything in this Code or in any ordinance to the contrary, no persons appointed to any position or class of positions on or after the effective date of this chapter shall become subject to Chapter 3.32 or be entitled to any benefits payable pursuant to Chapter 3.32.
+
+(Prior code § 2903.84; Ord. 27768.)
+
+---
