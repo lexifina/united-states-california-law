@@ -1,0 +1,3 @@
+# 20.75.130 Building frontage requirements.
+
+A. Active commercial building frontage and residential building frontage shall be provided in conformance with the regulations set forth in Table 20-152. "Active commercial building frontage" means building space adjacent to a street at the ground level of a building that is designed for retail or other customer-oriented commercial use. Such space shall not include vehicle parking, service areas, utility facilities, residential uses, or residential support uses such as lobbies, resident laundry rooms and resident work-out facilities. "Residential building frontage" means building space designed for residential dwelling units located on a residential street frontage in a pedestrian oriented zoning district.
