@@ -1,0 +1,5 @@
+# 3.28.930 No credit to city upon withdrawal of member’s accumulated contributions.
+
+If the federated city service of a member is discontinued by reason of resignation or discharge, or by reason of layoff or leave of absence deemed by the board to have resulted in permanent discontinuance (and in the latter case, as of the date of determination by the board that the discontinuance is permanent), or if the disability retirement of a member is followed by cessation of the disability and by cancellation of the disability allowance but such member does not return to federated city service, and such member withdraws all or part of his accumulated normal contributions and interest thereon, and/or all or part of his prior service contributions and interest thereon, then in such event the city shall not receive a refund of its contributions made for such member nor receive a credit for such contributions against other contributions required to be made by the city.
+
+(Prior code § 2904.1308; Ord. 20276.)
