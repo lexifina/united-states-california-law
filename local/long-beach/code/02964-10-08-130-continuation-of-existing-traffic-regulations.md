@@ -1,0 +1,3 @@
+# 10.08.130 Continuation of existing traffic regulations.
+
+Except as otherwise provided in this Chapter, and except as amended or altered from time to time under the authority of this Chapter, all traffic signs, signals, markings and controls heretofore placed in the City shall remain in full force and effect. The elimination from this Code of previously enumerated locations for signs, signals, marking or controls does not constitute the repeal of such regulations. No person shall drive or park any vehicle or device, nor walk in violation of such signs, signals, markings and controls. (Ord. C-7750 § 3, 2001; prior code § 3410.139)
