@@ -1,0 +1,3 @@
+# A. Intent.
+
+Long Beach strongly encourages the development and expansion of the travel industry for vacation, convention and business travel. Hotels and motels are an integral and desirable part of the travel industry. However, as hotels and motels can also be incompatible with nearby residential communities, and can also become inadequately designed permanent housing, it is necessary to provide site-by-site analysis and decisions of the nature and design of such business facilities. Also, as such uses provide a twenty-four (24) hour business environment, careful review is required to ensure compatibility with residential uses. All proposals for new hotels, motels or inns shall comply with the following conditions.
