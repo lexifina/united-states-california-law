@@ -1,0 +1,5 @@
+# 3.64.110 Failure to collect or pay and notice of determination.
+
+A. If any operator fails or refuses to collect the tax or to make, within the time provided in this Chapter, any return or remittance required by this Chapter, the business license section shall proceed in such manner as it may deem best to obtain facts and information on which to base its estimate of the tax due including, but not limited to, an audit of operator's records. As soon as the business license section procures such facts and information upon which to base an estimate of the tax due, it shall proceed to determine and assess against such operator the tax and penalties provided for by this Chapter. If an audit discloses underreporting or underpayment of ten percent (10%) or more of the tax, then the operator shall be charged for the cost of the audit, not to exceed one thousand five hundred dollars ($1,500.00).
+
+B. The Director shall notify such operator with a notice of determination of tax due, which notice shall include both tax and penalties, if applicable, by first class mail, postage prepaid, to the operator’s last known address. (Ord. ORD-05-0010 § 19, 2005: prior code § 2456)
