@@ -1,0 +1,4 @@
+# 8.76.120 Abatement by City—Charges—Statement.
+
+When any nuisance is abated by the City pursuant to this Chapter, or when an owner is responsible for incidental enforcement costs as provided by Section 8.76.101, the City Manager or such other City official as may be designated by him shall prepare a sworn statement showing the cost, including incidental expenses and incidental enforcement costs thereof. The City Manager or
+such other City official as may be designated by him shall thereupon give notice of the amount of the charges in the same manner as provided in Section 8.76.040. "Incidental expenses" include, but are not limited to, the actual expenses and costs of the City in the preparation of notices, specification and contracts, and inspecting the work, and costs of printing and mailing required under this Chapter. (Ord. C-7098 § 8, 1993: C-5354 § 1 (part), 1977: Ord. C-5225 § 1 (part), 1975: prior code § 4611.21)
