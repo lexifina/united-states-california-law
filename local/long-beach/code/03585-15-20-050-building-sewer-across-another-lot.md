@@ -1,0 +1,4 @@
+# 15.20.050 Building sewer across another lot.
+
+No building sewer shall be joined to any public sewer unless the building sewer is entirely located on the lot on which the building or structure is located unless it is impossible or impractical to make such connection. If a lot or parcel of land
+requiring a building sewer is so situated that access to the public sewer is not possible except across some other lot or parcel of land, a building sewer may be constructed across some other lot or parcel of land. The application for the permit shall be accompanied by a recorded easement executed by the owner of the lot or parcel of land across which access is required. The issuance of a permit to construct a building sewer across another lot or parcel of land shall not in any manner constitute an approval of the easement. (Ord. C-7173 § 17 (part), 1994: prior code § 7570.52)
