@@ -1,0 +1,7 @@
+# SEC. 10.12. RECEIPT OF NEGOTIABLE PAPER FOR COLLECTION – RETURN TO TREASURER FOR COLLECTION.
+
+All negotiable paper received under the provisions of the preceding section shall be submitted for collection to the Treasurer of the City and County not later than the next business day after it is received.
+
+> (Ord. No. 2334(1939), Sec. 1)
+
+---
