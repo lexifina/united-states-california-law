@@ -1,0 +1,5 @@
+# 14.28.090 Plantings in parking strip.
+
+A. No person shall plant, or cause to be planted, any tree, shrub, plant or groundcover in the area between the sidewalk and curb, except as provided in this Chapter. Grass, turf or other groundcover plantings shall be permitted; provided, that such plantings shall not be allowed to attach themselves to or ascend the trunk of any tree. Planting, cutting, mowing, watering, fertilizing and all other maintenance of grass, turf or other groundcover in such parking strips will be performed by the adjacent property owner, subject to the restrictions in this Chapter.
+
+B. Upon any violation of this Section, the Director of Public Works shall cause notice to be served upon the adjacent property owner requesting him to correct the violation. If, after seven (7) days after notice has been given, the violation has not been corrected, the Director is granted authority to provide for and enforce the removal of the violation by the Public Works Department. Costs incurred by the Public Works Department in removal or correction of the violation shall be billed to the adjacent property owner. (Ord. C-7642 § 6, 1999; prior code § 7510.8)
