@@ -1,0 +1,4 @@
+# 8.76.100 Abatement by City—Authorized.
+
+If the nuisance is not completely abated by the owner as directed within the designated abatement period, then the City Manager, or such other City official as may be designated by him, is authorized and directed to cause the same to be abated by City forces or private contract, and the City Manager, or his designated agent, is expressly authorized to enter upon the premises for such purpose.
+All expenses so incurred by the City in connection therewith, plus a ten percent (10%) charge for the City's administrative costs, shall be charged to and become an indebtedness of the owner of such structure or premises, as well as a lien upon the affected property, as elsewhere provided in this Chapter. (Ord. C-5354 § 1 (part), 1977: Ord. C-5225 § 1 (part), 1975: prior code § 4611.19)
