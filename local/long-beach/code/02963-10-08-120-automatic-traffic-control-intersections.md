@@ -1,0 +1,6 @@
+# 10.08.120 Automatic traffic-control intersections.
+
+The City Traffic Engineer shall maintain a record of all intersections at which stop controls are installed pursuant to this Chapter. Such record shall be available for public inspection at City hall during regular business hours.
+
+(ORD-09-0021, § 12, 2009; Ord. C-7750 § 2, 2001; Ord. C-7669 § 1, 2000; Ord. C-7640 § 1, 1999; Ord. C-7569 § 2, 1998; Ord. C-7529 § 2, 1998; Ord. C-7451 § 1, 1997; Ord. C-7447 § 1, 1997; Ord. C-7414 § 1, 1996; Ord. C-7362 § 1, 1995; Ord. C-7197 § 3, 1994; Ord. C-7088 § 1, 1993; Ord. C-7068 § 5, 1993; Ord. C-6899 § 1, 1991; Ord. C-6888 § 3, 1991; Ord. C-6756 § 1, 1990; Ord. C-6695 § 1, 1990; Ord. C-6677 § 1, 1989; Ord. C-6644 § 2, 1989; Ord. C-6564 § 1, 1989; Ord.
+C-6318 § 1, 1986; Ord. C-6304 § 2, 1986: Ord. C-6213 § 1, 1985; Ord. C-6198 § 1, 1985; Ord. C-6067 § 1, 1984; Ord. C-5933 § 1, 1983; Ord. C-5874 § 7, 1982; Ord. C-5844 §§ 1, 2, 1982; Ord. C-5790 § 5, 1981; Ord. C-5739 § 3, 1981; Ord. C-5711 § 3, 1981; Ord. C-5570 § 7, 1980; Ord. C-5540 §§ 2, 3, 1979; Ord. C-5517 § 4, 1979; Ord. C-5442 § 5, 1978: Ord. C-5248 § 1 (part), 1976; Ord. C-5241 § 1 (part), 1976; Ord. C-5235 § 1 (part), 1976; Ord. C-5233 § 1 (part), 1976; prior code § 3410.138)
