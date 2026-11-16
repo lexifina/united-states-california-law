@@ -1,0 +1,3 @@
+# 8.56.100 City removal—Lot cleaning levy computation.
+
+The Building Official shall, after the removal of weeds and/or debris from any lot, compute all expenses so incurred by the City in connection therewith including the applicable processing fees as set forth by City Council resolution and all incidental enforcement costs plus any prescribed penalties. All expenses shall be charged to and become an indebtedness of the owner of such premises, except that incidental enforcement costs shall not be included in the lot cleaning levy for a property owned by a head of a low-income household (defined to be a household earning less than eighty percent (80%) of the County median income). (Ord. C-7098 § 5, 1993: Ord. C-6104 § 1 (part), 1984)
