@@ -1,0 +1,3 @@
+# B. Maintenance.
+
+Emergency housing and emergency housing facilities shall be maintained in a safe and sanitary condition, and free from vermin, vectors and other matter of an infectious or contagious nature. The grounds within emergency housing sites shall be kept clean and free from accumulation of debris, filth, garbage, pollutants (including biowaste, oils, fuels and other items that are prohibited from entering storm drains) and deleterious matter. Emergency housing and emergency housing facilities shall not be occupied if a substandard condition exists hereunder, as determined by the Enforcing Agency.
