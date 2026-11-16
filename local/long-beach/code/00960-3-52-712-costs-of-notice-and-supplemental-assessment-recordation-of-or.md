@@ -1,0 +1,4 @@
+# 3.52.712 Costs of notice and supplemental assessment—Recordation of order levying assessment—Lien—Collection.
+
+The cost of the publication and posting of the notice and of making the supplemental assessment may be included in the supplemental assessment. A copy of the order levying the supplemental assessment shall be recorded in the office of the Assessment Engineer and from and after such recording, the sum therein levied on any parcel shall be and constitute a lien thereon and thereafter bear interest at the rate specified in the Bonds. The several amounts levied by the supplemental
+assessment shall be extended on the next succeeding tax rolls to be delivered to the Tax Collector and shall be collected in the manner provided for the collection of installments of the original assessments. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
