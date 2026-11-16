@@ -1,0 +1,12 @@
+# 19.40.100 Certificates of compliance.
+
+A. Any person owning real property, or a vendee of such person pursuant to a contract of sale
+of such real property may request, and the city shall determine, whether such real property complies with the provisions of the Subdivision Map Act and this title. Each request for such a determination of compliance shall be accompanied by a processing fee in the amount set forth in the schedule of fees established by resolution of council. Upon making such a determination, the city shall cause a certificate of compliance, executed by the city engineer and the director, to be filed for record with the recorder of the county in which such real property is located. The certificate of compliance shall identify the real property and shall state that the division thereof complies with applicable provisions of the Subdivision Map Act and this title.
+
+B. If the city determines that such real property does not comply with the provisions of the Subdivision Map Act or this title, it may, as a condition of granting a certificate of compliance, impose such conditions as would have been applicable to the division of the property at the time the applicant acquired his interest therein, and which had been established at such time by the Subdivision Map Act or local ordinance enacted pursuant thereto. Upon making such a determination and establishing such conditions, the city shall cause a conditional certificate of compliance to be filed for record with the recorder of the county in which such real property is located. Such certificate shall serve as notice to the property owner or vendee who has applied for the certificate pursuant to this section, a grantee of the property owner, or any subsequent transferee or assignee of the property, that the fulfillment and implementation of such condition shall be required prior to subsequent issuance of a permit or other grant of approval for development of the property. Compliance with such conditions shall not be required until such time as a permit or other grant of approval for development of such property is issued by the city.
+
+C. A certificate of compliance shall be issued for any real property which has been approved for development pursuant to Section 19.40.090.
+
+D. A recorded final subdivision map or parcel map shall constitute a certificate of compliance with respect to the parcels of real property described therein.
+
+(Prior code § 9290; Ords. 20641, 21029, 21045, 21298.)
