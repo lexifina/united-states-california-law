@@ -1,0 +1,5 @@
+# 5.75.060 Permit reapplication.
+
+A. Whenever a permit has been revoked or an application for a permit has been denied, no other similar application shall be considered for a period of one (1) year from the date of such revocation or denial.
+
+This applies to any person whose permit was revoked or whose application was denied who later becomes a director or officer of a corporation, profit or nonprofit, or a member of a partnership or a person owning or possessing fifty percent (50%) or more of the shares of a corporation. This shall also apply to a corporation, profit or nonprofit, whose permit was revoked or application denied, to any of its directors or officers or to any person who owned fifty percent (50%) or more of its shares, who attempts by way of a new corporation or by the use of their individual names or becoming a member of a partnership or a director or officer or a person owning or possessing fifty percent (50%) or more of the shares in another corporation to obtain a new permit. Whenever any permit is suspended, the provisions of this Section shall apply to the permittee during the period of suspension. (Ord. C-7423 § 34, 1996)
