@@ -1,0 +1,5 @@
+# SEC. 11.18. REMOVAL OF FACILITIES.
+
+Upon Termination of a Franchise, or abandonment of any portion of the Facilities, the City may require a Grantee, by Board resolution, to remove all or a portion of its Facilities at Grantee’s expense and to restore City property as required by City and consistent with Applicable Law. If the Grantee fails to do so within a reasonable period of time, the City shall be entitled to remove the Facilities and restore City property on behalf of Grantee and charge the reasonable costs actually incurred, including but not limited to administrative costs, to Grantee.
+
+---
