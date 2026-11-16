@@ -1,0 +1,3 @@
+# 4.20.060 Surplus real property acquired by gift.
+
+Whenever title to any real property was acquired at no cost or expense to the City, the Council may order that title to any portion thereof that is surplus real property be conveyed without consideration to the person or persons, or their heirs, grantees, assigns or legal successors in interest, from whom title thereto was acquired by the City; provided, however, that title to the real property adjoining or abutting said surplus real property of the City is currently vested in such person or persons, or their heirs, grantees, assigns or legal successors in interest, at the time of such order and as allowed under the SLA. (Ord. 30848.)
