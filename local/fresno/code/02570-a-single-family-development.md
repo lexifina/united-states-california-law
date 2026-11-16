@@ -1,0 +1,5 @@
+# a) Single-Family Development.
+
+i. **Fifty Parcels or Less.** For residential subdivisions with tentative maps containing fifty parcels or less, (inclusive of outlots) the subdivider shall pay in-lieu fees only.
+
+ii. **More Than Fifty Parcels.** For residential subdivisions with tentative maps containing more than fifty parcels (inclusive of outlots), the subdivider shall pay in-lieu fees and dedicate 0.6 acres per 1,000 residents, or 0.001884 acres per residential unit, for a pocket park within the overall tentative map. This requirement shall apply to phased final subdivision maps which are part of a tentative map exceeding fifty parcels. An outlot being dedicated to satisfy the dedication requirement herein, shall include standard frontage improvements (including curb, gutter, sidewalk, and street lighting) as well as irrigation, landscaping, and park benches as approved by the Director of the Parks, After-School, Recreation and Community Services Department (Frontage and Landscape Improvements).
