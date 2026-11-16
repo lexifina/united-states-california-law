@@ -1,0 +1,3 @@
+# 8.08.170 Rat control—Docks and wharves.
+
+All public and private docks and wharves shall be so protected as to prevent rats from gaining entrance to such docks or wharves, at either high or low tide, from vessels anchored or moored alongside of such docks or wharves, or from other sources, and all food products stored in docks or wharves shall be so kept and stored as to prevent rats from gaining access thereto or coming in contact therewith. All docks and wharves shall be subjected to a continuous rat eradication and control program. The Health Officer shall establish methods and scope of trapping and control. (Prior code § 5120.19)
