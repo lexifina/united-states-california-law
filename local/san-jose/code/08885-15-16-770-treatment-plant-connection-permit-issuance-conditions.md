@@ -1,0 +1,3 @@
+# 15.16.770 Treatment plant connection - Permit issuance conditions.
+
+If the director of public works, in the exercise of reasonable discretion, determines that the application for a permit to connect land to the sewage treatment plant of the city should be granted, and if the applicant has paid to the city the sewage treatment plant connection fees which apply to the land, the director of public works may issue said applicant a permit to make the connection set forth in the application. All connections shall be made in accordance with all applicable provisions of the San José Municipal Code and in a manner satisfactory to the director of public works. (Prior code § 7360.1; Ord. 18224.)
