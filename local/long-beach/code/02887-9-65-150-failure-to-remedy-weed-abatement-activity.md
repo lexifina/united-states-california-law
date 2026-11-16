@@ -1,0 +1,3 @@
+# 9.65.150 Failure to remedy weed abatement activity.
+
+In the event a responsible person(s) is cited for violation of weed abatement, pursuant to Section 9.65.030 of this Chapter, and fails to correct the violation within the specified correction period, and also fails to file a timely appeal of the administrative citation as set forth in Section 9.65.100 of this Chapter, in addition to fine(s), late charges, and consequences resulting from failure to pay fines as defined in this Chapter, a lot cleaning levy shall also be imposed. A lot cleaning levy payment notice shall be served upon the cited party in the same manner as provided for service of the administrative citation set forth in Section 9.65.070 of this Chapter. (ORD-09-0022, § 6, 2009)
