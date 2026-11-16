@@ -1,0 +1,8 @@
+# 18.03.010 Department of Development Services.
+
+A. General. There is established in the City a Department known and designated as the Department of Development Services. In addition to the duties imposed upon said Department by the City Charter and other ordinances of the City, the Building and Safety Bureau of said Department is designated to enforce all of the provisions of State law applicable to the erection or construction of buildings or structures pursuant to Section 17960 of the California Health and Safety Code, except such provisions relating to maintenance, sanitation, occupancy and use which affect the health and welfare of occupants and which shall be designated by the City Manager as the responsibility of the City Health Officer or a duly authorized representative.
+
+B. Appointment. The City Manager shall, upon recommendation of the Director, appoint the Building Official as shall be required and shall be authorized from time to time by ordinance.
+C. Deputies. The City Manager shall, upon recommendation of the Director, appoint such officers, inspectors, plans examiners and other employees as shall be required and shall be authorized from time to time by ordinance.
+
+D. Certification. All construction inspectors, plans examiners and Building Official as defined in Sections 18949.25 thru 18949.27 of the California Health and Safety Code shall obtain certification when required by Section 18949.28 of the California Health and Safety Code from a recognized state, national, or international association, as determined by the City. The area of certification shall be closely related to the primary job function, as determined by the City. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
