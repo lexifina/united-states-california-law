@@ -1,0 +1,3 @@
+# 3.52.470 Assessment bonds.
+
+Any assessment bonds issued under this Division may be issued as provided for in the Improvement Act of 1911, Division 7, Part 5 of the California Streets and Highways Code commencing with Section 6400 thereof; or in the Improvement Bond Act of 1915, Division 10 of said Streets and Highways Code commencing with Section 8500; and except for those exceptions and amendments provided in Sections 3.52.471 through 3.52.475 of this Subdivision inclusive, are hereby adopted and referred to and made part of this Division with the same force and effect as if specifically set forth herein, and as so adopted, shall be construed to conform to and be consistent with the provisions of this Division. (Ord. C-5971 § 1 (part), 1983)
