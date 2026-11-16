@@ -1,0 +1,3 @@
+# 5.44.020 Registration—Required.
+
+No person shall represent or hold out that any sale of goods is an insurance, bankruptcy, mortgage, insolvency, assignee’s, executor’s, administrator’s, receiver’s, trustee’s, creditor’s, forced, liquidation, removal or closing-out sale, or a sale of goods damaged by fire, smoke, water, or otherwise, or use any other word or phrase which would reasonably convey to the public the belief that said person was retiring from or closing his/her business in the City, unless he/she had first registered with the Director of Financial Management to do so. (Ord. C-7423 § 8, 1996: Ord. C-6260 § 1 (part), 1986)
