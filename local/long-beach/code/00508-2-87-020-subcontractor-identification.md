@@ -1,0 +1,3 @@
+# 2.87.020 Subcontractor—Identification.
+
+The City Manager shall include in the specifications prepared for public work or improvement a provision that any general contractor bidding on such public work or improvement shall set forth in his bid the name and location of the place of business of each subcontractor who will perform labor or render service to the general contractor in the performance of said public work or improvement in an amount in excess of one-half of one percent (0.5%) of the general contractor's total bid, and the general contractor shall specify the portion of the work which will be performed by each of said subcontractors. (Prior code § 7110)
