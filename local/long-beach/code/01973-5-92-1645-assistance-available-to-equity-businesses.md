@@ -1,0 +1,3 @@
+# 5.92.1645 Assistance available to equity businesses.
+
+A sole equity applicant or group of equity applicants applying for an Adult-Use Cannabis Business Permit as an equity business, shall be eligible to receive the following assistance during the application process: expedited Adult-Use Cannabis Business Permit application review; Adult-Use Cannabis Business Permit application and compliance assistance; cultivation business license tax deferrals during the first year; expedited building plan check review; waivers of City permitting fees; and direct grants as provided by the State of California. (ORD-22-0015 § 4, 2022)
