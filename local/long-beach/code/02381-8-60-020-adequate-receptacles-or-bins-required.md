@@ -1,0 +1,15 @@
+# 8.60.020 Adequate receptacles or bins required.
+
+A. All property owners or occupants utilizing solid waste receptacles shall have the number of receptacles or bins with sufficient capacity necessary to contain their solid waste in compliance with City ordinances and the Health and Safety Code.
+
+B. It shall be the duty of every account to provide, maintain and use receptacles for solid waste collection service in accordance with the type, quantity and conditions set forth in Sections 8.60.020 through 8.60.370 in the manner provided by this Chapter. The terms of Sections 8.60.020 through 8.60.070 shall not apply to any tenant occupying any real estate in the City, the owner of which provides and maintains, as prescribed in this Chapter, receptacles for holding waste, or who provides and maintains, in accordance with the terms of this Chapter, a solid waste collection service with a solid waste enterprise licensed and permitted to remove or convey waste within the City.
+
+C. Property owners or occupants utilizing plastic trash bags for refuse collection only, must do so in accordance with Subsection 8.60.025.D and shall store such bags, when in use and when filled, in a sanitary manner so as to minimize odor and vector problems.
+
+D. Any account in the City will be advised in writing by the Director of Public Works to increase their levels of service by obtaining additional receptacles or arranging for more frequent collection. If the Director of Public Works determines that overflowing or otherwise non-contained solid waste continues to create a nuisance or a threat to public health or safety after written notification to the account, or to the property owner and occupant, the Director shall either provide sufficient containers and collection and bill the account in accord with the schedule of fees adopted by the City Council, or refer the matter to the appropriate City department for further action.
+
+E. City-serviced accounts designated by the Director of Public Works for automated or semi-automated collection shall only use solid waste carts and bins obtained from the City. Carts and bins shall be provided and repaired or replaced by the City. Carts, bins and their components so furnished shall remain the property of the City.
+
+F. Account holders as shown in the City's utility billing records shall have the option of requesting additional carts or bins or exchanging the carts for a different size based on available City inventory. Carts shall not be exchanged more than once every six (6) months. Exchange fees shall be established in accordance with Section 8.60.190.
+
+G. Each refuse transportation permit holder shall be responsible to comply with each requirement set forth in Subsections 8.60.020.A through 8.60.020.D and 8.60.370.C of this Chapter for each account or property it services within the City. Failure to comply with these requirements shall be a violation of the terms and conditions of the refuse transportation permit as set forth in Section 8.60.088. (ORD-21-0040 § 3, 2021; Ord. C-7601 § 2, 1999: Ord. C-7057 § 2, 1992: Ord. C-5595 § 1 (part), 1980: prior code § 5220.1(a))
