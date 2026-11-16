@@ -1,0 +1,3 @@
+# 17.02.040 Content and scope.
+
+The zoning plan consists of the establishment of various zones within the incorporated territory of the city within some, all, or none of which it is lawful, and within some, all, or none of which it is unlawful to erect, construct, alter, move, locate or maintain certain buildings or to carry on certain trades or occupations or to conduct certain uses of land or of buildings; within which the height and bulk of future buildings shall be limited; within which certain open spaces shall be required about future buildings and consisting further of appropriate regulations to be enforced in such zones, all as set forth in this title. (Prior code § 17.04.030)
