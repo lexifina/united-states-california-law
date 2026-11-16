@@ -1,0 +1,5 @@
+# 3.32.270 Retirement allowance - Reports required.
+
+Whenever any person who shall receive any retirement allowance under this chapter shall fail to report himself as herein required, or shall wilfully disobey the requirements and orders of the board of administration, or shall be convicted of a felony, or become a nonresident of this state except by permission of the board, then the board may, after notice to the person receiving retirement allowance, order that the retirement payments to him shall immediately Lease and terminate, and the board, in its discretion, may order the retirement allowance terminated, except that the provision with respect to becoming a nonresident of the state shall apply to disability retirements and not to earned retirement after full service. The mailing of said notice by registered mail to the last known address of such person, as shown on the books of the board, shall constitute service of the notice herein required to be given.
+
+(Prior code § 2903.24.)
