@@ -1,0 +1,3 @@
+# 8.80.110 City departments—Contract compliance.
+
+Any written agreement, purchase order, or instrument whereby the City is committed to the expenditure of funds in return for work, labor, services, supplies, equipment, materials, or any combination of the foregoing, shall not be entered into unless such agreement, purchase order, or instrument contains provisions requiring that any equipment or activities which are subject to the provisions of this Chapter will be operated, constructed, conducted, or manufactured without causing violation of this Chapter. (Ord. C-5371 § 1 (part), 1977: prior code § 4430.3 (f))
