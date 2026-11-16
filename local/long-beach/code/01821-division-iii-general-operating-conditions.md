@@ -1,0 +1,3 @@
+# DIVISION III. GENERAL OPERATING CONDITIONS
+
+The following general operating requirements are applicable to all Adult-Use Cannabis Businesses. Requirements in this Section are in addition to the requirements specific to each type of Adult-Use Cannabis Business set forth in Division IV (Dispensary operating conditions); Division V (Cultivation operating conditions); Division VI (Manufacturing operating conditions); Division VII (Shared Use Manufacturing operating conditions); Division VIII (Distribution operating conditions); and Division IX (Testing Laboratory operating conditions) of this Chapter. (ORD-22-0015 § 4, 2022; ORD-18-0015 § 6(Exh. F), 2018)
