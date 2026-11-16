@@ -1,0 +1,3 @@
+# 3.62.020 Contract With State.
+
+Prior to the operative date, the City shall contract with the California Department of Tax and Fee Administration to perform all functions incident to the administration and operation of this transactions and use tax ordinance; provided, that if the City shall not have contracted with the California Department of Tax and Fee Administration prior to the operative date, it shall nevertheless so contract and in such a case the operative date shall be the first day of the first calendar quarter following the execution of such a contract. (Measure A, Att. 1, 2020; Measure A, Att. 1, 2016)
