@@ -1,0 +1,3 @@
+# 8.12.070 Functions and duties generally.
+
+Members of the San José Police Reserve shall perform such duties and engage in such activities as required by this chapter, the rules and regulations of the organization, or as directed by the city manager, including, but not limited to, preparing against perils in civilian life and property that may be expected as a result of enemy attack or sabotage or natural disasters, and working closely with the police department of the city in the enforcement of penal laws, as part of a training program to better qualify members in coping with problems of civil defense, disaster and other public service activities. (Ord. 25213.)
