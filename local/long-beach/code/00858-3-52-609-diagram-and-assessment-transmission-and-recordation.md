@@ -1,0 +1,3 @@
+# 3.52.609 Diagram and assessment—Transmission and recordation.
+
+Upon the passage of the resolutions provided for in Section 3.52.600, the City Clerk shall transmit to the Assessment Engineer the diagram and assessments adopted pursuant to Section 3.52.600, and any changes, modifications or corrections made by the City Council in accordance with this Subdivision. The City Clerk shall likewise transmit to the Assessment Engineer any diagrams or assessments which are subsequently changed or modified by the City Council pursuant to Subsection 3.52.601.B. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
