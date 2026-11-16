@@ -1,0 +1,3 @@
+# 3.52.604 Proposals to include additional territory or to increase assessment—To whom copy to be mailed.
+
+If the resolution adopted pursuant to Section 3.52.603 proposes to include additional territory in the Assessment District, or to increase any assessment without written consent of the affected Owner, at least twenty (20) days prior to the hearing fixed therein, the City Clerk or the Assessment Engineer shall mail a copy of said resolution to all persons owning real property within said additional territory, or whose assessment is increased, whose names and addresses appear on the last equalized assessment roll or as known to the City Clerk or the Assessment Engineer. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
