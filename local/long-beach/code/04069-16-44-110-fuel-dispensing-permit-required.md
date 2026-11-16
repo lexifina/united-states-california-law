@@ -1,0 +1,3 @@
+# 16.44.110 Fuel dispensing permit—Required.
+
+Except as provided in this Chapter, no person shall deliver aviation fuel or lubricants to, or dispense such aviation fuel or lubricants from, at or upon the Airport without first securing a written permit authorized by the City Council and having paid a fee as determined by the City Council by resolution. This Section shall not be applicable to the delivery or dispensing of aviation fuel or lubricants on property leased to any person by the City if the lease authorizes the lessee to deliver or dispense aviation fuel or lubricants on the leased premises. (ORD-10-0014, § 24, 2010; Prior code § 7420.11)
