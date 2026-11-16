@@ -1,0 +1,3 @@
+# 5.88.140 Ventilation requirement.
+
+The permittee of a smoking lounge permit shall minimize the intrusion of drifting tobacco smoke and other adverse impacts on businesses in the vicinity of the smoking lounge and areas where smoking is not permitted. Exhaust air from the smoking lounge shall be exhausted directly to the outside by an exhaust fan and shall not be recirculated to other parts of the building. The ventilation and exhaust system shall conform to the latest edition of the California Mechanical Code and California Building Energy Efficiency Standards for Residential and Nonresidential Buildings, as adopted and amended by Chapter 18.36 of the Long Beach Municipal Code, or as otherwise required by applicable State or federal laws. (ORD-09-0038, § 3, 2009)
