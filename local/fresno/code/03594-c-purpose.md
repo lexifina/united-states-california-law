@@ -1,0 +1,3 @@
+# C. Purpose.
+
+The following regulations, known as "The Responsible Neighborhood Market Act," are for establishments that sell alcoholic beverages for off-site consumption not otherwise exempt under Section 15-2706.D.2 (henceforth "establishment"). These establishments possess certain characteristics that have the potential to cause deleterious effects and nuisances on surrounding neighborhoods and businesses, especially when such establishments are concentrated near one another. In order to ensure that establishments operate in a manner that is mutually beneficial to surrounding uses and to also provide mechanisms to prevent and correct any associated problems, the following special regulations are provided.
