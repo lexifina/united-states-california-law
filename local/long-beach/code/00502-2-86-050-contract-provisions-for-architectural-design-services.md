@@ -1,0 +1,3 @@
+# 2.86.050 Contract provisions for architectural design services.
+
+Notwithstanding anything to the contrary in the Public Contract Code, in the procurement of architectural design services the City shall not be required to commit to or disclose contract provisions regarding liability, indemnity, or any other subject prior to the selection of an architectural design company and the negotiation of a contract for such services. Contract provisions are subject to negotiation and the prior disclosure of or commitment to particular provisions may preclude the City from obtaining the best available services. (Ord. C-7819 § 1, 2002)
