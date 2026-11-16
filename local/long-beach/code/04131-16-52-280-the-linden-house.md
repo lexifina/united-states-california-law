@@ -1,0 +1,15 @@
+# 16.52.280 The Linden House.
+
+Pursuant to the provisions of Chapter 2.63 and with the recommendation of the Planning Commission, the City Council designates the following building as an historical landmark in the City: The Linden House.
+
+A. Location, Description and Reasons for Designation. Located at 847 Linden Avenue in the City of Long Beach, this two-story structure is square in plan with a high hip roof intersected by an offset gable with a false half timber pediment and segmented attic window with a cross gable, open to the side. A pediment gable with bas-relief "swag and seal" projects from a flared siding over the elevated recessed porch and has cast stone-type block supports and base. There are two (2) elaborate leaded glass windows on the front facade. A stained glass window with a segmented transom is on the right side of the house. A leaded glass window is also located in the dining room bay. There is a recessed balcony on the second floor with composite Corinthian wood columns. The roof has brackets and dentils for ornamentation as well as exposed eaves with across bar linkage. Small dentils also appear on the capitals of the stone columns supporting the front porch. The attic floor was used as servants' quarters.
+
+Tax records indicate that the Linden House was built in 1907. It is listed in a 1908 City Directory and its occupant was listed as Charles Reed, Building Contractor. His brother, and partner in contracting, was listed as living next door at 837. In 1911, the Directory lists a new occupant of the house, Cecil A. Sensor, whose occupation was given as real estate. In 1913, Louisa Sensor was also listed as an occupant of the house. Beginning some time in the 1920s, the house was occupied by Mrs. Anna McClosky and Katherina McClosky. In 1933, following the earthquake, a building permit for seven hundred dollars ($700.00) in repairs was issued and the contractor was listed as James Reed. Another building permit, issued in 1951 when asbestos siding was added to the house, lists William J. Gilson as the owner. The house has the original gas lights in many rooms.
+
+In summary, the Linden House is a significant architectural landmark because it is a good representation of the influence of local craftsmanship on the Queen Anne style of residential structures.
+
+B. General Guidelines and Standards For Any Changes. The "Standards for Rehabilitation and Guidelines for Rehabilitating Historic Buildings" prepared by the Secretary of the Interior (February, 1978), as amended, are incorporated by reference, and the following additional guidelines and standards as recommended by the Cultural Heritage Committee are adopted:
+
+Any alterations, modifications, or repair of any of the above structures shall be done so in keeping with their historic character.
+
+No environmental changes shall be allowed unless a certificate of appropriateness has been applied for and approved by the Cultural Heritage Committee or by the City Planning Commission, upon appeal, authorizing such environmental changes. (Ord. C-6381 § 1, 1987)
