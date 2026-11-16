@@ -1,0 +1,5 @@
+# 14.16.880 Assessments under twenty-five dollars - Alternative method.
+
+As an alternative method for the collection of such assessments which are less in amount than twenty-five dollars, the city council, by resolution adopted at or between the time of the adoption of the resolution ordering the issuance of the bonds and the last regular or regularly adjourned meeting held thereafter before the date fixed by law for the delivering of the county assessment roll to the county auditor, at its own election may, and upon the written request of the contractor or his assigns must, direct that the same be collected upon the tax roll upon which general taxes are collected for the city. The auditor shall extend upon such roll the amount of such assessments, together with interest thereon from the date of recordation of the assessment to the next thirty-first day of December of the tax year for which such roll is prepared, and which interest shall be at the rate specified in the bonds, opposite the properties affected and to the first installment of said taxes.
+
+(Prior code § 2600.53.)
