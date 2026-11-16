@@ -1,0 +1,5 @@
+# 3.52.670 Date and division of issue—Classification of assessments as to maturity.
+
+The City Council shall fix the date of the Bonds. The City Council may divide the principal amount of any issue into two (2) or more divisions and fix different dates for the payment of Bonds of each division. The Bonds of one (1) division may be made payable at different times than Bonds of any other division.
+
+The City Council, in its discretion, may determine in like manner to classify assessments into different terms of maturity so that smaller assessments may be made to mature over a shorter period of time and, in that event, the Bond declaration in the Resolution of Intention, or in the change proceedings taken under and in accordance with the provisions of the same subdivision under which the Resolution of Intention was adopted, in the assessment and in the notice of recording the assessment, may recite that the Bonds shall mature a maximum rather than an exact number of years. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
