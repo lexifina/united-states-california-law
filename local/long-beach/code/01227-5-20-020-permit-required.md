@@ -1,0 +1,3 @@
+# 5.20.020 Permit—Required.
+
+The game of bingo shall not be allowed, played, or conducted except pursuant to a permit obtained from the Chief of Police in the manner as provided in this Chapter. The permit shall be posted in a conspicuous place on the premises where bingo games are conducted so as to be easily seen. No more than three (3) separate eligible organizations, as that term is defined in Section 5.20.030 of this Chapter, may apply for and be issued a permit to operate from the same location provided that each organization conduct its bingo game on different days of the week. (Ord. C-7423 § 16, 1996: Ord. C-7231 § 1, 1994: Ord. C-6260 § 1 (part), 1986)
