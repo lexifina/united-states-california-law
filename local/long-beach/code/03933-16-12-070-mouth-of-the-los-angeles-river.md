@@ -1,0 +1,3 @@
+# 16.12.070 Mouth of the Los Angeles River.
+
+"Mouth of the Los Angeles River" means that portion of the near shore ocean area extending westerly and northerly to the head of navigation of the Los Angeles River (also described as the Los Angeles County flood control channel) from a line beginning on Pier J at latitude 33° 45′ 2.1″ N in longitude 118° 11′ 14.2″ W; thence easterly along the northern boundary of Commercial Anchorage E to latitude 33° 45′ 13.8″ N, longitude 118° 10′ 36.0″ W; thence northerly to the shoreline at latitude 33° 45′ 49.6″ N, longitude 118° 10′ 36.0″ W. (Ord. 5625 § 6 (part), 1980: prior code § 7230(c))
