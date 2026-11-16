@@ -1,0 +1,3 @@
+# 3.80.420.6 Alternative treatment for multiple businesses at one location.
+
+Whenever a person engages at the same location in two (2) or more businesses which are taxed on the basis of the number of employees under different provisions of this Chapter, such person may, as an alternative to the normal method of calculating his license fees, elect to combine all such employees and pay a tax determined by applying to those employees the highest per employee tax rate of the activities taxed and, additionally, the sum of each flat rate tax increment applicable to each of the businesses engaged in at the location. (Ord. C-6259 § 1 (part), 1986)
