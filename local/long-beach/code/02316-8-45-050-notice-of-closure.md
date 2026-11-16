@@ -1,0 +1,3 @@
+# 8.45.050 Notice of closure.
+
+"Notice of closure" means a notice that may be posted by the Director of Health and Human Services or his/her designee at a food facility upon suspension or revocation of the establishment's public health permit and that results in the immediate closure of the facility and the discontinuance of all operations of the food facility, by order of the Director of Health and Human Services or his/her designee because of violations of applicable Federal, State and local statutes, orders, ordinances, quarantines, rules, regulations, or directives relating to the public health. (Ord. C-7581 § 1, 1998)
