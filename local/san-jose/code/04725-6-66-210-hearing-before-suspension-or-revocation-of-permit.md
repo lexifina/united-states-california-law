@@ -1,0 +1,5 @@
+# 6.66.210 Hearing before suspension or revocation of permit.
+
+The chief of police shall not suspend or revoke any permit issued under this chapter unless he shall have first given the permittee a notice in writing, setting forth the grounds for such proposed revocation or suspension, and unless he first gives permittee a full and reasonable opportunity to be heard regarding the grounds for such act. Said notice shall specify a time and place for hearing. The chief of police, or his designated representative, shall preside at the hearing. The chief of police shall establish reasonable rules of procedure for the conduct of such hearing. Within ten days from and after the conclusion of the hearing, the chief of police shall give permittee a written notice of his decision. If he should suspend or revoke the permit, he shall specify the grounds for the suspension or revocation. No suspension or revocation shall become effective until such time as said notice has been given.
+
+(Prior code § 6711.24; Ords. 20490, 21906.)
