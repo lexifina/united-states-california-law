@@ -1,0 +1,7 @@
+# 16.58.010 Purpose and intent.
+
+A. The City of Long Beach has a financial and proprietary interest in operations that have food and beverage concessions at the Long Beach Airport and the Long Beach Convention Center,
+
+since these operations base their concession payments to the City in part on the revenue they generate. Therefore, it is essential that these operations conduct business efficiently and without interruption or boycotts. The City has found that the efficient and uninterrupted operation of concession operations at the Airport and the Convention Center may be threatened by labor disputes. The City's investment in these operations must be shielded from any impact that labor disputes may have on the revenue of these concession operations. The City has further found that the City can only protect its investment by requiring its concessionaires to sign "labor peace agreements" with the labor organizations that represent or are seeking to represent employees in the concession industry. These agreements will prohibit the labor organizations and their members from engaging in picketing, work stoppages, boycotts or other economic interference with the business of the concession operators, for the duration of their concession agreements with the City.
+
+B. This Chapter is not intended to conflict with federal or State law. It is the intention of the City Council that this Chapter be interpreted to be compatible with federal and State enactments and in furtherance of the public purposes which those enactments encompass. (ORD-13-0030, § 1, 2013)
