@@ -1,0 +1,3 @@
+# 20.36.055 Covenants, Conditions & Restrictions (CC&Rs).
+
+"Covenants, Conditions & Restrictions (CC&Rs)" is a legal document that is filed with the County Clerk-Recorder and made an official part of the real estate records that run with the land. The CC&Rs provide the power and legal authority to form a homeowner's association and administer and enforce rules on a group of homes or condominium complex. When living in a home or condominium that is restricted by CC&Rs, an owner agrees to certain additional restrictions to be part of a shared community. For example, most homeowner associations have smoking restrictions, parking and noise level rules, aesthetic guidelines, and development restrictions on changes to units. (ORD-23-0051 § 1(Exh. A), 2023)
