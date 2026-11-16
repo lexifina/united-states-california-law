@@ -1,0 +1,5 @@
+# 21.15.1720 Manufactured housing.
+
+"Manufactured housing" means a structure, transportable in one or more sections, which, in the traveling mode, is eight (8) body feet or more in width, or forty (40) body feet or more in length, or, when erected on site, is three hundred twenty (320) or more square feet, and which is built on a permanent chassis and designed to be used as a dwelling with or without a permanent foundation when connected to the required utilities, and includes the plumbing, heating, air conditioning, and electrical systems contained therein; except that such term shall include any structure which meets all the requirements of this definition except the size requirements and with respect to which the manufacturer voluntarily files a certification and complies with the standards established under California Health and Safety Code, Division 13, Part 2. "Manufactured home" includes a mobile home subject to the National Manufactured Housing Construction and Safety Act of 1974 (42 U.S.C., Sec. 5401 et seq.).
+
+(ORD-17-0031 § 4, 2017; Ord. C-6533 § 1 (part), 1988)
