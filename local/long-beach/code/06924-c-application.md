@@ -1,0 +1,3 @@
+# C. Application.
+
+An adjustment procedure provided for in this Title 22 may be initiated by application of the owner of any real property in the City directly affected by the procedure, or their authorized agent. Applications and fees for the Adjustment Process shall be submitted in accordance with the provisions set forth in Chapter 21.21.201 of the Zoning Code. The Zoning Administrator may request that the Adjustment Process application be accompanied by a written narrative, plans, and other related materials necessary to show that the proposed development, alteration, or use of the site complies with the intent of the regulation.
