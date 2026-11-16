@@ -1,0 +1,3 @@
+# 5.92.1460 Additional ventilation requirements.
+
+In additional to the general odor control and ventilation requirements in Section 5.92.540, the Laboratory shall implement adequate ventilation or control equipment to minimize dust, odors, and vapors (including steam and noxious fumes) in areas where they may cause allergen cross-contact or contamination of cannabis products. Fans and other air-blowing equipment used at a Laboratory premises shall be used in a manner that minimizes the potential for allergen cross-contact and contamination of cannabis goods. (ORD-22-0015 § 4, 2022; ORD-21-0023 § 12, 2021; ORD-18-0015 § 6(Exh. F), 2018)
