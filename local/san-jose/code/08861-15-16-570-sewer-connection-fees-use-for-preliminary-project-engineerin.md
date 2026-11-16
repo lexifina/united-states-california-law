@@ -1,0 +1,5 @@
+# 15.16.570 Sewer connection fees - Use for preliminary project engineering expenses permitted when.
+
+Notwithstanding any contrary provisions in Part 3 and Part 4 of this chapter, the purpose of the sanitary sewer connection fees and the use for which such fees can be expended from the sanitary sewer connection fee fund shall include expenses for preliminary project engineering for the sanitary sewer system of the city. For the purpose of this section, "preliminary project engineering" means and includes studies to define the scope and magnitude of sanitary sewer problems in the city, to decide on the priority in which such problems should be solved, and to determine the size and type of sanitary sewer facilities to solve the problems. Expenses of such engineering shall include salaries, mileage costs, materials, equipment, contractual services for outside services and purchases, such as aerial photography, surveys, consultants, reproduction and title reports.
+
+(Prior code § 7362.2; Ord. 18758.)
