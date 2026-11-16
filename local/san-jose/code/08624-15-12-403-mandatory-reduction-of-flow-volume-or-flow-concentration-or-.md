@@ -1,0 +1,3 @@
+# 15.12.403 Mandatory reduction of flow volume or flow concentration or combination thereof required when.
+
+Whenever, between July 1st and October 1st of any calendar year, the daily actual hydraulic flow or BOD loading of the sewage treatment plant is determined to be meeting or exceeding the aggregate operational capacity of the plant for a period of not less than twenty-four hours by the city council or by the city manager, then regulated industrial users shall reduce the volume of discharge or the concentration of discharge as hereinafter provided in order to lessen the interference or threatened interference posed by such hydraulic flows or BOD loadings. (Ords. 20466, 20524.)
