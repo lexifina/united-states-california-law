@@ -1,0 +1,3 @@
+# 10.24.030 Stopping prohibited where posted—Compliance required.
+
+No person shall stop any vehicle for any purpose at any location where a sign is posted prohibiting such stopping. If stopping is prohibited during stated hours or days, no person shall stop at that location during such stated hours and days. For purposes of this Chapter, a vehicle shall be deemed stopped for a period of up to and including five (5) minutes, after which such vehicle shall be deemed parked and shall be subject to Section 10.24.050 of this Chapter. (ORD-07-0029 § 1, 2007; Ord. C-7801 § 1, 2002; Ord. C-7750 § 7, 2001; Ord. C-5398 § 7, 1978; prior code § 3410.106)
