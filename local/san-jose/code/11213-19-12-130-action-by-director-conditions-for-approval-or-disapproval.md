@@ -1,0 +1,14 @@
+# 19.12.130 Action by director - Conditions for approval or disapproval.
+
+A. Within 50 days after the tentative map has been filed with the director, or within such additional time as is mutually agreed upon by the director and the subdivider, the director shall report in writing on the map submitted
+to him, and the report shall approve, conditionally approve or disapprove the tentative map at the public hearing or action held thereon. The director shall report his action directly to the subdivider, and in the event of disapproval, the reasons therefor. The director shall not approve any tentative map for any subdivision (except for the conversion of an existing building into a condominium project or stock cooperative, unless new units are being added) unless the director has found that the proposed subdivision, together with the provisions for its design and improvement, as shown on the tentative map approved by the director, subject to the conditions imposed thereon by the director, is consistent with the applicable general and specific plans of the city. The director shall not approve the tentative map of any subdivision (except for the conversion of an existing building into a condominium project or stock cooperative, unless new units are being added) if the director makes any of the findings described in Section 66474 of the Subdivision Map Act. The director shall not approve any tentative map which covers a category or project not exempt from the EIR requirements of Title 21 of the San José Municipal Code, or not previously found by the director to have no significant effect on the environment, unless there has been filed with the director:
+
+1. A negative declaration, meeting in all respects the requirements of Title 21 of the San José Municipal Code, finding that the proposed subdivision would not have a significant effect upon the environment which declaration has been filed at least ten days before action is taken by the director with reference to the tentative map with the county clerk of the County of Santa Clara, to which declaration no written protest has been filed in accordance with Section 21.32.100 of this Code, or in the event it has, such protest has not been sustained by the commission after a hearing as prescribed by said Section 21.32.100; or
+
+2. A final environmental impact report prepared in accordance with the procedures set forth in Title 21 of this Code, meeting in every respect all the requirements of said Title 21, covering the proposed subdivision will or will not have a significant effect on the said environment, which report is accompanied:
+
+a. By the director's certification that the said report has been completed in compliance with the California Environmental Quality Act of 1970, as amended, the state guidelines and said Title 21, and
+
+b. By the director's statement that he has reviewed and considered the information contained in the said report.
+
+(Prior code § 9213; Ord. 22126.)
