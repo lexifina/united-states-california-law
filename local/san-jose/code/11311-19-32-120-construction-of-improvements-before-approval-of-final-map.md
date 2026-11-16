@@ -1,0 +1,7 @@
+# 19.32.120 Construction of improvements before approval of final map.
+
+In the event the subdivider elects to construct the improvements required by the Director in connection with the subdivision before the final map is presented for approval to the City Engineer, the subdivider shall present to the City Engineer for approval the plans for such improvements. The subdivider of the subdivision shall also enter into an improvement agreement with the City, in a form approved by the City Attorney, agreeing to complete said improvements consistent with the approved improvement plans within 18 months from the date of execution of the agreement and approval of the improvements plans. Concurrently with the improvement agreement, the subdivider shall provide the City with the security required by Section 19.32.130, excepting that the required security for faithful performance may be waived at the discretion of the City Engineer. The subdivider shall also provide the City with a cleanup deposit in the manner and amount specified in Section 27.38.140 of Chapter 27.38 of Title 27 of this Code. Security for labor and materials and warranty security shall not be waived by the City Engineer.
+
+Immediately upon execution of the improvement agreement and improvement plans by the City Engineer, the subdivider may commence the construction of such improvements in accordance with such plans and the standard specifications of the City in effect at the time of approval of the tentative map.
+
+(Prior code § 9251; Ords. 26386, 28676, 30308.)
