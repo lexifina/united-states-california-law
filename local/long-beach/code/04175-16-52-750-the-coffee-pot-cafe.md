@@ -1,0 +1,14 @@
+# 16.52.750 The Coffee Pot Cafe.
+
+Pursuant to the provisions of Chapter 2.63 and with the recommendation of the Planning Commission, the City Council designates the following building as an historical landmark in the City: The Coffee Pot Cafe.
+
+A. Location, Description and Reasons for Designation. Located at 955 East Fourth Street in the City of Long Beach, this small building exemplifies a type of architecture known as "programmatic," in which the building form is based on a common object and serves as a large-scale sign advertising the business contained within. Such novelty buildings were popular in the 'thirties, a kind of roadside vernacular architecture arising concurrently with the growing popularity of the automobile; the fantasy design was meant to be eye-catching at high speed. Other examples of this architecture are the Brown Derby Restaurant (Wilshire Boulevard, Los Angeles); I Scream ice-cream parlor in an ice-cream cone-shaped building. Such buildings flourished, particularly in
+Southern California, in association with our automobile culture. Today, most of these buildings have been destroyed for new development.
+
+The coffee pot-shaped restaurant, with octagonal sides echoing the gigantic rooftop coffee pot, is a survivor of this period and reflects cultural attitudes of that time. Another Long Beach example, now gone, was Tee Pee’s Barbecue, a Belmont Shore restaurant shaped like an Indian teepee.
+
+The unusual design of the building to resemble a coffee pot reflects a distinctive architectural style popular at a singular period of history. Programmatic architecture flourished in the ‘thirties as a novelty building to attract the attention of passing motorists. These buildings were small scale commercial buildings, each one of which was distinct and individual. Later they evolved into "theme" buildings, such as the Van De Kamp windmill, in which one design became a standardized product used in many different locations.
+
+This singular building has long been recognized by many citizens as unique to the built environment of Long Beach. It is featured in the renowned architectural guidebook, "Architecture in Los Angeles: A Complete Guide," by David Gebhard and Robert Winter, with a picture and description as a Long Beach landmark.
+
+B. The Secretary of the Interior’s "Standards for Rehabilitation and Guidelines for Rehabilitating Historic Buildings" are incorporated by reference, and shall serve as standards and guidelines for future exterior changes to the building. All exterior changes, whether or not they require a building permit, shall require a certificate of appropriateness from the Cultural Heritage Commission. Any alterations, modifications or repair of the structure shall be consistent with the character-defining architectural features, and shall not adversely affect the historical materials, design or detailing. (Ord. C-6947 § 2, 1991)
