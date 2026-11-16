@@ -1,0 +1,3 @@
+# 21.10.080 Penalty for violation.
+
+A. Any violation of the Zoning Regulations, including maintaining property in violation of this Title, is a misdemeanor and upon conviction is punishable by a fine of not more than five hundred dollars ($500.00) or by imprisonment for a period of not more than six (6) months, or by both such fine and imprisonment. The existence of such a violation for each and every day after the notice of a violation has been served shall be considered a separate and distinct offense. The City Prosecutor shall prosecute all persons guilty of such violations by continuous prosecutions, if necessary, until the violation is abated or removed.
