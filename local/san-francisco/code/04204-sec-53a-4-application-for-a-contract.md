@@ -1,0 +1,7 @@
+# SEC. 53A.4. APPLICATION FOR A CONTRACT.
+
+(a) **Application for a Contract.** After obtaining a certificate of eligibility for the property, the property owner shall submit an application for a Contract, including but not limited to the certificate of eligibility, any required documentation regarding the property described in section 53A.3(b), and a description of the intended agricultural use of the property including current and proposed site plans and a development schedule for the property, to the Agricultural Commissioner on forms provided by the Agricultural Commissioner.
+
+(b) **Application Deadlines.** For calendar year 2014, the deadline to submit an application for a Contract to the Agricultural Commissioner shall be October 1. Thereafter, the deadlines to submit an application for a Contract to the Agricultural Commissioner shall be March 1, June 1, and August 1.
+
+(c) **Additional Applications and Approvals.** As required by the Planning Code or other provisions of the Municipal Code, the property owner shall also apply for and obtain any necessary change of use permit, conditional use permit, or other approvals required to conduct the proposed agricultural uses on the property prior to execution of any approved Contract by the Agricultural Commissioner. Nothing in this Chapter shall be construed as limiting the application or requirements of any and all applicable provisions of state law and this Code, including but not limited to the requirements of the Planning Code.
