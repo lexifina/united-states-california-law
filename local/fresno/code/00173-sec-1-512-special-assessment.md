@@ -1,0 +1,6 @@
+# SEC. 1-512. SPECIAL ASSESSMENT.
+
+(a) Recording Special Assessment Lien; Creation of Lien. Immediately upon the hearing officer’s confirmation of costs or penalties for a special assessment under Section 1-506, the enforcing department shall record a Notice of Special Assessment with the Fresno County Recorder’s Office. Immediately upon recording the Notice of Special Assessment, the Special Assessment shall become a lien upon the subject property, except that if any real property to which the lien would attach has been transferred or conveyed to a bona fide purchaser for value, or if a lien of a bona fide encumbrancer for value has been created and attaches thereon, prior to the date on which the first installment of taxes that included the special assessment imposed under this section would become delinquent, then the lien that would otherwise be imposed by this section shall not attach to real property and the costs of abatement and enforcement relating to the property shall be transferred to the unsecured roll for collection. The Notice of Special Assessment shall be indexed in the grantor-grantee index.
+
+(b) Form of Notice of Special Assessment. The form of the Notice of Special Assessment shall be substantially in the following form:
+MUNICIPAL CODE CITY OF FRESNO
