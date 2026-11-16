@@ -1,0 +1,5 @@
+# SEC. 43.2.21. PLEDGE OF REVENUES, MONEY OR ASSETS; LIEN.
+
+Any pledge of Revenues or other moneys or assets as authorized by this Article shall be valid and binding from the time such pledge is made. Revenues, moneys and assets so pledged and thereafter received by the City and County shall immediately be subject to the lien of such pledge without any physical delivery thereof or further act, and the lien of any such pledge shall be valid and binding as against all parties having claims of any kind in tort, contract, or otherwise against the City and County, irrespective of whether such parties have notice thereof. Neither the resolution nor any indenture by which a pledge is created need be filed or recorded except in the records of the City and County.
+
+---
