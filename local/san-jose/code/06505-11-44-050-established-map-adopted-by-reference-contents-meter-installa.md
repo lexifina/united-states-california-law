@@ -1,0 +1,5 @@
+# 11.44.050 Established - Map adopted by reference - Contents - Meter installation.
+
+The off-street parking lots in this city, as are hereinafter designated in this Part 2, are defined and established as off-street parking meter zones within which the parking of vehicles shall be controlled, regulated and inspected with the aid of parking meters, and shall be governed by the provisions of this Code. Parking meters shall be located as shown upon a map or maps of the city designated as the "Off-Street Parking Meter Zone Map, City of San José," and any amendments thereto, which map is on file in the office of the city clerk. The map, or maps, and all amendments thereto, and markings thereon, are incorporated herein by reference and made a part hereof, as though fully set forth herein. The director of streets and traffic shall cause parking meters to be installed and maintained in all off-street parking meter zones. The rate of fees for each parking meter zone shall be as hereinafter set forth for each zone.
+
+(Prior code § 3319.1; Ords. 21657, 23734.)
