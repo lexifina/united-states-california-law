@@ -1,0 +1,14 @@
+# 15.28.320 Faithful performance bond requirements.
+
+A. Within thirty-one days from and after the effective date of the ordinance awarding the franchise or franchise renewal, or within such extended period of time as the council in its discretion may authorize, the grantee shall file with the city clerk, and thereby deliver to the city, a corporate surety bond, executed by grantee as principal and by one or more corporate sureties, authorized to engage in such business in the state of California, as surety, in the principal sum of fifty thousand dollars, conditioned that in the event that grantee, during the term of said bond, shall fail to comply with and do all things required of him by applicable provisions of the city's charter, by provisions of this chapter, by provisions of the franchise or franchise renewal, or by provisions of any lawful requirement of the city,
+then said principal and said surety shall be jointly and severally bound and liable to the city, and there shall be recoverable by the city from said principal and surety, jointly and severally, any and all damages, up to the full amount of said bond, suffered by the city as a result thereof, including but not limited to the full amount of any franchise fee, compensation, indemnification or cost of removal or abandonment of property owing by grantee to the city pursuant to the provisions of this chapter, or of said franchise or franchise renewal, for which grantee may be in default.
+
+B. The term of said bond shall be the entire term of the franchise, or, in lieu thereof, the grantee may file and deliver, successively, two or more such bonds, each for a term of not less than one year, unless the council authorizes otherwise, covering the entire term of the franchise. In the latter event, the first such bond shall be filed and delivered as aforesaid within thirty-one days from and after the effective date of the ordinance awarding the franchise, or within such extended period of time as the council in its discretion may authorize, and each subsequent bond shall be filed and delivered on or before the thirtieth day immediately preceding the date of expiration of the bond then in effect.
+
+C. Neither the provisions of this section nor any bond accepted by the city pursuant thereto, nor the recovery by the city of any damages shall be construed to excuse faithful performance by the grantee of all obligations which he may have under this chapter or under said franchise or franchise renewal, nor excuse or limit the grantee’s liability for any damages, either to the full amount of the bond or otherwise.
+
+D. Each abovementioned bond shall be in form satisfactory to and approved by the city attorney.
+
+E. Any damages recovered by the city pursuant to this section shall not be general revenue to the grantor but shall be used only for purposes related to the operation, maintenance and programming of the system.
+
+(Prior code § 10124.3; Ord. 22101.)
