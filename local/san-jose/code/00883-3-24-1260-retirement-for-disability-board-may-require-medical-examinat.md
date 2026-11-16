@@ -1,0 +1,4 @@
+# 3.24.1260 Retirement for disability - Board may require medical examination.
+
+The board may require any recipient of a disability retirement allowance under the minimum age for voluntary retirement for service to undergo medical examination, and upon his application for reinstatement, shall cause a medical examination to be made of any such recipient who is at least six months less than the age of seventy. Such examination shall be made by a physician or surgeon, appointed by the board, at the place of residence of the recipient or other place mutually agreed upon. Upon the basis of such examination, he board shall determine whether he is still incapacitated, physically or mentally, for service in a position of the same class as the position held by him when retired for disability, or for other duties proposed to be assigned to him.
+(Prior code § 2904.117.)
