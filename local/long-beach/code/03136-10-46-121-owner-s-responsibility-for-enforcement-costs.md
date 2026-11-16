@@ -1,0 +1,5 @@
+# 10.46.121 Owner’s responsibility for enforcement costs.
+
+If any owner served with a notice to remove a vehicle fails to remove the vehicle from his lot within the time stated in the notice, or order of the Board of Examiners, Appeals and Condemnation after appeal, all incidental enforcement costs incurred by the City in connection therewith shall be charged to and become an indebtedness of the owner of the land as well as a lien upon the affected property whether or not the vehicle is later removed by the City, the owner or by others, except as provided below. “Incidental enforcement costs” include, but are not limited to, the actual expenses and costs of the City in investigating the property, obtaining title information, preparing notices, and performing inspections. Incidental enforcement costs shall not be charged to, nor become an indebtedness of, a property owner who is head of a low-income household (defined to be a household earning less than eighty percent (80%)
+
+of the County median income). (Ord. C-7098 § 18, 1993)
