@@ -1,0 +1,5 @@
+# 3.36.330 Retirement board - Meetings - Quorum - Voting.
+
+The retirement board shall hold regular meetings monthly at a time and place to be determined by the board. Special meetings may be held at any time and place upon the call of its president or of a quorum of the members of the board. Until at least seven seats on the board are filled for the first time after adoption of the ordinance increasing the board to nine members, four members of the board shall be necessary to constitute a quorum for the board to take action, although a lesser number may adjourn from time to time. Once seven seats on the board have been filled for the first time after adoption of the ordinance increasing the board to nine members, a majority of the total number of member seats, filled or vacant, shall be necessary to constitute a quorum, although a lesser number may adjourn from time to time. The board shall act by resolution, order or motion. All meetings shall be open and public.
+
+(Prior code § 2903.114; Ord. 28787.)
