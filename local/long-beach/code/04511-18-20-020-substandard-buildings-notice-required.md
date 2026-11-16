@@ -1,0 +1,3 @@
+# 18.20.020 Substandard buildings—Notice required.
+
+The Building Official shall give notice specifying the inadequacies and hazards to be corrected. Such notice shall also specify that the building may be ordered vacated if remedial measures are not commenced and completed within the time specified in the notice which time shall be such as the Building Official concludes is reasonable in view of the circumstances, but which shall in no event require commencement of such work within less than thirty (30) days nor completion within less than ninety (90) days. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
