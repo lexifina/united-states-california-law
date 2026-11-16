@@ -1,0 +1,3 @@
+# 8.94.050 City facilities and services.
+
+Notwithstanding any other provision of this Chapter, it shall be an unlawful practice for any person to deny any person the full and equal enjoyment of, or to impose different terms and conditions on the availability of: (1) use of any City facility or City service because, in whole or in part, the individual has AIDS or an AIDS related condition; or (2) any service, program or facility wholly or partially funded or otherwise supported by the City because, in whole or in part, the individual has AIDS or an AIDS related condition. This Section shall not apply to any facility, service or program which does not receive any assistance from the City which is not provided to the public generally. (Ord. C-6635 § 1 (part), 1989)
