@@ -1,0 +1,22 @@
+# 5.20.010 Permit—Required—Application requirements—Fee—Issuance.
+
+A. It is unlawful for any person to advertise, represent or hold out that any sale of goods, ware and merchandise is an insurance, bankruptcy, liquidation, mortgage, insolvent’s, assignee’s, executor’s, administrator’s, receiver’s, removal or closing-out sale, or any particular department of such stock of goods, wares and merchandise, under the guise of discontinuing that particular department, or a sale of goods, wares and merchandise damaged by fire, smoke, water or otherwise, or a sale of goods from the stock of a bankrupt, receiver, trustee, insurance company, receivership or trusteeship, or to conduct such a sale, unless he has first obtained a permit to conduct such a sale from the city manager of the city.
+
+B. For the purposes of this chapter, “person” includes corporation, partnership, firm and association.
+
+C. The chief of police of the city, or any other city officer designated by the city manager, shall at all times have the power and it shall be his duty to make examination or investigation of the business and the books, records and accounts, and other papers pertaining thereto, of any company or individual theretofore permitted or authorized to conduct such sales.
+
+D. The applicant for such a permit shall make application therefor to the city manager of the city, and at the time of such application shall pay a minimum filing fee of twenty-five dollars, plus additional fees based upon the following table:
+
+1. For any amount of net inventory over and above five thousand dollars up to ten thousand dollars, the sum of five dollars per one thousand dollars, or fraction thereof;
+
+2. For the next fifty thousand dollars of net inventory, the sum of two dollars per one thousand dollars, or fraction thereof;
+
+3. All over sixty thousand dollars of net inventory, the sum of one dollar per one thousand dollars, or fraction thereof.
+
+E. Said application must be in writing and under oath, showing all the facts in regard to the insurance, bankruptcy, liquidation, mortgaging, insolvency, assignment, administration, receivership, trusteeship, or removal by reason of which such sale is to be conducted, or in regard to the closing out of his stock of goods, wares or merchandise, by fire, smoke, water or otherwise, and showing all the facts in regard to the sale which he proposes to conduct and the place and manner of conducting the same, including an inventory of the goods, wares and merchandise to be sold at such sale, and a statement of the names of the persons from whom the goods, wares and merchandise so to be sold were obtained, the date of the delivery of such goods, wares and merchandise to the person applying for the permit, and the place from which said goods, wares and merchandise were last taken and all details necessary to fully identify the goods, wares and merchandise so to be sold. Such application shall specify the proposed period of time over which such sales shall continue, which period shall not exceed three months.
+
+F. The city manager shall not grant any permit under this chapter until the application therefor has been referred to the chief of police for his investigation and report thereon; provided, that it shall be made to appear upon sworn application to the city manager at any time during said period of three months, that all of the goods,
+wares and merchandise described and inventoried in the original application have not been sold, accompanied by a statement or inventory of what remain thereof, a permit supplemental to the one provided for in this chapter may be issued by said city manager upon the same terms and conditions as said original permit granting authority to continue such sale for a further period of three months. Such original application shall also specify the type of sale the applicant proposes to advertise or conduct.
+
+G. If the city manager is satisfied that said proposed sale is of the character represented by the applicant, that the applicant is of good moral character, and that neither the applicant nor any of its officers, directors or members have violated this chapter, and that the advertising or conducting of such sale will not be injurious to the peace, health, safety or welfare of the people of the city, he may issue a revocable permit to the person applying for the same, authorizing him to advertise and conduct a sale of the particular kind mentioned in the application, in accordance with the requirements of this chapter. (Prior code § 7.20.010)
