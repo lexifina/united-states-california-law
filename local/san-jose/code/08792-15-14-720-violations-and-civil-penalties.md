@@ -1,0 +1,5 @@
+# 15.14.720 Violations and civil penalties.
+
+A. No person shall discharge in violation of, or fail to comply with, the requirements of a discharge permit, or any other provision of this Chapter, or other regulations, or discharge limitations established by the City, or local, state and federal laws and regulations. Each violation of the permit condition or other rule, regulation, or law shall be a separate violation under this Code.
+
+B. Any person who intentionally or negligently violates any provisions of this Chapter, any provision of any permit issued pursuant to this Chapter, or who intentionally or negligently discharges waste or wastewater which causes pollution, or violates any effluent limitation, national standard of performance, or national pretreatment or toxicity standard, shall be civilly liable to the City in a sum up to ten thousand dollars ($10,000) for the first day in which such violation occurs, up to twenty-five thousand dollars ($25,000) for the second day in which such violation occurs, and fifty thousand dollars ($50,000) for each additional day. (Ords. 24800, 30614.)
