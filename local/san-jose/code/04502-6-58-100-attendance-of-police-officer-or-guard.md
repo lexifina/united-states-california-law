@@ -1,0 +1,5 @@
+# 6.58.100 Attendance of police officer or guard.
+
+A. No person shall conduct any public dance unless there shall be in continuous attendance a police officer authorized by the chief of police or a state-registered, uniformed employee of a private patrol operator; provided, however, that where a public dance is being held or is about to be held, the chief of police may waive the requirement for continuous attendance of a police officer or uniformed employee of a private patrol operator at any such dance if he finds that the public peace, safety, law and order will be observed and maintained at such dance without the continuous attendance thereof.
+
+B. Any and all such waivers shall be subject to such conditions as the chief of police may deem necessary for the preservation of peace, safety, law and order at any dance; and any and all such waivers shall be revocable at any time by said chief of police if and when he should find that the attendance of a police officer or security guard is necessary for the preservation of peace, safety, law and order at any public dance. (Prior code § 6703.9; Ord. 21409.)
