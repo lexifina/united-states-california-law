@@ -1,0 +1,5 @@
+# 15.16.1130 Credits for assessments.
+
+A. Whenever land privileged and/or benefited in the manner described in Section 15.16. 910 hereof has been assessed pursuant to special assessment proceedings to pay for the cost of permanent storm drainage facilities, which facilities, at the time the applicable storm drainage fee is paid for such land, pursuant to the provisions of this part, are owned by the city, or in which the city has a right to discharge storm water, surface water, groundwater, roof runoff or subsurface drainage, an amount of money based on the type of facilities constructed and installed, the cost of which is assessed against said land shall, at the time applicable storm drainage fees are paid for such land, be credited against the particular storm drainage fee which applies to such land. In the event that the amount of credits for assessments exceeds the applicable storm drainage fee for such land, such excess assessment credits shall be extinguished and may not be applied against future storm drainage fees.
+
+Said amounts to be credited pursuant to this section shall be calculated in accordance with the following formula:
