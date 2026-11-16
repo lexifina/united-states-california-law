@@ -1,0 +1,5 @@
+# 6.26.050 Approvals required.
+
+Applications for the holding of a circus or carnival shall be referred to the chief of police, the city health officer, the chief of the fire department, the director of planning, the head of the department or other person in charge of property or facilities owned by the city if the applicant proposes to hold said circus or carnival on property or facilities owned by the city, and the city risk manager. The chief of police, or his designated representative, shall not grant any such application until approvals of such applications have been received from said other officials, and unless any necessary permit required under Title 20 of this Code has been obtained, except that said application may be provisionally approved pending inspection by the fire department of the site, facilities and/or premises to be utilized by said circus or carnival prior to the scheduled date of the first performance if all other necessary permits and approvals have been obtained.
+
+(Prior code § 6214.5; Ords. 20863, 22421.)
