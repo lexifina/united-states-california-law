@@ -1,0 +1,11 @@
+# 17.23.1270 Anti-retaliation protections.
+
+A. No Landlord may threaten to bring, or bring, an action to recover possession, cause the Tenant to quit the Rental Unit involuntarily, serve any notice to quit or Notice of Termination, reduce any housing services, report or threaten to report the Tenant, Tenant Household, or individuals the Landlord knows to be associated with the Tenant to the immigration authorities, or increase the rent where the Landlord's intent is retaliation against the Tenant for the Tenant's assertion or exercise of rights under this Part.
+
+B. Any such retaliation shall be a defense to an action to recover possession, or it may serve as the basis for an affirmative action by the Tenant for actual and punitive damages and injunctive relief. In an action by or against a Tenant, evidence of the assertion or exercise by the Tenant of rights under this Part within six months prior to the alleged act of retaliation shall create a rebuttable presumption that the Landlord's act was retaliatory. For purposes of this subsection, "rebuttable presumption" means that the Court must find the existence of the fact presumed unless and until its nonexistence is proven by a preponderance of the evidence. A Tenant may assert retaliation affirmatively or as a defense to the Landlord's action without the aid of the rebuttable presumption regardless of the period of time which has elapsed between the Tenant's assertion or exercise of rights under this Part and the alleged act of retaliation.
+
+C. No Landlord shall provide information to any immigration authority regarding the immigration or citizenship status of any Tenant, Tenant Household, or individual the Landlord knows to be associated with the Tenant or Tenant Household, for the purposes of harassing, intimidating, or retaliating against a Tenant or Tenant Household, influencing a Tenant to vacate a Rental Unit, or recovering possession of a Rental Unit, in accordance with Civil Code Section 1940.35(a), as amended.
+
+D. A Landlord does not violate subsection (A) or (C), by complying with any legal obligation under any federal government program that provides for rent limitations or rental assistance to a qualified Tenant.
+
+(Ords. 29912, 29911, 30089.)
