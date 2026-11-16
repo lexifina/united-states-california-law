@@ -1,0 +1,3 @@
+# C. Voidability of Illegal Conveyance.
+
+Any deed of conveyance, sale, or contract to sell made contrary to the provisions of this article is voidable at the sole option of the grantee, buyer, or person contracting to purchase, their heirs, personal representative, or trustee in insolvency or bankruptcy within one year after the date of execution of the deed of conveyance, sale, or contract to sell, but the deed of conveyance, sale, or contract to sell is binding upon any assignee or transferee of the grantee, buyer, or person contracting to purchase, other than those above enumerated, and upon the grantor, vendor, or person contracting to sell, or their assignee, heir, or advisee.
