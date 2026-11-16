@@ -1,0 +1,4 @@
+# 6.16.220 Animal sale refunds.
+
+In the event the Director determines after the sale of an animal by the Animal Care Services
+Bureau that the animal bites or destroys property, or that an examining veterinarian has determined that the animal is ill and there are sufficient facts and circumstances which indicate that the illness was incurred by the animal prior to the sale, the Director may authorize the refund of the purchase price, inoculation fee, licensee fee, and any other fees or charges paid by the purchaser to the Animal Care Services Bureau in connection with the sale of the animal; provided, that the purchaser of the animal files a written request for the refund with the Animal Care Services Bureau within fifteen (15) days after the date of the sale of the animal. (ORD-09-0022, § 5, 2009)
