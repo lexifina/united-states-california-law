@@ -1,0 +1,3 @@
+# 8.08.030 Pneumonia or influenza—Report.
+
+Every physician, nurse, clergyman, attendant, parent or guardian of any person ill with communicable, contagious or infectious pneumonia or influenza shall immediately report the name, age and address of such ill person to the Health Department, and every owner, proprietor or manager of an apartment house, hotel, flat building or lodging house shall immediately report to the Health Department the name, age and address of every person ill of communicable, contagious or infectious pneumonia or influenza, in such apartment house, hotel, flat building or lodging house. (Prior code § 5120.4)
