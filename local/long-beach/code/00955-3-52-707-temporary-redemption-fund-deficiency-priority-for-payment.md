@@ -1,0 +1,3 @@
+# 3.52.707 Temporary redemption fund deficiency—Priority for payment.
+
+If a deficiency occurs in the redemption fund with which to pay past due Bonds, past due interest, or Bonds or interest which will become due during the current tax collecting year, but it does not appear to the Treasurer that there will be an ultimate loss to the Bondholders, he shall pay matured Bonds as presented and make interest payments when due, as long as there are available funds in the redemption fund, in accordance with the provisions of the trust indenture or resolution executed in connection with the issuance of the Bonds. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
