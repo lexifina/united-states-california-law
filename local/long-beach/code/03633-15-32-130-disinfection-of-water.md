@@ -1,0 +1,3 @@
+# 15.32.130 Disinfection of water.
+
+All domestic water wells shall be provided with a pipe or other effective means through which chlorine or other disinfecting agents may be introduced directly into the well. The pipe, if provided, shall be extended to a height equal to the pump pedestal or at least eight inches (8") above the finished grade, shall be kept sealed and shall be provided with a threaded or equivalently secure cap. Equivalent protection for excluding contamination from the well shall be provided for subsurface pump discharge installations. If an air relief vent is used, it shall terminate downward and be screened and protected against the possibility of contaminating material entering the vent. (Prior code § 5710.12)
