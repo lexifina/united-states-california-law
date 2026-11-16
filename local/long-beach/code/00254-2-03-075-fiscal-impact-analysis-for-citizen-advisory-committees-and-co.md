@@ -1,0 +1,7 @@
+# 2.03.075 Fiscal impact analysis for citizen advisory committees and commissions.
+
+Any proposal to create or form any citizen advisory committee, commission, board, task force or other such entity shall not be submitted for consideration and final action by the Mayor and/or City Council until a fiscal impact analysis report has been prepared by the City Manager and reviewed by the Economic Development and Finance Committee.
+
+The fiscal impact analysis shall consist of a statement of the estimated fiscal impact and potential effect of the proposal on City revenues, and may include a recommended appropriation ceiling to limit the total amount of City resources authorized to be utilized for said entity, and may identify any appropriate public or private revenue sources.
+
+The Economic Development and Finance Committee shall hold a noticed public meeting to review the fiscal impact analysis report within two (2) weeks from the date said matter is referred to the committee, and shall immediately thereafter submit its comments to the City Council relating to: (a) the feasibility of the cost estimates and recommended appropriation ceiling; and (b) any public or private revenue sources or enhancements that may be available; and (c) the most appropriate City or private sector resources to furnish support for the proposed board, committee, commission or task force. (Ord. C-6581 § 1, 1989)
