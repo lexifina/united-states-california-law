@@ -1,0 +1,3 @@
+# (1) Priority for Replacement Units.
+
+After all Current Households have had the opportunity to occupy available Replacement Units completed during any phase of a Revitalized Housing Development, eligible Former HOPE SF Households shall have the right to return to a Revitalized Housing Development from where they moved from and priority for occupancy of an available Replacement Unit located at such Revitalized Housing Development over any and all lists maintained by MOHCD, SFHA, or any other public agency. A Former HOPE SF Household may exercise its right to return to the Revitalized Housing Development where it moved from by submitting an application to rent any available Replacement Unit that is not needed to permanently house a Current Household.
