@@ -1,0 +1,3 @@
+# 3.52.704 Proportionate payments.
+
+If the City Council determines that in its judgment there will be a shortage in the redemption fund, it shall direct the Treasurer to pay, on a date to be determined by the Treasurer, to the holders of all outstanding and unpaid Bonds such proportion thereof as the amount of funds on hand bears to the total amount of the unpaid principal of the Bonds and the interest which has accrued or will accrue thereon. Similar proportionate payments shall thereafter be made periodically, as determined by the Treasurer, as moneys come into the redemption fund. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
