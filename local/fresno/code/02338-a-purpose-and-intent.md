@@ -1,0 +1,3 @@
+# (a) Purpose and Intent.
+
+The purpose of this section is to provide affordable, accessible housing by incorporating universal design features in any City or Agency funded Affordable Housing Projects. Universal design recognizes the changing diversity of needs important to all people regardless of various ages, abilities or conditions experienced during an entire lifetime. In order to increase the availability of affordable, accessible housing, the City and Agency require that all City and Agency funded Affordable Housing Projects include the standards of universal design contained in this section.
