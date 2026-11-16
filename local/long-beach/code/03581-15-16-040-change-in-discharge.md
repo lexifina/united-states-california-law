@@ -1,0 +1,3 @@
+# 15.16.040 Change in discharge.
+
+If a person to whom an industrial wastewater disposal permit is issued desires to make any alterations in pretreatment facilities or alteration of connections to the sewer, or if such person desires to discharge additional industrial wastewater into a main line sewer in excess of the amount previously authorized or desires to discharge into a main line sewer industrial wastewater of a different kind or character than previously authorized, that person shall file an application for such change with the General Manager and request that a new permit be issued. (Ord. C-7173 § 15, 1994: prior code § 7570.12)
