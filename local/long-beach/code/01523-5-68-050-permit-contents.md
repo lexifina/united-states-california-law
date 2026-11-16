@@ -1,0 +1,3 @@
+# 5.68.050 Permit—Contents.
+
+Each permit shall specify the route to be traveled and the hours between which pedicabs covered thereby are to be operated. No permittee under this Chapter shall operate or permit operation of any pedicab in violation of this Chapter or of the permit issued pursuant to this Chapter. The provisions of Section 10.48.070 of the Municipal Code relating to the prohibition of bicycles on certain sidewalks within the City notwithstanding, the City Council may authorize the route to include certain sidewalks and pedestrian routes within the downtown central business district and the Tidelands area. (Ord. C-6260 § 1 (part), 1986)
