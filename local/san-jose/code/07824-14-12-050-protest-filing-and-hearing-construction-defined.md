@@ -1,0 +1,14 @@
+# 14.12.050 Protest filing and hearing - Construction defined.
+
+A. At any time before the time set for the public hearing, any owner of property to be benefited by the proposed thoroughfare or thoroughfares or portion thereof included in the proposed project for which proposed fees are to be required, may file a written protest with the city clerk. Such written protest must contain a description of property owned by the protester sufficient to identify same, be signed by the owner, and, if the signers are not shown on the last equalized assessment roll as the owners of such property, contain or be accompanied by written evidence that such signers are the owners of such property. All such protests shall be delivered to the city clerk, and no other protests or objections shall be considered at the time set for hearing. The city council shall hear and pass upon all protests made as above provided. If the city council finds that there is a written protest made as above provided by the owners of more than one-half of the property of the area to be benefited by the construction of the thoroughfare or thoroughfares or portion thereof included in the project and sufficient protests are not withdrawn so as to reduce the area represented by protests to less than one-half of that to be benefited, then the proposed proceedings shall be abandoned and the city council shall not for one year from the filing of such written protest commence or carry on any proceedings under the provisions of this section for imposition of fees to fund the construction of the same thoroughfare or thoroughfares or portion thereof so protested against.
+$\S 14.12.050$
+
+B. Any protests may be withdrawn by the owner making the same, in writing, at any time prior to the conclusion of a public hearing held pursuant to this section.
+
+C. If any majority protest is directed against only a portion of a proposed thoroughfare or thoroughfares project, then all further proceedings under the provisions of this section to construct that portion of the thoroughfare or thoroughfares or portion thereof so protested against shall be barred for a period of one year from the protest; but the city council shall not be barred from commencing new proceedings, not including any part of the improvement or acquisition so protested against.
+
+D. Nothing in this section shall prohibit the city council, within such one-year period, from commencing and carrying on new proceedings for the construction of a portion of the improvement so protested against if it finds by the affirmative vote of four-fifths of its members that the owners of more than one-half of the area of the property to be benefitted are in favor of going forward with such portion of the improvement or acquisition.
+
+E. The term "construction" as used in this section includes design, acquisition of right-of-way, administration of construction contracts, and actual construction.
+
+(Prior code § 21000(C); Ord. 18319.)
