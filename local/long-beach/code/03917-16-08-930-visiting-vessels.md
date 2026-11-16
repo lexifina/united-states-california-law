@@ -1,0 +1,6 @@
+# 16.08.930 Visiting vessels.
+
+Owners, operators or persons in charge of visiting vessels shall obtain a permit from the Director for use of slips and related facilities at the marinas and pay rental fees and charges as prescribed in regulations enacted pursuant to Section 16.08.970. The Director may, but is not required to, exempt visiting vessels from such fees and charges under any of the following conditions:
+
+A. Upon written request from the organizer of a boating event in order to permit participation of the visiting vessel in the boating event; such exemption will be limited to a period not exceeding forty-eight (48) hours unless the Director determines that the event is one of special significance to the City; or
+B. When seeking emergency shelter due to adverse weather conditions, mechanical or structural failures, or any other emergency condition requiring temporary berthing. The temporary berthing, as a result of the condition under which the vessel sought shelter, may be continued at the lineal foot rate specified in Section 16.08.900, pro-rated daily, and the length of the temporary emergency stay to be determined by the Director. (Ord. C-5625 § 4 (part), 1980: prior code § 7227.3)
