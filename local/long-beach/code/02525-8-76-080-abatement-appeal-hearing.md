@@ -1,0 +1,3 @@
+# 8.76.080 Abatement—Appeal—Hearing.
+
+As soon as practicable after receiving the written appeal, the City Clerk shall set a date for hearing of the appeal by the City Council, which date shall be not less than ten (10) days, nor more than forty-five (45) days from the date the appeal was filed. Written notice of the time and place of the hearing shall be given by the City Clerk to each appellant at least ten (10) days prior to the date of the hearing by mailing a copy thereof, postage prepaid, addressed to the appellant at his address shown on the appeal. Continuances of the hearing, without further notice, may be granted for good cause by the City Council. (Ord. C-5354 § 1 (part), 1977: Ord. C-5225 § 1 (part), 1975: prior code § 4611.17)
