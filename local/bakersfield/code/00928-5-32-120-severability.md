@@ -1,0 +1,3 @@
+# 5.32.120 Severability.
+
+If any section, subsection, sentence, clause or phrase of this chapter is for any reason held to be invalid or unconstitutional by a decision of any court of competent jurisdiction, such decision shall not affect the validity of the remaining portions of this chapter. The city council hereby declares that it would have passed the ordinance codified in this chapter, and each and every section, subsection, sentence, clause or phrase not declared invalid or unconstitutional without regard to whether any portion of this chapter would be subsequently declared invalid or unconstitutional. (Ord. 4963 § 1, 2019; Ord. 4931 § 1, 2018)
