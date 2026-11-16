@@ -1,0 +1,5 @@
+# 18.50.010 Adoption of California Historical Building Code.
+
+The City Council adopts and incorporates by reference as though set forth in full in this chapter the 2022 Edition of the California Historical Building Code (herein referred to as the "California Historical Building Code"). The California Historical Building Code is Part 8 of the California Code of Regulations, Title 24, also referred to as the California Building Standards Code. This part is developed by the State Historical Building Safety Board.
+
+The adoption of the California Historical Building Code is subject to the changes, amendments and modifications to said code as provided in this chapter, and certain provisions of the Long Beach Municipal Code, which shall remain in full force and effect as provided in this title. Such codes and code provisions shall constitute and be known as the Long Beach Historical Building Code. A copy of the California Historical Building Code, printed as code in book form, shall be on file in the Office of the City Clerk. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019)
