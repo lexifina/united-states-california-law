@@ -1,0 +1,5 @@
+# 19.36.180 Lot size less than minimum permitted when.
+
+The director may permit the reduction of the six thousand square foot minimum lot area prescribed in Section 19.36.170 of all or some of the lots in a proposed subdivision if the director shall, in the exercise of reasonable judgment, deem such reduction advisable in view of the character of the neighborhood in which the subdivision is to be located, the quality or kinds of development to which the area is best adapted, the size, use or physical or other conditions of the property proposed to be subdivided, neighborhood and general planning, or safety and general welfare of the public and of the lot owners in the proposed subdivision, provided that in no event shall any lot contain a minimum area of less than five thousand square feet. The provisions of this section shall not be used to decrease the minimum lot areas designated in Title 20 of this Code or in any sections of this Title 19 other than Section 19.36.170.
+
+(Prior code § 9275.)
