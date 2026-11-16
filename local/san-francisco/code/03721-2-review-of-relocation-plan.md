@@ -1,0 +1,3 @@
+# (2) Review of Relocation Plan.
+
+The recipient of Financial Assistance shall obtain a review by the City department providing the Financial Assistance of any relocation plan drafted for a Public Housing Development Project. The recipient of Financial Assistance shall present the proposed relocation plan to the applicable City department at least 30 days prior to adoption and request that the City department submit comments regarding the plan or policy in the form of a memorandum to the entity responsible for adopting the final plan. If the City department decides not to take a position or does not seek to provide comment, it shall issue a memorandum to the appropriate entity stating as such.
