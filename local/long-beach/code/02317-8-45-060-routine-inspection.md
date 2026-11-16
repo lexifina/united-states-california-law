@@ -1,0 +1,3 @@
+# 8.45.060 Routine inspection.
+
+"Routine inspection" means a periodic, unannounced inspection of any food facility to determine compliance with all applicable Federal, State and local statutes, orders, ordinances, quarantines, rules, regulations, or directives relating to the public health. A routine inspection shall not mean an inspection conducted by the Director of Health and Human Services or his/her designee to determine compliance with a previously issued food facility inspection report or any interim inspection conducted to determine compliance with specific regulations or legal requirements. (Ord. C-7581 § 1, 1998)
