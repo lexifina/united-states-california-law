@@ -1,0 +1,3 @@
+# SEC. 9-1308. ADVERTISING OF SALES.
+
+A sale shall only be advertised or carried on as an insurance sale by the insurance carrier, a bankruptcy sale by a trustee in bankruptcy, a mortgage sale by a mortgagee, an insolvent sale by a trustee in insolvency, an assignee’s sale by an assignee for creditors, an executor’s sale by an executor, an administrator’s sale by an administrator, a receiver’s sale by a receiver and a trustee’s sale by a trustee; provided, however, that one purchasing directly from an insurance carrier, trustee in bankruptcy, mortgagee, trustee in insolvency, assignee for creditors, executor, administrator, receiver or trustee, may advertise notice and represent that he has so purchased such goods, wares and merchandise. (Orig. Ord. 4298).
