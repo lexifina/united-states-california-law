@@ -1,0 +1,3 @@
+# 20.32.220 Tenant option to purchase.
+
+Consistent with the noticing review process and options described in Section 20.32.210, each tenant shall be given notice of an exclusive right to contract for the purchase of an occupied unit, or other available rental unit(s) in the building upon the same terms and conditions that such units will be initially offered to the general public or on terms more favorable to the tenant; the right shall run for a period of not less than ninety (90) days from the date of approval of a final map, unless the tenant gives prior written notice of his intention not to exercise the right. (ORD-23-0051 § 1(Exh. A), 2023)
