@@ -1,0 +1,3 @@
+# 6.12.070 Fence requirements - Exceptions.
+
+The requirements of Section 6.24.060 that such sales yards shall be completely surrounded by a substantial wire fence or chain barrier shall not apply to sales yards where an adult attendant is on duty in charge of such sales yard continuously for twenty-four hours during every day, including Sundays and Holidays, nor where said automobiles are displayed during the daytime, but are removed to a garage or building suitable for storage purposes at night, and said garage or building is kept securely locked with adequate locking devices. (Prior code § 6501.8.)
