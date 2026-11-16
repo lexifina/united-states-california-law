@@ -1,0 +1,5 @@
+# 3.28.1449.7 Payment to member’s estate of balance of member’s accumulated contribution, applied to reemployed disability retiree.
+
+The provisions of Section 3.28.1070 shall apply to a disability retiree reemployed under this Part 10A while receiving a disability retirement allowance; however for the purpose of this Part 10A, the term "death before retirement" as used therein shall mean and refer to the death of such disability retiree, either: (a) while reemployed and before retirement for service or for a new disability arising during the period of reemployment; or (b) after a voluntary or involuntary termination of service of such retiree from City service, other than by service retirement or the new disability retirement described in this Section, and such retiree was qualified to, and did in fact, leave on deposit all his or her accumulated normal contributions and accumulated prior service contributions; provided, however, that any disability retiree reemployed and meets the definition of Tier 2 member under Section 3.28.030.28, shall become a Tier 2 member.
+
+(Ords. 19839, 29120, 29904.)
