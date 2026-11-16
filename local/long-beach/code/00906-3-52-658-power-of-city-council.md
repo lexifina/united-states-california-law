@@ -1,0 +1,3 @@
+# 3.52.658 Power of City Council.
+
+The City Council, exercising the powers reserved to the City under the Constitution of the State of California and its powers under the provisions of the Charter of the City, may determine that Bonds shall be issued as provided in this Subdivision to represent and be secured by the assessments levied pursuant to Subdivision 2. Such Bonds may be serial or term Bonds, or both, and shall be issued and sold to assist in the financing of the Improvements. The City Council may not issue Bonds secured by assessments levied pursuant to Subsection 3.52.600.B to pay administrative costs. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
