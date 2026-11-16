@@ -1,0 +1,3 @@
+# 16.12.190 Surfboards or paddleboards.
+
+No person shall use or manipulate any surfboard, paddleboard, skimmer, sailboard, sit-on-top kayak, parasail board, kite surfboard or bellyboard in the surf along the beaches of the protected ocean swimming area in a reckless or negligent manner so as to endanger the life, limb, or property of any person. No person shall swim, or use or manipulate any surfboard, paddleboard, skimmer, sailboard, sit-on-top kayak, parasail device, kite surfboard or bellyboard within five hundred (500) yards of the ocean entrance to Alamitos Bay. (Ord. C-7926 § 2, 2004: Ord. C-5625 § 6 (part), 1980: prior code § 7231.7)
