@@ -1,0 +1,7 @@
+# 12.56.055 Expulsion from city facilities.
+
+A. In addition to the available penalties identified in Chapter 1.40, a city employee shall have the authority to expel an individual or group from any and all city amenities, equipment, or facilities, including city swimming pools, if said individual or group disrupts the reasonable peace and enjoyment of others’ use, if said individual or group is a threat to the safety of others, if the actions of said individual or group are an unreasonable disruption, or if said individual or group is not using the city amenities, equipment, or facilities in accordance with its design and/or its intended use as determined reasonable under the circumstances.
+
+B. In addition to law enforcement, the director and/or assistant director, city employed pool managers, assistant pool managers, and head lifeguards shall have the authority to expel an individual or group from any and all city swimming pools if said individual or group disrupts the reasonable peace and enjoyment of others using the swimming pool, or if said individual or group is a threat to the safety of others using the pool, or if the actions of said individual or group are an unreasonable disruption of pool operations.
+
+C. There is no limit on the number of times or duration an individual or group may be expelled under this section. (Ord. 4992 § 1, 2019; Ord. 4923 § 1, 2017; Ord. 4795 § 1, 2014; Ord. 3953 § 1, 2000)
