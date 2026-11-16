@@ -1,0 +1,3 @@
+# (b) The Director of Health, or the Director’s designee, is hereby authorized to purchase Services from Service Providers directly, without the approval of the Purchaser, and without adhering to the requirements of Section 21.1 or Chapter 14B of the Administrative Code, or any other applicable competitive procurement requirement.
+
+(c) By January 31 of each year, DPH shall submit to the Health Commission an annual report that includes the following information for each agreement that DPH executed during the prior fiscal year under the authority of subsection (b): the name of the Service Provider; the Services to be provided under the agreement; the amount of funds conveyed; the duration of the agreement; and any measurable outcomes of the agreement.
