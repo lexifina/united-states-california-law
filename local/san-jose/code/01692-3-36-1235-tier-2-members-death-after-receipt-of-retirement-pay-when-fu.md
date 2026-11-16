@@ -1,0 +1,15 @@
+# 3.36.1235 Tier 2 members - Death after receipt of retirement pay - When full allowance and minimum benefits are payable.
+
+**A.** Effective March 31, 2017, the benefits specified in this section shall be payable in accordance with this section where a tier 2 member who has been retired for service under the provisions of this chapter dies after receiving any service retirement allowance or pay, or where a tier 2 member has retired for a service-connected disability under the provisions of the chapter dies during his or her service-connected disability retirement after receiving any disability retirement allowance or pay.
+
+**B.** Definitions. For the purposes of this section, the following terms shall have the following meanings:
+
+1. "Surviving spouse" means the person who survives the deceased person and who was married to the deceased person both at the time of the deceased person's death and at the time the deceased person was retired for service or disability, and no other person. A person married to the deceased person at the time of the deceased person's death or at the time the deceased person was retired is not a "surviving spouse" unless he or she was married to the deceased person at both times.
+
+2. "Surviving domestic partner" means the person with whom the deceased person described in Subsection A. above, both at the time of the deceased person's death and at the time the deceased person was retired for service or disability, had established a domestic partnership and who survives the deceased person's death and no other person. A person in a domestic partnership with the deceased person at the time of the deceased person's death or at the time the deceased person was retired is not a "surviving domestic partner" unless he or she was a domestic partner of the deceased person at both times.
+
+**C.** Survivorship allowance payable to surviving spouse or surviving domestic partner. Except where the deceased person had elected an applicable optional settlement option, the monthly allowance payable to the surviving spouse or surviving domestic partner shall be paid until the surviving spouse or surviving domestic partner marries, establishes domestic partnership or dies, whichever is the earlier date, and no longer; if the deceased person described in Subsection A. above leaves a surviving spouse or surviving domestic partner, the surviving spouse or surviving domestic partner, whichever is applicable, shall be entitled to receive and shall be paid from the retirement fund a monthly survivorship allowance equal to fifty percent joint and survivor annuity as determined by the plan's actuaries.
+
+**D.** Anything in this chapter to the contrary notwithstanding, no person other than those specified above shall be entitled to or receive any benefits or allowances whatsoever because of or as a result of the death of a person described in Subsection A of this section, and no money other than those specified above shall be paid or payable to the survivors or estate of the deceased person.
+
+(Ord. 29879.)
