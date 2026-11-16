@@ -1,0 +1,5 @@
+# SEC. 905. COMPENSATION. VACANCIES.
+
+The members of boards and commissions shall serve without compensation for their services as such unless the Council shall otherwise provide, but may receive reimbursement for necessary traveling and other expenses incurred on official duty when such expenditures have received authorization by the Council.
+
+Any vacancies in any board or commission, from whatever cause arising, shall be filled by appointment by the Mayor with the approval of the Council. Upon a vacancy occurring leaving an unexpired portion of a term, any appointment to fill such vacancy shall be for the unexpired portion of such term. If a member of a board or commission absents himself from three consecutive regular meetings of such board or commission, unless by permission of such board or commission expressed in its official minutes, or is convicted of a felony, or ceases to be a qualified elector of the City, his office shall become vacant and shall be so declared by the Council.
