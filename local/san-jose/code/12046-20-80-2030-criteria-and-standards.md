@@ -1,0 +1,3 @@
+# 20.80.2030 Criteria and standards.
+
+A. Any stand-by or backup electrical power generation facility shall meet all of the following criteria and standards listed below. Any electrical power generation uses that may be permitted with a site development permit, special use permit, or conditional use permit shall meet the standards and criteria below, provided that the director, planning commission, or city council, as the case may be, may relax such standards or impose stricter standards as a reasonable exercise of their discretion, upon a finding that such modifications are reasonably necessary in order to implement the general intent of this part and the purposes of this title.
