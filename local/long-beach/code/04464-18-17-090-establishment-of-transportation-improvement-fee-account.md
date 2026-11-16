@@ -1,0 +1,3 @@
+# 18.17.090 Establishment of Transportation Improvement Fee account.
+
+The City establishes a segregated Transportation Improvement Fee subfund (hereinafter "subfund") to which all Transportation Improvement Fees collected by the Director shall be deposited. The funds of the subfund shall not be commingled with any other funds or revenues of the City except for purposes of investment; but, provided that all such funds shall be separately accounted for. The subfund shall be interest-bearing and all interest received shall be credited to such subfund and used solely for purposes of the subfund. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
