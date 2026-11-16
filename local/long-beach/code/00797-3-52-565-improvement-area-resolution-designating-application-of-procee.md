@@ -1,0 +1,3 @@
+# 3.52.565 Improvement area—Resolution designating—Application of proceedings.
+
+For purpose of financing of, or contributing to the financing of, specified facilities, the City Council may by resolution designate a portion or portions of the district as one (1) or more improvement areas. An area shall be known as "Improvement Area No. _________" of "Community Facilities District _________ of the City of Long Beach." After the designation of an improvement area, all proceedings for purposes of a bond election and for the purpose of levying special taxes for payment of the bonds shall apply only to the improvement area for those specified facilities. (Ord. C-6611 § 1, 1989)
