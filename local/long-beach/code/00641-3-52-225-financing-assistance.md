@@ -1,0 +1,3 @@
+# 3.52.225 Financing assistance.
+
+The City may obtain, or aid in obtaining, from any department or agency of the United States or of the State of California or any private company, any insurance or guarantee as to, or of, or for the payment or repayment of, interest or principal, or both, or any part thereof, on any loan, lease or sale obligation or any instrument evidencing or securing the same, made or entered into pursuant to the provisions of this Division; and may accept payment in such manner and form as provided therein in the event of default by a participant, and may assign any such insurance or guarantee as security for bonds. (Ord. C-5971 § 1 (part), 1983)
