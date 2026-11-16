@@ -1,0 +1,3 @@
+# 8.60.360 Penalty for defacing or removing refuse carts and recycling bins.
+
+No person shall deface or remove without authorization any "cart" or "recycling bin" as defined herein, and any person convicted of so doing shall be guilty of a misdemeanor which shall be punishable by a fine of not more than five hundred dollars ($500.00), or by imprisonment in the City or County jail for a period not exceeding six (6) months, or by both such fine and imprisonment. Each such person shall be guilty of a separate offense for each and every day during any portion of which any violation of any provision of this Code is committed, continued, or permitted by such person and shall be punishable accordingly. (Ord. C-7057 § 22, 1992)
