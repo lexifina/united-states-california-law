@@ -1,0 +1,5 @@
+# 3.52.321 Sale or lease of facility by City.
+
+The City may acquire, construct, enlarge, remodel, renovate, alter, improve, furnish, equip, own or lease as lessee a facility for the purpose of simultaneously selling or leasing such facility to a participating institution located or to be located in the City, or to any corporation which is a nonprofit corporation in California or a sister State of the United States of America which is the sole member of a participating institution located or to be located in the City, and may designate such participating institution as its agent to undertake to construct, enlarge, remodel, renovate, alter, improve, furnish, and equip such facility.
+
+The City may sell or lease, upon such terms and conditions as the City shall deem proper, to any such participating institution or member corporation any facility owned by the City under this Division, including a health facility conveyed to the City in connection with a financing under this Division but not being financed or refinanced hereunder. (Ord. C-7636 § 1, 1999: Ord. C-5971 § 1 (part), 1983)
