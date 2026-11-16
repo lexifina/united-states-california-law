@@ -1,0 +1,13 @@
+# 3.48.050 Participation in the plan.
+
+A. Each employee may elect to become a participant of the Plan and defer payment of part of his or her includible compensation by executing a participation agreement and filing it with City or Plan administrator before the beginning of the month in which the deferral is to be effective. For deferral elections made in taxable years beginning after December 29, 2022, such elections shall become effective as soon as administratively practicable after the election.
+
+B. The deferred amount must equal at least twenty-five dollars ($25.00) per payroll period, exclusive of any service charge or such other minimum as the City Manager may determine.
+
+C. A participation agreement shall be effective for the first payroll period of the next month following its execution and filing with City or Plan administrator, unless a later payroll period is designated by the employee. For participation elections made in taxable years beginning after December 29, 2022, such elections shall become effective as soon as administratively practicable after the election. The participation agreement shall continue from payroll period to payroll period and remain in full force and effect unless terminated as provided in Section 3.48.050 D.
+
+D. A participant may terminate his or her participation in the Plan, and thereby terminate further deferral of includible compensation, by filing with the City or Plan administrator an executed notice of termination of contributions prior to effective date of termination. Once terminated, a former participant cannot rejoin the Plan during the month in which termination occurred; however, the former participant may elect to become a participant in a subsequent month. No amounts shall be payable to an employee upon terminating his or her participation in the Plan unless otherwise due, pursuant to Section 3.48.130.
+
+E. Each period served by a person in the uniformed services shall, upon reemployment under the Uniformed Service Employment and Reemployment Act of 1994, as it may be amended from time to time (USERRA), be deemed to constitute service with the employer maintaining the Plan for the purpose of determining the accrual of benefits under the Plan, all to the extent required by and as provided under USERRA. Notwithstanding any provision in the Plan to the contrary, contributions, benefits and service credit with respect to qualified military service will be provided in accordance with Internal Revenue Code Section 414(u) for additional elective deferrals a participant can make upon return from qualified military service.
+
+(Prior code § 2915.4; Ords. 19953, 21404, 26540, 29137, 30535, 31112.)
