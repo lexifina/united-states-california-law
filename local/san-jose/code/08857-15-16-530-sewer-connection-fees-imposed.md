@@ -1,0 +1,5 @@
+# 15.16.530 Sewer connection - Fees imposed.
+
+For the purposes hereinabove specified in this part and Part 4, the sanitary sewer connection fees hereinafter specified in this part are prescribed and imposed. Any person who makes an application for permission to connect, either directly or indirectly, any land within the City of San José to the sanitary sewer system of the city shall be required to pay the director of finance the sanitary sewer connection fees which apply to such land. The sanitary sewer connection fees shall be paid to and collected by the city for the construction and reconstruction of the sanitary sewer system of the city and for the acquisition of land for such system. The amount of said fees shall be as hereinafter provided and shall be payable and collected as hereinafter provided. No permit authorizing the connection, either directly or indirectly, of any land within the city to the sanitary sewer system of the city shall be granted unless such fees have been paid by the applicant for such permit to the director of finance.
+
+(Prior code § 7359; Ord. 18224.)
