@@ -1,0 +1,16 @@
+# 16.52.630 The First Methodist Episcopal Church/Christian Outreach Appeal Building.
+
+Pursuant to the provisions of Chapter 2.63 and with the recommendation of the Planning Commission, the City Council designates the following building as an historical landmark in the City: The First Methodist Church/Christian Outreach Appeal Building.
+
+A. Location, description and reasons for designation. Located at 503-15 East Third Street in the City of Long Beach, the First Methodist Episcopal Church/Christian Outreach Appeal Building is one of a group of monumental historic churches constructed downtown to serve the expanding religious needs of the growing City. This was the first Methodist Episcopal Church in Long Beach, built in 1924.
+
+The architectural design of this church is primarily Colonial Revival. The two main facades of the building, which is sited on a prominent corner downtown, are defined by a classical temple front in white, in relief on the brick facade. Between the engaged Doric pilasters are large arched windows, divided into two (2) stories and subdivided into rectangles, arches and circles. The glass is original, and is tinted in subtle pastels. The corner doorway is a Classical Renaissance design with a triangular pediment. Other Colonial Revival elements are the corner quoining, the projecting cornice, the brackets supporting the cornice, the fanlight inside the main pediment. The use of red brick with white decorative accents is also typical of that style.
+
+The architects, Parker O. Wright and Francis H. Gentry, were important and influential architects with their office in Long Beach. They specialized in schools and public buildings, designing
+more than twenty-five (25) schools in Southern California. In Long Beach, they were architects for the Horace Mann School, the John C. Fremont, Temple Avenue and the Seaside Schools. They drew the plans for the Burnett Library, for the Fire Stations Nos. 7 and 8, and the Fire Alarm Bureau. They designed the Scottish Rite Masonic Temple and the York Rite Masonic Temple, both designated City landmarks. Mr. Gentry, a structural engineer, was himself a member of the Masonic Club, as well as other civic organizations.
+
+The building's prominent siting on a corner location downtown, its large scale and elegant design, give it visual prominence downtown. It has been an established and familiar visual feature of the downtown community for sixty-five (65) years.
+
+B. General guidelines and standards for any changes. The "Standards for Rehabilitation and Guidelines for Rehabilitating Historic Buildings" prepared by the Secretary of the Interior (Revised, 1983), as amended, are incorporated by reference, and the following additional guidelines and standards as recommended by the Cultural Heritage Commission are adopted:
+
+Only the building's exterior shall be regulated by the provisions of this ordinance. Any alterations, modifications or repair of the building's exterior shall be consistent with its historic character. No exterior changes, including repainting, shall be permitted unless a Certificate of Appropriateness has been applied for and approved by the Cultural Heritage Commission. (Ord. C-6762 § 1, 1990)
