@@ -1,0 +1,4 @@
+# 20.18.160 Urban lot split withdrawal.
+
+Any applicant with the owner's consent or record owner of the subject property may withdraw an urban lot split parcel map at any time
+prior to the recordation of the urban lot split. Notice of withdrawal shall be provided to the Zoning Administrator in writing. Upon receipt of such notice, the urban lot split shall be considered officially withdrawn, with no further action required on the part of the City. Any building permit application that proposes more than two (2) principal structures on the original parcel shall be null and void with no further action on the part of the City, or such permit(s) may be revised by the applicant to comply with the Zoning Regulations and requirements in Cal. Gov't Code Sections 66444—66450. (ORD-23-0051 § 1(Exh. A), 2023)
