@@ -1,0 +1,5 @@
+# 20.12.050 Review by other City departments and agencies.
+
+The Planning Bureau shall transmit copies of the tentative map and other required information to each of the following: Department of Public Works, Building Bureau, Fire Department, Energy Resources Department, Water Department, utility companies, and to such other agencies that it determines may be affected or may have an interest in the proposed subdivision.
+
+These departments or agencies shall submit their written reports and recommendations within the time specified by the Planning Bureau; such time limit shall not be more than fifteen (15) working days from the date of the transmittal letter. Failure of any department or agency to respond within the prescribed time limits shall be deemed to mean that it has no recommendations and no objections to the proposed subdivision. If requested, the Planning Bureau may grant an extension of time to respond, especially if the proposed subdivision is exceptionally complicated. (ORD-23-0051 § 1(Exh. A), 2023)
