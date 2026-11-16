@@ -1,0 +1,6 @@
+# 10.04.020 City Traffic Engineer—Duties.
+
+It shall be the general duty of the City Traffic Engineer to plan and coordinate all Traffic Engineering functions of the City; to arrange for the installation, operation and maintenance of traffic control devices, such as traffic signs, traffic signals, markings and street name signs; to review design of traffic facilities and to participate in studies involving the economics of street design and operation; to conduct engineering analyses of traffic accidents and to devise remedial measure; to conduct engineering and traffic investigations of traffic conditions; to engage in traffic research, including collection and compilation of traffic data; to cooperate with the Police Department in the establishment of traffic regulatory measures; to cooperate with the City Planning Director in planning master plan of freeways and highways; to cooperate in the promotion of traffic safety educational
+
+*State law reference—Provisions authorizing local authorities to regulate traffic through traffic-control devices, Veh. C. § 21100.
+programs; and to carry out the additional powers and duties imposed by ordinances of the City. (ORD-09-0021, § 3, 2009; Prior code § 3410.3)
