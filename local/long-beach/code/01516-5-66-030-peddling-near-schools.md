@@ -1,0 +1,3 @@
+# 5.66.030 Peddling near schools.
+
+No person shall peddle from Monday morning at eight (8:00) a.m. until Friday evening at five (5:00) p.m. between the hours of seven (7:00) a.m. and five (5:00) p.m. of said days within one (1) block of any school grounds in the City, except that the provisions of this Section shall not apply to merchants having stores within the prohibited districts or to vegetable or fruit vehicles peddling vegetables or fruits to residences, or to delivery vehicles soliciting or delivering goods to residences within the districts. (ORD-24-0002 § 7, 2024; Ord. C-7423 § 25, 1996: Ord. C-6260 § 1 (part), 1986)
