@@ -1,0 +1,8 @@
+# 5.88.060 Smoking lounge permit—Issuance.
+
+A. The Director of Financial Management shall make or cause to be made an investigation of
+the place of business and the manner in which the smoking lounge is to be conducted, and if it is found that all provisions of this Code and all applicable laws have been and will be complied with, the Director of Financial Management shall issue the smoking lounge permit; otherwise, the application for a smoking lounge permit shall be denied.
+
+B. Such smoking lounge permits shall be good for one (1) year and shall be automatically renewed every year, provided that the Director of Financial Management determines that the permit holder has complied with the provisions of this Chapter and applicable laws during the preceding permit term.
+
+C. Permittees must notify the Director of Financial Management in writing if structural modifications are planned to be made to a smoking lounge for which a permit has been issued under this Chapter. Prior to making any structural modifications to a smoking lounge, in whole or in part, the permittee shall submit plans and specifications to the Director of Financial Management for approval. The Director of Financial Management shall refer the plans and specifications to all concerned City departments for review and inspection, as appropriate. Such departments shall file a report providing recommendations regarding the approval or denial of the structural modifications with the Director of Financial Management within thirty (30) calendar days after the plans and specifications are submitted, except where circumstances beyond the control of the City justifiably delay such response. (ORD-11-0008, § 2, 2011; ORD-09-0038, § 3, 2009)
