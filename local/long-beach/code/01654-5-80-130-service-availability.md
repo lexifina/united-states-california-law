@@ -1,0 +1,4 @@
+# 5.80.130 Service availability.
+
+Taxicab service shall be available twenty-four (24) hours a day by telephone through a radio dispatch service, or by engagement of the taxicab when standing at a stand or when properly hailed from the street or curb. All taxicabs shall be equipped with two-way radios for communication with the dispatch office. Telephone calls for service shall be answered in a reasonable time. No driver
+shall work any shift which exceeds twelve hours, and all shifts are to begin and end at the garage. When a taxicab of such carrier is standing in a stand, no carrier or driver of a taxicab shall refuse or neglect to transport any orderly person or persons upon request anywhere in the City, and such service shall be rendered immediately upon request unless the driver is in physical danger. (Ord. C-6260 § 1 (part), 1986)
