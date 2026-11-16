@@ -1,0 +1,3 @@
+# 5.24.210 Mock boxing and mock wrestling permit—Suspension or revocation.
+
+At any time after the issuance of a permit, if it appears to the City Council that the permittee has violated any of the terms of the application and permit, or any of the provisions of this Chapter as amended, or has in any manner conducted the mock boxing or mock wrestling exhibitions or contests in an illegal or disorderly manner or has permitted any ordinance of the City or any law of the State to be violated, the permit for the conduct of mock boxing or mock wrestling exhibitions may be suspended or revoked by the City Council. (Ord. C-6622 § 1 (part), 1989)
