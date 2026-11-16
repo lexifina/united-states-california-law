@@ -1,0 +1,3 @@
+# 8.20.150 Service supplier.
+
+"Service supplier" means any person supplying local telephone service to any telephone subscriber, pursuant to authority granted by the California public utilities commission or the federal communications commission, at a location within the City of San José. "Service suppliers" may include, without limitation, local exchange carriers, inter-exchange carriers, competitive access providers, cable television providers offering telecommunications services, providers of wireless telephone service, and any other entity offering direct connections between their premises and the premises of telephone subscribers. (Ord. 27229.)
