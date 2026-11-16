@@ -1,0 +1,7 @@
+# 18.25.130 Move-back option.
+
+A displaced tenant household shall have the option of moving back into the rental unit or room from which it was required to move provided that such rental room or unit was a legally permitted rental room or unit at the time of displacement. If this is not possible, the displaced tenant household shall have the option of moving into an equivalent unit or room in the same building, as soon as it is ready for occupancy. If a tenant household wishes to avail itself of this option, it must inform the owner in writing of its current address at all times during the period of displacement.
+
+The property owner shall notify a displaced tenant household at least thirty (30) days in advance by first class mail of the availability of the unit or room including monthly rent and date of availability. The notice shall inform the tenant household that it has ten (10) days to notify property owner of their intent to move back into the property. Within ten (10) days of receipt of notice of availability of the unit or room, a tenant household wishing to move back shall so notify the owner in writing.
+
+If a tenant household wishing to move back into the unit or room is required to pay a security deposit, the household must be permitted sufficient time to do so. In no event may that time exceed sixty (60) days. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
