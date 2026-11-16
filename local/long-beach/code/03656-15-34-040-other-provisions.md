@@ -1,0 +1,8 @@
+# 15.34.040 Other provisions.
+
+A. Temporary Wireless Telecommunication Facilities. Installation, maintenance, or operation of any temporary wireless telecommunications site is prohibited except as allowed under a special events permit necessary during a special event authorized by Chapter 5.60, or during a government-declared emergency.
+
+B. Illegal facilities. Illegal wireless telecommunications facilities or co-location facilities have no vested rights and shall either be brought into legal
+conforming status in accordance with this Chapter and Title 21 of the Long Beach Municipal Code, or shall be removed.
+
+C. Transfer or Change of Ownership/Operator. Upon assignment or transfer of an already approved wireless telecommunications facility or any rights under that permit, the owner and/or current operator of the facility shall within thirty (30) business days of such assignment or transfer provide written notification to the Director of Public Works of the date of the transfer and the identity of the transferee. The Director may require submission of any supporting materials or documentation necessary to determine that the proposed use is in compliance with the existing permit and all of its conditions including, but not limited to, statements, photographs, plans, drawings, models, and analysis by a state-licensed radio frequency engineer demonstrating compliance with all applicable regulations and standards of the FCC and the California Public Utilities Commission. If the Director determines that the proposed operation is not consistent with the existing permit, the Director shall notify the applicant who may revise the application or apply for modification of the permit pursuant to the requirements of this Chapter. (ORD-18-0012 § 2, 2018)
