@@ -1,0 +1,3 @@
+# 8.32.080 Accumulation unlawful—Abatement.
+
+It is unlawful and declared to be a public nuisance for any owner and/or occupant to permit the accumulation of solid waste to become or remain offensive, unsightly, or unsafe to public health or hazardous from fire, or to deposit, keep, or accumulate, or permit or cause any solid waste to be deposited, kept, or accumulated upon any lot or parcel of land, or any public or private place, street, lane, alley, or driveway, except as provided in this chapter. The city manager or designee may take action to abate the nuisance pursuant to the procedures set forth in Chapter 8.80 of this code. (Ord. 5076 § 8, 2022; Ord. 3605 § 1, 1994)
