@@ -1,0 +1,5 @@
+# 5.20.100 Permit—Revocation—Alternative procedure.
+
+A. Whenever it appears to the Chief of Police that the permittee is conducting bingo games in violation of any of the provisions of this Chapter, or that the permit was obtained by fraudulent representation and no summary suspension is ordered under Section 5.20.090, the permit may be revoked; provided, however, the permittee may appear before the Chief of Police at the time fixed by the Chief of Police for the purpose of presenting evidence why the permit should not be revoked. No permit shall be revoked under this Section unless written notice has first been given at least five (5) days before the hearing thereof by depositing in the United States mail, a notice directed to the permittee at the address given in the application. The notice shall set forth a summary of the grounds for revocation.
+
+B. Any organization whose permit is revoked under this Section shall not conduct any bingo game in the City until such time as the City Council, on appeal, determines to overrule the decision of the Chief of Police. (Ord. C-7423 § 16, 1996: Ord. C-6260 § 1 (part), 1986)
