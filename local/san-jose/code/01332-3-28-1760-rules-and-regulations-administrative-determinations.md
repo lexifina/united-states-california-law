@@ -1,0 +1,5 @@
+# 3.28.1760 Rules and regulations - Administrative determinations.
+
+The retirement board is hereby authorized and empowered to adopt, administer and enforce all such rules and regulations, not inconsistent with the provisions of this part, as it may deem reasonably necessary for the proper administration, management, implementation, carrying out, enforcement or control of the provisions of this part or of the program provided for by the provisions of this part. In addition, retirement board is hereby authorized and empowered to make inquiries and investigations, hold hearings, and make administrative or factual findings and determinations where it finds such to be reasonably necessary for the proper administration, management, implementation, carrying out, enforcement or control of the provisions of this part or of the program provided for by the provisions of this part. Any and all such findings and determinations of said retirement board shall be deemed final and conclusive.
+
+(Prior code § 2904.1660.)
