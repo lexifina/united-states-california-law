@@ -1,0 +1,5 @@
+# 14.20.050 Identification required.
+
+A. Every person or other entity which places or maintains a newsrack on the streets of the City shall have his or its name, address and telephone number affixed thereto in a place where such information may be easily seen.
+
+B. Every person or other entity which places or maintains one (1) or more newsracks on the streets of the City shall notify the City of Long Beach Department of Public Works prior to the initial placement, or within thirty (30) days of the effective date of this ordinance as amended, providing the name of the responsible party, the name of the publication(s) to be placed, and an email address for contacting the responsible party. This email address shall only be used for notifications of required newsrack maintenance instances and changes to the Long Beach City Municipal Code regarding newsracks. Whenever names of publications are changed or added to, the City shall be notified. The City shall be notified of any change to an email point of contact within five (5) business days of such change. (ORD-11-0014, § 1, 2011; Ord. C-7929 § 1, 2004)
