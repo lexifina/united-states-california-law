@@ -1,0 +1,3 @@
+# 3.04.020 Preliminary information gathering.
+
+Not less than one hundred twenty (120) days prior to the beginning of each fiscal year the City Manager shall file a report with the City Council which prescribes the schedule and procedure by which all City departments shall submit budget requests. The City Manager shall also include in such report an analysis of the City's fiscal condition, budget issues for the forthcoming fiscal year, and recommendations, if any, for the establishment of budget policies and guidelines by the Council. Prior to establishing such general policies and guidelines the City Council shall hold one (1) or more public hearings to obtain public comments on the City's program needs and priorities. (Ord. C-5669 § 1 (part), 1981: prior code § 2670.1)
