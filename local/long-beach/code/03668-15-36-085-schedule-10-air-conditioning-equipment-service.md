@@ -1,0 +1,10 @@
+# 15.36.085 Schedule 10—Air conditioning equipment service.
+
+A. Applicability. Schedule 10 is applicable to natural gas service for customers operating gas air conditioning equipment using high efficiency gas cooling absorption chillers, except that no customer shall be eligible for Schedule 10 service without first making application to the gas department administration building, establishing that the gas air conditioning equipment qualifies as high efficiency gas air conditioning equipment
+according to the requirements of the gas department as set forth in the special conditions and providing for a separate gas meter for Schedule 10 gas consumption.
+
+B. Use priority. Customers served under Schedule 10 shall have priority in the use of gas over customers served under other rate schedules as established by resolution of the City Council. When there is curtailment or insufficient gas to supply the demands of all customers, such customers shall be subject to discontinuance of service without notice in case of curtailment or threatened or actual shortage of gas in favor of customers under other schedules as set forth by resolution adopted by the City Council. The City shall not be liable for damages which may be occasioned by the curtailment, discontinuance or shut off of such gas supply and service.
+
+C. Rates. Current rate schedules applicable to customers served under Schedule 10 shall be established by resolution of the City Council and available at the office of the City Clerk, 333 West Ocean Boulevard; Commercial Services, 333 West Ocean Boulevard; and Gas Department Administration Building, 2400 East Spring Street.
+
+D. Special conditions. Special conditions applicable to customers served under Schedule 10 shall be established by resolution of the City Council. A current list of special conditions applicable to customers served under Schedule 10 shall be available at the office of the City Clerk, 333 West Ocean Boulevard; Commercial Services, 333 West Ocean Boulevard; and Gas Department Administration Building, 2400 East Spring Street. (Ord. C-7336 § 2, 1995)
