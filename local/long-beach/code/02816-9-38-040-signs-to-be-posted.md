@@ -1,0 +1,3 @@
+# 9.38.040 Signs to be posted.
+
+The City Manager shall cause appropriate signs to be posted in a conspicuous place at or near each entrance to any office, building, facility or service yard of the Department of Public Works where public access has been prohibited or restricted by the City Manager in accordance with Section 9.38.030 of this Code. Such signs shall give notice of the limitations regarding the entry, access, occupancy or use of such premises and shall give notice of the location where a copy of the applicable regulations are available for review by members of the public. (Ord. C 5765 § 1 (part), 1981: prior code § 7496.3)
