@@ -1,0 +1,5 @@
+# 5.40.030 Frequency and term of permit.
+
+A. Permits shall be issued according to street address. Except as authorized in Section 5.40.080, permit applicants shall provide proof of residence at the address for which the permit is sought. For single-family dwellings, no more than two (2) permits shall be issued to any one (1) street address in any one (1) calendar year for any type of garage sale. For multifamily dwellings, no more than one (1) permit shall be issued per street address per quarter, not to exceed four (4) within any one (1) calendar year.
+
+B. Each permit shall be for no more than three (3) consecutive days. In the event of inclement weather on any two (2) of those three (3) days, the applicant may apply within one (1) week of the first date originally scheduled for the sale for a no cost replacement permit. The replacement permit will not be counted toward the annual limit for that street address. (Ord. C-7634 § 3, 1999: Ord. C-7461 § 9, 1997: Ord. C-6260 § 1 (part), 1986)
