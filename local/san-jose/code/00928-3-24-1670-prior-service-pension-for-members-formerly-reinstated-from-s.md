@@ -1,0 +1,5 @@
+# 3.24.1670 Prior service pension - For members formerly reinstated from service retirement.
+
+If a member who is governed by the provisions of this Part 16 should retire for service pursuant to the provisions of this retirement system after the effective date of this part, and if subsequent to being so retired for service he is reinstated to service, and if after such reinstatement to service he retires for service hereunder, his prior service pension, upon his latest retirement for service, shall be as follows:
+
+A. If such member's latest service retirement occurs before such member renders at least one year of city service for which he is entitled to credit under this system following his preceding reinstatement from his preceding service retirement, then in that event his prior service pension shall be in the same amount as his prior service pension prior to his reinstatement, adjusted in accordance with any change in the provisions governing the calculation of such prior service pension made after said reinstatement and applicable to such pensions being paid at the date of the change.
