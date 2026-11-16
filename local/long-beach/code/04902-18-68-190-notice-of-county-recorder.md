@@ -1,0 +1,5 @@
+# 18.68.190 Notice of county recorder.
+
+Upon expiration of the sixty (60) day period after notification to owners and interested parties of the hazardous grade in which their building is being placed, all in accordance with Section 18.68.050, and if such hazardous grading has not been changed or required data substantiating a change has not been submitted as set forth in Section 18.68.080, the Building Official shall prepare and cause to be recorded with the county recorder a certificate stating that the building has been graded and assigned the particular hazardous grade determined under Section 18.68.030. When and if all required repairs are made to the building and it is removed from the hazardous grading, or certain corrective action is taken to change it to a different grade, the Building Official shall cause to be recorded with the county recorder records indicating the removal from said hazardous grading or reflecting the change to the different grade. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
+
+Long Beach 03/23,
