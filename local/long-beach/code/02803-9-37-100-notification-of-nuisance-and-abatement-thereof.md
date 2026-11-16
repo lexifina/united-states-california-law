@@ -1,0 +1,22 @@
+# 9.37.100 Notification of nuisance and abatement thereof.
+
+A. Whenever the City Manager or his authorized designee declares or finds that any nuisance activity or condition is being maintained or carried on at any premises in the City contrary to the provisions of this Chapter, the City Manager or his authorized designee shall give written "Notice of Abatement" to any and all responsible persons or parties setting forth a brief description of the activity or condition constituting the nuisance and the sections of this Chapter that are being violated.
+
+B. The notice shall set forth a reasonable time limit not to exceed thirty (30) days for correcting or abating the nuisance and may also set forth:
+
+1. Suggested methods of correction or abatement and the fact that the City will take steps to abate the nuisance if the person fails to do so; and
+
+2. That administrative penalties and/or administrative costs will be assessed against the responsible person in the event the nuisance activity or condition is not corrected or abated within the time frame established by the notice for correcting or abating the nuisance.
+
+C. Except in the case of an emergency situation wherein the nuisance condition or activity poses an immediate threat to the health, safety, or
+general welfare of the public, the time permitted for correction or abatement shall be at least fifteen (15) calendar days.
+
+D. The City Manager or his authorized designee may grant an extension of time to abate a nuisance if, in his/her opinion, good cause for an extension exists.
+
+E. The person or party who has been served with notice pursuant to this Section may, within seven (7) calendar days, make a written application to the City Manager or his authorized designee for a hearing on the question of whether a nuisance activity or condition in fact exists; whether the person to whom the notice was directed is responsible for the creation or maintenance of such nuisance; and whether the City Manager or his authorized designee has provided sufficient time to correct or abate the nuisance condition or activity.
+
+F. Upon receipt of a timely written application for hearing, the City Manager or his authorized designee shall establish the date and time of the hearing and shall so notify the applicant in writing. Failure to make timely application for a hearing as provided for in this Section shall be deemed a conclusive admission that: (1) the nuisance activity or condition described in the notification of nuisance does or did exist, (2) that the person(s) to whom the notice was directed is in fact the person(s) responsible for creating or maintaining the nuisance condition or activity, and (3) that the time specified in the notice for the correction or abatement of the nuisance is, in fact, reasonable under the circumstances.
+
+G. The hearing provided for in this Section shall be conducted by a Hearing Officer appointed by the City Manager or his authorized designee. At the time stated in the notice of hearing, the Hearing Officer shall hear and consider all relevant evidence, including, but not limited to, testimony from the applicant, owners, City personnel, neighbors, witnesses or other interested parties, and may consider staff reports or other written materials relative to the matter. The hearing may be continued from time to time as appropriate and the strict rules of evidence shall not apply. Proof of the existence of a nuisance condition or activity must be by a preponderance of the evidence and the burden of proof on this issue is upon the City.
+
+H. At the conclusion of the hearing, the Hearing Officer may confirm, amend or modify the "Notice of Abatement" or order, or extend the time for compliance. The decision of the Hearing Officer shall be final and conclusive. Written notice of the Hearing Officer's decision and findings shall be given and said notice shall state clearly and concisely the basis for the Hearing Officer's findings with respect to the existence of the nuisance activity or condition. The notice shall further state that unless the person or party shall cause the abatement of the nuisance activity or condition, pursuant to the orders contained in the notice, the nuisance shall be abated, if appropriate, by the City at the expense of the owner, and that administrative penalties and/or costs will be assessed against the person for noncompliance with the order. (Ord. C-7479 § 1, 1997)
