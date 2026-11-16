@@ -1,0 +1,3 @@
+# 3.52.624 Insufficiency of assessment—Payment of deficit from General Fund or supplemental assessment.
+
+If the first assessment or the sale of Bonds to represent assessments levied pursuant to this Subdivision fails to raise sufficient money to pay all costs, damages and expenses of the Improvements, including any judgments rendered in the action and proceedings mentioned in this Subdivision and the costs and expenses thereof, the City Council may pay the deficit out of the General Fund, or may order a supplemental assessment to pay the deficit. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
