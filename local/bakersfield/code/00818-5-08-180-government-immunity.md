@@ -1,0 +1,3 @@
+# 5.08.180 Government immunity.
+
+An alarm permit is not intended to, nor will it, create a contract, duty or obligation, either expressed or implied, of police response. Any and all liability and consequential damage resulting from the failure to respond to a notification is hereby disclaimed and governmental immunity as provided by law is retained. By applying for an alarm permit, the alarm user acknowledges that police response may be influenced by factors such as: the availability of police units, priority of calls, weather conditions, traffic conditions, emergency conditions, staffing levels and prior response history. (Ord. 4649 § 1, 2011)
