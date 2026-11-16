@@ -1,0 +1,7 @@
+# 3.36.830 Termination of service retirement benefits for treason or conviction of felony.
+
+Any and all service retirement allowances otherwise payable to a person may be cancelled and terminated by the retirement board, in its sole discretion, if the recipient thereof should commit treason or be convicted of a felony. Such cancellation and termination shall not affect survivors' benefits and death benefits set forth in Part 8 of this chapter if such benefits would otherwise be payable. At any time after cancellation and termination of retirement allowances pursuant to this section, the board may in its sole discretion pay to the spouse and/or minor children under the age of eighteen of the convicted person all or any portion of the retire-
+
+ment allowance which would have been payable to the convicted person, for such periods and subject to such conditions as the board in its sole discretion imposes and subject to the further right and power of the board to cancel such payments to the spouse and/or minor children at any time, in its sole discretion, with or without notice. Such payment to the spouse or minor children shall not be made until and unless application therefor shall have been made and the board shall have determined that the allowance or a portion thereof is required to provide the spouse or minor children with necessaries of life.
+
+(Prior code § 2903.182; Ord. 23807.)
