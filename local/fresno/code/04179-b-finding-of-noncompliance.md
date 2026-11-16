@@ -1,0 +1,3 @@
+# B. Finding of Noncompliance.
+
+If the Director finds the applicant has not complied with the provisions of the Development Agreement, the Director may issue a finding of noncompliance which may be recorded by the City with the County Recorder after it becomes final. The Director shall specify in writing to the applicant the respects in which applicant has failed to comply, and shall set forth terms of compliance and specify a reasonable time for the applicant to meet the terms of compliance. If the applicant does not comply with any terms of compliance within the prescribed time limits, the Development Agreement shall be subject to termination or modification pursuant to Section 15-6009, Amendment or Cancellation.
