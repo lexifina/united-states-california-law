@@ -1,0 +1,3 @@
+# 12.52.060 Hearing—Setting time and date.
+
+Upon the filing with the City Council of the demand for hearing, the City Council shall fix a time and place therefor. Such time shall be fixed for a day not later than thirty (30) days after the time of filing the demand for the hearing. A five (5) day notice in writing, of the time and place of the hearing shall be served upon the permittee or his or her designated agent. The hearing shall be a condition precedent to any action at law or in equity, by or in behalf of permittee, based upon the action of the City Council in suspending and/or revoking the permit. (ORD-16-0027 § 1(Exh. A), 2016; Ord. C-5575 § 3 (part), 1980: prior code § 3300.68)
