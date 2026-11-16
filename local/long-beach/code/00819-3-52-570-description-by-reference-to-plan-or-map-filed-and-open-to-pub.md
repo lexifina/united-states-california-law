@@ -1,0 +1,3 @@
+# 3.52.570 Description by reference to plan or map filed and open to public inspection.
+
+Any resolution, notice, report, diagram or assessment which is required to contain a description of the improvements, the boundaries of the assessment district or the parcels therein, or the lines and dimensions of any parcel of lands may, for a full and detailed description thereof, refer to any plan or map which is on file with the City Engineer, City Clerk, the County Auditor or the assessor of the County and which is open to public inspection. The plan or map so referred to shall govern for all details of the description. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
