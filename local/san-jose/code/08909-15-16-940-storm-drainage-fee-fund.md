@@ -1,0 +1,3 @@
+# 15.16.940 Storm drainage fee fund.
+
+All storm drainage fees collected pursuant to the provisions of this part shall be placed into a special fund which is hereby created and established for such purpose and which shall be known as the "storm drainage fee fund." Such revenue so placed and deposited in such fund may be used for the construction, reconstruction and maintenance of the storm drainage system of the city and for the acquisition of land for such system and for no other purpose or purposes; provided, however, that the amount of funds used for maintenance purposes in a fiscal year shall not exceed five percent of the storm drainage fees collected during that fiscal year. (Prior code § 7383; Ord. 21016.)
