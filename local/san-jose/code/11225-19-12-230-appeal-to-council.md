@@ -1,0 +1,4 @@
+# 19.12.230 Appeal to council.
+
+If the subdivider or any interested person is dissatisfied with any action of the director with respect to the tentative map, he may, within ten days after such action, appeal to the city council in accordance with the provisions of the Subdivision Map Act. Any interested person adversely affected by a decision of the director with respect to a tentative map may file a complaint with the city council concerning any decision of the director within ten days after the action of the director which is the subject of the complaint. A public hearing shall be conducted on appeals or complaints provided for in this section. Notice thereof shall be given in the time and manner provided in Sections 66451.3 and 66451.4 of the Subdivision Map Act.
+(Prior code § 9215; Ord. 22126.)
