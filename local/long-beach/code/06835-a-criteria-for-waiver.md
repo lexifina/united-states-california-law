@@ -1,0 +1,3 @@
+# A. Criteria for Waiver.
+
+If the applicant can demonstrate that the increased density cannot physically be accommodated on the site, then the following development standards shall be waived during site plan review to accommodate the increased density. The waiver in the standards shall follow the priority order established and the applicant shall demonstrate that the increased density cannot be accommodated with each sequential waiver before the waiver of the next standard is allowed. Only one (1) standard shall be waived unless it is shown that each individual standard waiver will not physically accommodate the proposed density. A complete site plan and floor plan shall be provided to demonstrate the physical noncompliance.
