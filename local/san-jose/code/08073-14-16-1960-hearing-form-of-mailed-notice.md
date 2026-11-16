@@ -1,0 +1,5 @@
+# 14.16.1960 Hearing - Form of mailed notice.
+
+The form of mailed notice shall be substantially as hereinabove set forth, but shall also contain a description of the lot or parcel of property covered by the notice sufficient to identify it, and the amount of the proposed assessment against said lot or parcel of property as set forth in the report and, if applicable, shall contain a statement that the city council intends to reserve the right to elect to award contract or contracts for maintaining and operating the public improvements of a local nature, the costs of operation and maintenance of which are to be assessed either partly or wholly upon the district by either negotiation or bidding or combination thereof rather than by bid contract or contracts only, in each of the years during which the district continues in existence, such election to proceed by bid or negotiated contract or contracts or combination thereof to be determined and exercised each year at the time the budget and assessment are adopted for the year in question and not at the time the right to elect is reserved.
+
+(Prior code § 2600.196.7; Ords. 19651, 20145.)
