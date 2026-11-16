@@ -1,0 +1,4 @@
+# 5.92.920 Security personnel.
+
+A. Dispensaries shall hire or contract for uniformed security personnel to provide twenty-four (24) hour random security patrols of the premises to monitor site activity, control loitering and site access, and to serve as a visual deterrent to unlawful activities. At a minimum, uniformed security personnel shall be generally located at an indoor guard station on the premises during all hours of operation and security-patrolling services shall patrol the premises during all hours the Dispensary is closed to the public.
+B. All uniformed security personnel hired or contracted by a Dispensary shall be licensed with the State of California Bureau of Security and Investigative Service, and shall comply with requirements in California Business and Professions Code Chapters 11.4 and 11.5 of Division 3. (ORD-22-0015 § 4, 2022; ORD-18-0015 § 6(Exh. F), 2018)
