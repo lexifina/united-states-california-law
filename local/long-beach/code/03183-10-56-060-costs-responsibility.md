@@ -1,0 +1,3 @@
+# 10.56.060 Costs responsibility.
+
+If, in the judgment of the Director of Public Works, or his designee, it is determined necessary to strengthen any structure over which an overload must pass, or to perform any other work in order to ensure the safe passage of the load upon City streets, the permittee will be required to pay the full cost of such work. Permittee will also be required to reimburse the City for any cost necessitated by the temporary relocation of traffic signals, street lights or other appurtenances in order to permit the safe passage of the loaded vehicle. (ORD-10-0025, § 8, 2010; Prior code § 3470.8)
