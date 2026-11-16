@@ -1,0 +1,3 @@
+# 16.08.790 Dangerous wharves or piers.
+
+The Director shall notify the permittee of any wharf, dock, or pier or his agent, in writing, of the defective or dangerous condition of any such wharf or pier. Such person shall repair the same or cause its complete removal within sixty (60) days thereafter. The person shall promptly erect fences or other barriers to prevent persons from using or going upon the same until it is repaired or removed. The Director may put up fences or such other barriers as may be necessary for the protection of the public or the Director may remove such structures at the expense of the permittee. (Ord. C-5625 § 4 (part), 1980: prior code § 7224.5)
