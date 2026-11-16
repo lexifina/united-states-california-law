@@ -1,0 +1,3 @@
+# 5.92.1425 Certificate of accreditation required.
+
+Every Laboratory shall hold a valid certificate of ISO/IEC 17025 accreditation, issued by an accreditation body that attests to the Laboratory’s competence to perform testing of the cannabis goods for compounds and contaminants, in compliance with State laws and regulations for cannabis testing. Said accreditation body shall be a signatory to the International Laboratory Accreditation Cooperation Mutual Recognition Arrangement for testing. The certificate of accreditation shall be kept at the premises. (ORD-22-0015 § 4, 2022; ORD-21-0023 § 12, 2021; ORD-18-0015 § 6(Exh. F), 2018)
