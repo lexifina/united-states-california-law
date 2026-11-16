@@ -1,0 +1,3 @@
+# 5.28.070 Permit—Notice of intention—Filing.
+
+The City Manager, upon approving the issuance of a solicitation permit pursuant to this Chapter, shall file with the City Clerk a copy of the notice of intention, together with a copy of the information card, if any, issued to the permittee, and with any additional information gained from any investigation made by the City Manager. The notice of intention, information card and additional information shall be open to the public for inspection. A solicitation permit is valid only for the calendar year in which it is issued and shall automatically expire on December 31 of each year. Application for renewal of a permit shall follow the same procedure as a new application. (Ord. C-6260 § 1 (part), 1986)
