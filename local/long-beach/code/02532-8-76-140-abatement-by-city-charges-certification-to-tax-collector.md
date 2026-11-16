@@ -1,0 +1,3 @@
+# 8.76.140 Abatement by City—Charges—Certification to Tax Collector.
+
+Within thirty (30) days thereafter and on July 1st of each year, the City Manager shall certify a list of all delinquent charges for nuisance abatement to the Tax Collector. Each parcel of property shall be described sufficiently to identify it in accordance with the records of the Tax Collector, and the amount of such charges, including such interest as shall have accrued after the delinquent date to July 1st of such year, shall be set forth opposite such description. (Ord. C-5354 § 1 (part), 1977: Ord. C-5255 § 1 (part), 1975: prior code § 4611.23 (a))
