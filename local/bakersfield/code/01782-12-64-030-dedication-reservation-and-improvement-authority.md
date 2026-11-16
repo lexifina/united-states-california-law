@@ -1,0 +1,6 @@
+# 12.64.030 Dedication, reservation, and improvement authority.
+
+The advisory agency shall have the authority to and shall determine precise location, require reservation, dedication of real property or payment of a fee in-lieu, or a combination thereof, for the purpose of providing land for public trails pursuant to this chapter and the adopted Specific Trails Plan. The advisory agency shall have authority to require reservation of real property for the purpose of a trail support facility, including but not limited to a public parking area.
+
+Also, if determined by the advisory agency that improvement by an applicant would benefit the development expediently and effectively, the advisory agency shall have the authority to require improvement, payment of fee in-lieu, or combination thereof with approval of the said development permit, for the purpose of improving public
+trails pursuant to this chapter and the adopted Specific Trails Plan. If the advisory agency does not make such determination at the time of approval of the development, then the development shall be subject to pay the fee in-lieu of improvement pursuant to this chapter, at the time no later than issuance of a building permit. (Ord. 3713 § 1, 1996)
