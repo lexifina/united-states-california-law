@@ -1,0 +1,3 @@
+# 8.56.080 Owner removal notice.
+
+Every owner served with a notice or order to clean premises, who upon his own account cleans the weeds and/or debris from his lot shall upon completion of the work immediately give written notice thereof to the Building Official. Such notice shall be either delivered or mailed to the office of the Building Official. Upon receipt of such notice the Building Official shall cause the lot to be inspected, and if no weeds and/or debris exist thereon he shall issue to the owner a certificate so stating. If weeds and/or debris still exist on the lot, he shall cause the same to be removed and the cost thereof assessed against the lot as if no such notice was received from the owner. (Ord. C-6104 § 1 (part), 1984)
