@@ -1,0 +1,3 @@
+# 18.09.030 Prosecution of violation.
+
+If the notice of violation or order is not complied with promptly or within the time limit specified therein, the Building Official is authorized to request the legal counsel of the City to institute the appropriate proceeding at law or in equity to restrain, correct or abate such violation, or to require the removal or termination of the unlawful occupancy of the building or structure in violation of the provisions of this title, municipal code or other ordinances of the City, or laws and statutes of the State or of the order or direction made pursuant thereto. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
