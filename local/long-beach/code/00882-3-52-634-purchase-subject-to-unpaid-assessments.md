@@ -1,0 +1,3 @@
+# 3.52.634 Purchase subject to unpaid assessments.
+
+Except as otherwise may be reduced under the provisions of Subsections 3.52.636.D, 3.52.640.B and/or Section 3.52.643, the purchaser (other than the City), at the Tax Collector’s sale, or at a resale by the City if the City has become the purchaser, or at a foreclosure sale by order of the court, shall take the property subject to all unpaid installments of principal or interest on any assessment or reassessment, interest and penalties, costs, fees and other charges under the same proceeding which are not satisfied by application of the sales proceeds, and subject to all public improvement assessments which may have priority thereover. (Ord. C-7480 § 1 1997: Ord. C-6723 § 1 (part), 1990)
