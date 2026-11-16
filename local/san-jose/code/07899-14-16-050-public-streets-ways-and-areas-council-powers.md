@@ -1,0 +1,6 @@
+# 14.16.050 Public streets, ways, and areas - Council powers.
+
+All streets, avenues, lanes, alleys, courts, places, public ways, or property, or rights-of-way, or tidelands, or submerged lands owned by the city, now open or dedicated or which may hereafter be opened or dedicated to public use, and any property for the immediate possession and use of which, as rights-of-way required for public use, an order has been obtained in compliance with the provisions of Section 14 of Article I of the Constitution of the state, and all tidelands or submerged lands to which all the right, title and interest of the state shall have been or may hereafter be granted to the city, shall be deemed and held to be open public streets, avenues, lanes, alleys, courts, places, public ways, or property or rights-of-way owned by said city, for the purposes of this chapter, and the city council is hereby empowered to establish and change the grades of said respective ways, properties and rights-of-way
+hereinbefore enumerated, and fix the width thereof, and is hereby invested with jurisdiction to order to be done thereon, either singly or in any combination thereof, any of the work and things mentioned in this chapter, or in the statutory section adopted by reference hereunder, under the proceedings herein described.
+
+(Prior code § 2600.114.)
