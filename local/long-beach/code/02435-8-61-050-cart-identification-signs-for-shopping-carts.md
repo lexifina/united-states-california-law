@@ -1,0 +1,5 @@
+# 8.61.050 Cart identification signs for shopping carts.
+
+A. Each shopping cart owned or used within the City shall have, permanently affixed and easily visible, a cart identification sign or engraved surface which includes all of the following information: The name of the cart owner, the telephone number of the cart owner and/or commercial establishment to which the cart belongs, the individual cart identification number, a valid toll-free phone number for cart retrieval, the procedure (if any) to be followed to obtain permission to remove the cart from the business premises, and a notice to the public that unauthorized removal of the cart from the business premises is a violation of State law and City ordinance.
+
+B. It shall be the responsibility of each cart owner to comply with Subsection A of this Section, and to continuously maintain, or cause to be maintained, the cart identification sign so that all of the required information is accurate and clearly legible. (ORD-07-0046 § 1 (part), 2007)
