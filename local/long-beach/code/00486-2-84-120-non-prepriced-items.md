@@ -1,0 +1,4 @@
+# 2.84.120 Non-prepriced items.
+
+The City shall not approve a job order if the cost of items not listed in the pre-priced unit catalog exceeds ten percent (10%) of the total cost proposal, without written approval of the City
+Manager or his/her designee. If items not listed in the job catalog are included in the contractor's proposal, the contractor shall be required to obtain three (3) written quotes and use the lowest qualifying quote. For non-prepriced items that are sole source products, the contractor must justify in writing the reasons that three (3) quotes were not obtained. The City shall approve the use of all non-prepriced items and retain all documentation related to the selection of the non-prepriced items, including the three (3) written quotes obtained by the contractor or the documented reason for the lack of three (3) quotes. (ORD-16-0008 § 1, 2016)
