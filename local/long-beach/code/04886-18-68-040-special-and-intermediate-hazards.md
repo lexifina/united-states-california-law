@@ -1,0 +1,4 @@
+# 18.68.040 Special and intermediate hazards.
+
+In addition to evaluation of the primary structural systems, any structural or nonstructural element of the building, including parapets, ornamentation or other appendages attached to the building or any structural or nonstructural architectural, mechanical or electrical system that is determined by reason of lack of attachment, anchorage or condition, to become dangerous to persons in the building or in the vicinity, will be classed as an
+immediate hazard. Any immediate hazard identified in buildings classified as high or intermediate hazard shall be treated as an excessive hazard and shall be abated under the procedures established for excessive hazard. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
