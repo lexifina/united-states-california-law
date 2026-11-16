@@ -1,0 +1,3 @@
+# 8.56.050 Notice—Service.
+
+The notice to clean premises shall be served upon the person whose name appears on the current equalized assessment roll as the owner of the premises involved. Such service may be made either by personal delivery of the notice or by depositing the same in the United States mail, postage prepaid, as certified, first class mail, return receipt requested, addressed to the owner at the most recent address appearing on the assessment roll, or if no address appears thereon, such service may be made by posting the notice in a conspicuous place upon the property. Proof of the service of the notice shall be made by affidavit of the person effecting the service, and the affidavit shall be sufficient for all purposes. (Ord. C-6104 § 1 (part), 1984)
