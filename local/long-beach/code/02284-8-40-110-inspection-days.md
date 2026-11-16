@@ -1,0 +1,3 @@
+# 8.40.110 Inspection days.
+
+All mobile food vending vehicles having a City license and a Health Department permit to operate within the City shall be transported to the Health Department building, 2655 Pine Avenue, on the second or third Tuesday of each of the even-numbered months of the year, between the hours of eight a.m. and five p.m. for the purpose of inspection. In the event of either day being a legal holiday, the next following day is designated. Failure to appear for vehicle inspection as described in this Section shall be deemed a violation of this Chapter and may be cause for revocation of permit to operate. (Prior code § 5510.33)
