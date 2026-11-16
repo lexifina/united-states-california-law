@@ -1,0 +1,3 @@
+# 5.64.080 Reports—Goods repledged or hypothecated.
+
+No person carrying on or conducting the business of a pawnbroker shall repledge or hypothecate any article that he/she has in his/her possession and received in the due course of his/her business, for the purpose of borrowing money or otherwise, without making a full and true report to the Chief of Police, as required by Section 5.64.070, of such articles so repledged and hypothecated, the person to whom so pledged or hypothecated, and the amount borrowed on same, together with the name of the original pledger. (Ord. C-7423 § 24, 1996: Ord. C-6260 § 1 (part), 1986)
