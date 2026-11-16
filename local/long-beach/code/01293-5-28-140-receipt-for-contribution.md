@@ -1,0 +1,3 @@
+# 5.28.140 Receipt for contribution.
+
+No person shall solicit any contribution of money for any charitable purpose unless such person tenders to each person making such contribution a written receipt signed by the solicitor, except that no receipt need be tendered if a donation of money is made by placing of same in a locked receptacle of a type approved by the City Manager or the donation of money is in an amount less than one dollar ($1.00). Such receipt shall include the name of the person upon whose behalf the solicitation is made, the amount of the contribution, the name of the donor and a statement, if so requested by donor, of any limitations on the use of the donation or special purposes to which the donation is to be applied. (Ord. C-6260 § 1 (part), 1986)
