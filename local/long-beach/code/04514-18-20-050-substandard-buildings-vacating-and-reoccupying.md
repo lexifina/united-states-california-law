@@ -1,0 +1,3 @@
+# 18.20.050 Substandard buildings—Vacating and reoccupying.
+
+Any substandard buildings, ordered vacated in accordance with Sections 18.20.010 through 18.20.060, shall be immediately vacated and shall not be reoccupied until the inadequacies or hazards specified by the Building Official in his or her notice as provided in Sections 18.20.010 through 18.20.060 have been eliminated and approval obtained from the Building Official for reinstatement of the occupancy. No person shall occupy or cause to be occupied any building or portion thereof which has been ordered vacated until approval of such occupancy is reinstated by the Building Official. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
