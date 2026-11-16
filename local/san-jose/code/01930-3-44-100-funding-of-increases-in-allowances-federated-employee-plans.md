@@ -1,0 +1,5 @@
+# 3.44.100 Funding of increases in allowances - Federated employee plans.
+
+Such increases in monthly retirement allowances and in monthly survivorship allowances as shall become payable under and pursuant to the provisions of this Chapter 3.44 to City retirees who are members or former members of the Federated City Employees' Retirement System, established by Chapters 3.24 and 3.28 of the San José Municipal Code; and survivors of members or former members of said Federated City Employees' Retirement System, together with all other payments required to be made to said City retirees and survivors under the provisions of this Chapter 3.44, shall be funded as follows:
+
+A. Special Fund. The special fund heretofore created and now existing in the City treasury, known and designated as the "Federated Employees' Cost-of-Living Fund," shall continue in existence. All moneys in such fund on the effective date of this Section, as amended, and all moneys thereafter paid into, earned by and credited to said fund, shall be used to pay such increases in the above-mentioned allowances as shall become payable under and pursuant to the provisions of this Chapter 3.44.
