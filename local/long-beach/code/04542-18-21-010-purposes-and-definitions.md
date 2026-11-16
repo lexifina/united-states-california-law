@@ -1,0 +1,5 @@
+# 18.21.010 Purposes and definitions.
+
+**A. Purpose.** Vacant buildings are a major cause and source of blight in both residential and non-residential neighborhoods, especially when the owner of the building fails to actively maintain and manage the building to ensure that it does not become a liability to the neighborhood. Vacant buildings (whether or not those buildings are boarded), substandard or unkempt buildings, and long-term vacancies discourage economic development and retard appreciation of property values. It is the responsibility of property ownership to prevent owned property from becoming a burden to the neighborhood and community and a threat to the public health, safety, or welfare. One vacant building which is not actively and well maintained and managed can be the core and cause of spreading blight.
+
+**B. Definitions.** For the purposes of this chapter, the term "boarded building" shall mean a building whose doors and windows have been covered with plywood or other material for the purpose of preventing entry into the building by persons or animals. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
