@@ -1,0 +1,6 @@
+# SEC. 14-2415. CLEANUP DEPOSITS FOR CERTAIN SPECIAL EVENTS.
+
+(a) The applicant/sponsor of an event involving the sale of food or beverages, erection of structures, horses or other large animals, or water aid stations shall be required to provide a cleanup deposit prior to the issuance of a special event permit. The cleanup deposit shall be in the amount established in the Master Fee Resolution.
+
+(b) The cleanup deposit shall be returned to the applicant/sponsor after the event if the area used for the permitted event has been cleaned and restored to the same condition as existed prior to the event.
+(c) If the property used for the event has not been properly cleaned or restored, the applicant/sponsor shall be billed for the actual cost incurred by the city for cleanup and restoration, and the cleanup deposit, or a portion thereof, shall be applied toward payment of the bill. If the applicant/sponsor disputes the bill, he may appeal to the city Controller within five days after receipt of the bill. Should there be any unexpended balance on deposit after completion of the work, this balance shall be refunded to the applicant/sponsor. Should the amount of the bill exceed the cleanup deposit, the difference shall become due and payable to the city upon the applicant's receipt of the bill.
