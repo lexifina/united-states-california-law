@@ -1,0 +1,3 @@
+# 3.36.1280 Amount of survivorship allowance to surviving spouse or surviving domestic partner when such is determinable by Section 3.36.1280.
+
+Whenever in any other section of this Part 8 it is stated that a surviving spouse or surviving domestic partner shall be entitled to receive and be paid from the retirement fund the monthly survivorship allowance specified in this section, the surviving spouse or surviving domestic partner, whichever is applicable, shall be entitled to receive and shall be paid, subject to other provisions of this chapter including Sections 3.36.1210 and 3.36.1240, the following monthly survivorship allowance:
