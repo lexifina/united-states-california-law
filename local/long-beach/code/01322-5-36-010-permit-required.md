@@ -1,0 +1,3 @@
+# 5.36.010 Permit—Required.
+
+No person shall engage in, carry on or conduct the business of a firearms dealer without first having obtained a permit in accordance with this Chapter and complying with any and all requirements and regulations set forth in this Chapter. (Ord. C-6260 § 1 (part), 1986)
