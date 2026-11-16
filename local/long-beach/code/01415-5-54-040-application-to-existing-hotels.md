@@ -1,0 +1,3 @@
+# 5.54.040 Application to existing hotels.
+
+Any hotel containing fifty (50) or more guest rooms, or suites of rooms, operating under an existing business license on the effective date of this Chapter shall be brought into full compliance with the provisions of this Chapter, not later than six (6) months following the effective date of this Chapter. All other hotels containing less than fifty (50) guest rooms, or suites of rooms, operating under an existing business license on the effective date of this Chapter shall be brought into full compliance with the provisions of this Chapter, not later than twelve (12) months following the effective date of this Chapter. (ORD-18-0028 § 1, 2018)
