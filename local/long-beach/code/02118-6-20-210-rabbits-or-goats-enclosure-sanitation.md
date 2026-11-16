@@ -1,0 +1,3 @@
+# 6.20.210 Rabbits or goats—Enclosure sanitation.
+
+Wherever live rabbits or goats are permitted to be kept or maintained in the City, no person so keeping or maintaining such rabbits or goats shall fail at any time to keep the pens, hutches, spaces or other enclosures wherein such rabbits or goats are enclosed in a clean and sanitary condition or fail to remove the manure or other debris from such enclosures daily. No person shall fail to conform to and abide by the rules and regulations of the Health Department with reference to the keeping of such rabbits or goats in such enclosures. (ORD-15-0017, § 2, 2015)
