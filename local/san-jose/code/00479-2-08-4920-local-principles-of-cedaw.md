@@ -1,0 +1,3 @@
+# 2.08.4920 Local principles of CEDAW.
+
+It shall be the goal of the City to implement the principles underlying CEDAW, listed in Section (Local Principles of CEDAW) by addressing discrimination against women and girls in areas including economic development, and violence against women and girls. The City shall ensure that the City does not discriminate against women in areas including employment practices, allocation of funding and delivery of direct and indirect services. The City shall conduct gender analyses, as described in Section (Gender Analysis and action plan), to determine what, if any, City practices and policies should change to implement the principles of CEDAW.
