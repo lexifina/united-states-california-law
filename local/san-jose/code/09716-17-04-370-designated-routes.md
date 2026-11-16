@@ -1,0 +1,4 @@
+# 17.04.370 Designated routes.
+
+Each grading permit application where the design volume of either the export or import of earth material exceeds ten thousand cubic yards shall be reviewed by the director of traffic operations. For such permits, the director of traffic operations shall determine and designate those routes which will be allowable for trucks or other equipment of permittee or its contractors or subcontractors, agents, or employees doing work under the grading permit, traveling between the construction site and/or the excavation, landfill or quarry sites. The use of these designated routes shall be a condition of such a grading permit. The use of routes other than the designated routes by permittee or its contractors or subcontractors, agents, or employees doing work under such a grading permit shall be cause for the director to revoke or suspend the grading permit in addition to any other remedy of the city.
+(Prior code § 8127; 17.04.280; Ord. 21719.)
