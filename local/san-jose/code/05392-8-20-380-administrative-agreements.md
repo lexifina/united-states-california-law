@@ -1,0 +1,5 @@
+# 8.20.380 Administrative agreements.
+
+The director of finance may enter into administrative agreements with service suppliers to vary the strict requirements of this chapter so that collection of any fee imposed herein may be made in conformance with the billing procedures of a particular service supplier so long as the overall result of said agreements results in billing of the fee in conformance with the general purpose and scope of this chapter. Such agreement shall be approved as to form by the city attorney prior to execution by the director of finance. A copy of each agreement shall be on file and available for public examination in the director of finance’s office, except that if the agreement provides for confidentiality and nondisclosure of portions of such agreement, those portions of the agreement that are designated as proprietary and confidential by the service supplier shall be excluded from the public records maintained by the director of finance’s office, and shall be subject to such duty of confidentiality and nondisclosure as may be set forth in the agreement.
+
+(Ord. 27229.)
