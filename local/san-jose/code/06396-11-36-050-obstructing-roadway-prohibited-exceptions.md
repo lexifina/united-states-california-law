@@ -1,0 +1,5 @@
+# 11.36.050 Obstructing roadway prohibited - Exceptions.
+
+No driver shall stop, stand or park any vehicle upon a street other than an alley in such a manner or under such conditions as to leave available less than ten feet of the width of the roadway measured from the center of the roadway to said vehicle for free movement of vehicular traffic, except that an operator may stop temporarily during the actual loading or unloading of passengers.
+
+(Prior code § 3310.20.)
