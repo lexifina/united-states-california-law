@@ -1,0 +1,3 @@
+# 18.09.040 Violation penalties.
+
+Any person, firm or corporation who violates the provisions of this title, municipal code or other ordinances of the City, or laws and statutes of the State or fails to comply with any of the requirements thereof or who erects, constructs, alters or repairs a building or structure in violation of the approved construction documents or directive of the Building Official, or of a permit or certificate issued under the provisions of this title, shall be subject to penalties as prescribed by law. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
