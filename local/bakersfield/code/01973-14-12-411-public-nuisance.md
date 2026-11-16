@@ -1,0 +1,4 @@
+# 14.12.411 Public nuisance.
+
+A. In addition to any other remedy provided by law or by this chapter, any violation of the provisions of this chapter, continued operation of any industrial facility in violation of this chapter, or discharge of industrial wastes contrary to the requirements of this chapter is determined and declared to be a public nuisance and may be abated by the city, according to applicable state law, or Chapter 8.80 of this code, or both.
+B. In addition to all other remedies available at law or equity, the city may cause proceedings to be brought for the abatement of the occupancy of the industrial facility during the period of such violation, and city may recover reasonable attorney’s fees, court costs and other expenses arising in such action. (Ord. 4740 § 1, 2013; Ord. 4198 § 3, 2004)
