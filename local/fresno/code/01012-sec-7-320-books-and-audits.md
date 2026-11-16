@@ -1,0 +1,3 @@
+# SEC. 7-320. BOOKS AND AUDITS.
+
+The Controller and his authorized representative or representatives are hereby authorized and empowered to make such inspections and audits of the books and records of any retailer which they may deem necessary in the administration of any of the provisions of this article, and the Controller is also hereby authorized and empowered to issue a subpoena requiring any retailer to produce for inspection, examination and audit any books and records required by the Controller, when such books and records are not available on request. (Orig. Ord. 3761; Am. Ord. 5308, 1958).
