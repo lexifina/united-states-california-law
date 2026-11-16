@@ -1,0 +1,3 @@
+# 8.94.060 Contracts to include nondiscrimination provisions.
+
+Notwithstanding any other provision of this Chapter, all contracting agencies of the City, or any department thereof, acting for or on the behalf of the City, shall include in all contracts, franchises, leases, concessions or other agreements involving real or personal property, hereafter negotiated, let, awarded, granted, renegotiated, extended or renewed, in any manner or as to any portion thereof, a provision obligating the contractor, franchisee, lessee, concessionaire, or other party of said agreement not to discriminate against persons having AIDS or an AIDS related condition. (Ord. C-6635 § 1 (part), 1989)
