@@ -1,0 +1,5 @@
+# 12.32.030 Public hearing—Notice.
+
+A. At least ten days prior to the date set for hearing, the city clerk shall mail notice of the time and date of said hearing to all affected utilities and property owners shown on the last equalized assessment roll informing them of their opportunity to appear and be heard.
+
+B. Said notice shall state that should the district be formed, all existing overhead communication and electric distribution facilities shall be removed in accordance with the provisions of this chapter; that each property owner served from such overhead distribution facilities will be required to provide, in accordance with the commission’s rule for underground service, all changes on his premises necessary to receive service from the underground installation of utilities when made available; that each property owner, if not in possession of the affected property, shall notify the occupant thereof; and that utilities will be authorized to discontinue all overhead services. (Prior code § 12.27.030)
