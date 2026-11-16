@@ -1,0 +1,3 @@
+# 3.52.552 Designation of office for special tax computation.
+
+The City Council shall designate an office, department, or bureau of the City which shall be responsible for annually preparing the current roll of special tax levy obligations by assessor’s parcel number on nonexempt property within the district and which will be responsible for estimating future special tax levies. The designated office, department, or bureau shall establish procedures to promptly respond to inquiries concerning current and future estimated tax liability. Neither the designated office, department, or bureau, nor the City Council, shall be liable if any estimate of future tax liability is inaccurate. (Ord. C-6611 § 1, 1989)
