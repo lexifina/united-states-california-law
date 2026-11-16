@@ -1,0 +1,3 @@
+# 5.24.170 Mock boxing and mock wrestling permit—Application.
+
+Every person desiring to conduct any mock boxing or mock wrestling exhibitions or contests, as manager, operator, owner, proprietor or lessee, shall make a written application to the City Department of Financial Management for a permit to do so upon forms provided by the City; the application shall be signed and sworn to by the applicant, setting forth the exact location, and describing in detail the method and manner in which the mock boxing or wrestling exhibitions or contests are to be conducted, the names, businesses and addresses of all persons connected directly or indirectly with the management proposing to conduct the exhibitions or contests. (Ord. C-6622 § 1 (part), 1989)
