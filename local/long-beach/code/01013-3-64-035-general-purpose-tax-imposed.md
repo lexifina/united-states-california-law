@@ -1,0 +1,3 @@
+# 3.64.035 General Purpose Tax imposed.
+
+In addition to the tax imposed by Section 3.64.030, every transient shall pay a tax of seven percent (7%) of the rent for his or her occupancy of a guestroom, and the tax shall be collected and accounted for separately from the tax imposed by Section 3.64.030 by the operator from such transient at the time and in the manner provided in this Chapter. All the revenues collected from the tax imposed by this Section shall be deposited in the City's general purpose fund. (Measure B § 1, 2020; Ord. C-7121 § 1, 1993: Ord. C-7008 § 1, 1992: Ord. C-6393 § 1, 1987: Ord. C-6051 § 2, 1984)
