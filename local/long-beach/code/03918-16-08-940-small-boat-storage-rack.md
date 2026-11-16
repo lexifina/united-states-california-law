@@ -1,0 +1,3 @@
+# 16.08.940 Small boat storage rack.
+
+No person shall store any small boat in excess of ten feet (10') in length in the small boat storage rack facilities owned or operated by the City without a permit from the Director. A permittee shall pay to the City, monthly in advance, a fee in the amount prescribed in regulations enacted pursuant to Section 16.08.970. The application for such permit shall be accompanied by a sum of money equal to the first month's rental. Any permit issued pursuant to this Section may be canceled by the Director for nonpayment of the fee upon five (5) days' written notice to the permittee. (Ord. C-5956 § 21, 1983: Ord. C-5625 § 4 (part), 1980: prior code § 7227.4)
