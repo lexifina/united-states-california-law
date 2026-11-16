@@ -1,0 +1,7 @@
+# 3.28.1900 City's contributions.
+
+If a person pursuant to Section 3.28.1850 elects to and becomes entitled to receive credit under this system for service formerly credited to him under the police and fire department retirement plan, the city shall contribute to the retirement fund created under this chapter an amount equal to the contributions which the city would have been required to make to the retirement funds federated systems and plans concurrently with the contributions required of the person making such election had such person been a member of such retirement systems and plans during the periods of city service instead of said Chapter 3.32 police and fire department retirement system; such contributions shall include interest on such contributions at the regular rate then prevailing under the applicable federated systems and plans. Contributions required to be made by the city pursuant to this section shall be made by the transfer and payment, into the retirement fund established by this chapter from the police and fire department fund, of all contributions made by the city into such police and fire department retirement fund for or because of such person's membership in the Chapter 3.32 police and fire department plan. If the amount of moneys so transferred is less than
+
+the amount required to be contributed by the city under this section, the balance shall be paid from other available city funds.
+
+(Prior code § 2904.1775; Ord. 18793.)
