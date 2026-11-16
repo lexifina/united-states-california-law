@@ -1,0 +1,3 @@
+# 9.20.010 Waiters, waitresses and entertainers.
+
+No person shall, while acting as a waiter, waitress or entertainer in an establishment which serves food, beverages, or food and beverages, including, but not limited to, alcoholic beverages for consumption on the premises of such establishment, expose his or her genitals, pubic hair, buttocks, natal cleft, perineum, anal region or pubic hair region, or shall any such person expose any device, costume or covering which gives the appearance of or simulates the genitals, pubic hair, buttocks, natal cleft, perineum, anal region or pubic hair region. (Prior code § 4195)
