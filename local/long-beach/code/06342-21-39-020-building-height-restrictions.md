@@ -1,0 +1,7 @@
+# 21.39.020 Building height restrictions.
+
+Building height restrictions within the high-rise overlay district shall be indicated on the zoning map by the high-rise overlay designation followed by a number indicating the maximum allowable height in feet, a slash, and then a number indicating the maximum number of building stories allowed, such as "CO (HR-60/6)."
+
+Where no numbers are indicated on the zoning map, the height in both feet and stories shall be determined and specified during site plan review.
+
+(Ord. C-6533 § 1 (part), 1988)
