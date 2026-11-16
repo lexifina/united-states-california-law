@@ -1,0 +1,4 @@
+# 5.20.030 Permit—Organizations eligible.
+
+Organizations exempted from the payment of the bank and corporation tax, by Sections 23701a, 23701b, 23701d, 23701e, 23701f, 23701g, and 23701l of the Revenue and Taxation Code of the State
+and mobile home park associations and senior citizen associations, provided that the proceeds of such games are used only for charitable purposes, are eligible to apply to the City for a permit to conduct bingo games in the City under the provisions of Section 326.5 of the Penal Code and the provisions of this Chapter; provided, however, that such organizations and associations shall have been organized, established and operating in the City for a minimum of one (1) year continuously preceding the filing of an application for a bingo permit. (Ord. C-7423 § 16, 1996: Ord. C-6260 § 1 (part), 1986)
