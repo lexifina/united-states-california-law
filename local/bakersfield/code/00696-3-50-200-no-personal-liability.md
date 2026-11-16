@@ -1,0 +1,3 @@
+# 3.50.200 No personal liability.
+
+Neither the members of the council, the officers or employees of the city, nor any person executing any bonds shall be liable personally on the bonds or be subject to any personal liability or accountability by reason of the issuance thereof. (Ord. 2737 § 1, 1982)
