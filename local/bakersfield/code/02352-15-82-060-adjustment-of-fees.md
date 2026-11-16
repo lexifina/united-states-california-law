@@ -1,0 +1,3 @@
+# 15.82.060 Adjustment of fees.
+
+Each fiscal year, the public works director, for transportation and sewer fees, and the recreation and parks director, for park fees, shall submit a proposed fee schedule regarding the fee amount to be collected for each new dwelling unit. The fee shall be adjusted annually by the annual Construction Cost Index defined in Section 15.84.030. Also, the fee schedule shall be further adjusted to reflect all costs incurred for park development, improvement, or enhancement. The fee shall be adopted by resolution of the city council following a noticed public hearing. (Ord. 5137 § 1, 2023; Ord. 4365 § 1, 2006; Ord. 3327 § 1, 1991)
