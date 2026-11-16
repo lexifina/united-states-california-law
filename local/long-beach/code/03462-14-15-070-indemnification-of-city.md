@@ -1,0 +1,3 @@
+# 14.15.070 Indemnification of City.
+
+A parklet permit issued under this Chapter shall provide that the permittee shall defend, indemnify, save and keep the City, its officers, agents and employees free and harmless from and against any and all claims for injury, damage, loss, liability, cost and expense of any name or nature whatsoever which the City, its officers, agents and employees may suffer, sustain, incur, or pay out as a result of any and all actions, suits, proceedings, claims and demands which may be brought, made or filed against the City, its officers, agents and employees, by reason of or arising out of, or in any manner connected with, any and all operations authorized or permitted by the permit. (ORD-18-0031 § 2, 2018)
