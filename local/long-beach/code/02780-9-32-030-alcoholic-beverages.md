@@ -1,0 +1,3 @@
+# 9.32.030 Alcoholic beverages.
+
+No person on the premises of any "drive-in or takeout restaurant", as defined in Chapter 9.02, shall have in his possession any bottle, can, or other receptacle containing any alcoholic beverage which has been opened or a seal broken, or the contents of which have been partially removed. This Section does not apply within premises licensed under the Alcoholic Beverage Control Act, or to any person under twenty-one (21) years of age, or to any person keeping alcoholic beverages in a vehicle in the manner authorized by the Vehicle Code of the State. (Prior code § 4190.2)
