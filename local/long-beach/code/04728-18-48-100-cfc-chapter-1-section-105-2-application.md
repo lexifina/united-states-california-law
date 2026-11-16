@@ -1,0 +1,9 @@
+# 18.48.100 CFC Chapter 1, Section 105.2—Application.
+
+Section 105.2 of Chapter 1 of the California Fire Code is amended by the addition of Sections 105.2.5, 105.2.5.1 and 105.2.5.2 to read as follows:
+
+105.2.5 Declaration of intended use of occupancy. As required by the Fire Code Official, any or all owners of any occupancy may be required to record with the County Recorder of the County of Los Angeles a legal instrument of intended use. This legal instrument shall be called a Declaration of Intended Use, which shall specifically state by occupancy classification designations all intended uses of all portions of the occupancy and may not be modified or withdrawn without the approval of the Fire Code Official. Unapproved changes of occupancy or use can be cause for an immediate hearing before the Building Official and the Fire Code Official or their designees. Such hearing shall be conducted to rule on the revocation of the Certificate of Occupancy and the revocation of all permits issued to all owners, tenants, operators and occupants of all portions of the occupancy. The Declaration of Intended Use shall be binding on all present and future owners, tenants, operators and occupants.
+
+105.2.5.1 Existing occupancy modification. Any existing occupancy that is modified in any manner where the modifications exceed 1% of the total floor area of the smallest aggregate individual floor area or tier area in any twelve-month period, shall require the filing of a Declaration of Intended Use.
+
+105.2.5.2 Filing. A certified copy of the recorded Declaration of Intended Use shall be filed with the Building Official and the Fire Code Official before any Certificate of Occupancy and/or any permits are issued to any or all owners, operators or occupants of the occupancy. (ORD-22-0033 § 1(Exh. A), 2022)
