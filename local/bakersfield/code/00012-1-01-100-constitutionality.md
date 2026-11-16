@@ -1,0 +1,3 @@
+# 1.01.100 Constitutionality.
+
+If any section, subsection, sentence, clause or phrase of this code is for any reason held to be invalid or unconstitutional, such decision shall not affect the validity of the remaining portions of this code. The council hereby declares that it would have passed this code, and each section, subsection, sentence, clause and phrase thereof, irrespective of the fact that any one or more section, subsections, sentences, clauses or phrases had been declared invalid or unconstitutional, and if for any reason this code should be declared invalid or unconstitutional, then the original ordinance or ordinances shall be in full force and effect. (Ord. 2680 § 10, 1981)
