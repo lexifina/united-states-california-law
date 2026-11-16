@@ -1,0 +1,3 @@
+# 13.08.040 Permit - Deposits by property owner required when.
+
+Before issuing a permit to any property owner or his attorney-in-fact proposing to lay, in front of his own property where said work is not laid by contractor, artificial stone or cement sidewalk, driveway, curb or gutter, the superintendent of streets shall require a deposit of an amount set forth in the schedule of fees established by resolution of council as a guarantee to the city that said permittee shall remove, or cause to be removed, all dirt, debris and/or material of any kind from the work, and to the satisfaction of the superintendent of streets, immediately upon the completion of the work for which the permit was granted. (Prior code § 7156; Ord. 21291.)
