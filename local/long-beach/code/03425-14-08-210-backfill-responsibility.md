@@ -1,0 +1,3 @@
+# 14.08.210 Backfill—Responsibility.
+
+Permittee shall maintain the surface of the backfill safe for vehicular traffic and pedestrian travel until the pavement or surfacing has been replaced and accepted by the City Engineer, and be liable for all accidents which occur to vehicles or pedestrians at the site of the excavation, until the pavement or resurfacing has been replaced. If it is impractical to maintain the surface of the backfill in a safe condition for traffic, then permittee shall maintain barriers and red lights around it until the pavement or surfacing has been replaced. (ORD-19-0032 § 10, 2019; Ord. C-7933 § 1, 2004)
