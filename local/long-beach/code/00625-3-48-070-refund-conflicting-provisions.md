@@ -1,0 +1,3 @@
+# 3.48.070 Refund—Conflicting provisions.
+
+If any ordinance of the City or any law applicable thereto expressly authorizes, in certain contingencies, the making of a refund of money paid to the City or prescribes the procedure therefor, such ordinance shall control in making the refund. The Council declares that its intent, in adopting this Chapter, is to provide for the making of refunds of money paid to the City, under the conditions set forth in this Chapter, not otherwise expressly prohibited by any ordinance or law applicable to the City or not otherwise expressly authorized by such ordinance or law. (Prior code § 2715.4)
