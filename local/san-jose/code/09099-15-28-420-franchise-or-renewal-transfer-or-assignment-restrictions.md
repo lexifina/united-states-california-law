@@ -1,0 +1,5 @@
+# 15.28.420 Franchise or renewal transfer or assignment restrictions.
+
+Any franchise or franchise renewal granted pursuant to this chapter is a privilege to be held in personal trust by the original grantee. It cannot in any event be sold, transferred, leased, assigned, or disposed of, either in whole or in part, either by forced sale, merger, consolidation or otherwise, without the prior consent of the council expressed by ordinance, and such consent shall not be unreasonably withheld. No such consent shall be required for any transfer in trust, mortgage or other hypothecation, as a whole, to secure an indebtedness. No sale, transfer, lease assignment or other disposition shall relieve a grantee from any of its duties and obligations under such franchise or franchise renewal. Nothing in this section shall prohibit a grantee’s leasing of channel capacity. However, no grantee shall lease more than twenty-five percent of the video programming channels of its system.
+
+(Prior code 10125.7; Ord. 22101.)
