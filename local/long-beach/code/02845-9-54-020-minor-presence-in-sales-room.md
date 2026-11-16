@@ -1,0 +1,3 @@
+# 9.54.020 Minor presence in sales room.
+
+A person under the age of eighteen (18) years shall not be, remain in, enter or visit any room in any place used for the sale, or displaying for sale, devices, contrivance, instruments or paraphernalia for smoking or injecting marijuana, hashish, PCP, or any controlled substance, other than prescription drugs and devices to ingest or inject prescription drugs, including roach clips and cigarette papers and rollers designed and used for smoking the foregoing, unless such person is accompanied by one (1) of his or her parents, or his or her legal guardian. (Ord. C-5671 § 2, 1981: prior code § 4180.9.1)
