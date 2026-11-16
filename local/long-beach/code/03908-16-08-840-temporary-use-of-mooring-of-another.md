@@ -1,0 +1,3 @@
+# 16.08.840 Temporary use of mooring of another.
+
+The Director shall have the right to permit the temporary use of any vacant mooring or dock within the marinas; provided, however, the Director shall make reasonable efforts to locate the permittee thereof to obtain that permittee’s consent prior to authorizing any such mooring. In the event the Director has granted such permission, no person temporarily using such mooring or dock shall fail immediately to remove any vessel therefrom upon order of the Director or the permittee thereof so to do. (Ord. C-5956 § 17, 1983: Ord. C-5625 § 4 (part), 1980: prior code § 7225.3)
