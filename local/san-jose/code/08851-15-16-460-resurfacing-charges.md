@@ -1,0 +1,5 @@
+# 15.16.460 Resurfacing - Charges.
+
+Charges for resurfacing trenches in streets paved with asphalt, bitumen, concrete or other hard-surfaced material shall, for each square foot of surface disturbed and restored, be as set forth in Section 15.16.470. It is further provided that the department may designate an employee of the city to act as inspector to oversee the work of backfilling and repairing. For all such inspectors, the city shall charge a fee as set forth in the schedule of fees established by resolution of council; provided that where a public service or utility corporation cuts a street pavement surface in excess of five hundred square feet for the purpose of repairs or extensions of underground works, the department of public works may waive the right of having such resurfacing done by its employees and allow the public service corporation to have the work done by a street paving contractor, but under the inspection of the city in the manner provided by this section.
+
+(Prior code § 7335; Ord. 21294.)
