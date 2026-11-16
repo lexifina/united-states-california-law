@@ -1,0 +1,3 @@
+# 20.04.010 Purpose and intent.
+
+This Chapter is intended to establish the applicable review authority for maps, lot line adjustments, mergers, and other approvals provided for in this Title 20 - Subdivisions. Some processes are ministerial, such as lot line adjustments and voluntary mergers, and do not require a public hearing. Other processes such as tentative maps require a public hearing. Tables 1 and 2 are included in this chapter to summarize the applicable process for the various types of maps and documents covered within Title 20 - Subdivisions. Additional details on the administrative procedures for different types of subdivision maps and services are detailed in subsequent chapters. (ORD-23-0051 § 1(Exh. A), 2023)
