@@ -1,0 +1,3 @@
+# 5.16.015 Parking on street prohibited.
+
+No person engaged in conducting or carrying on the business of automobile dealer, as defined in Section 5.16.010, shall store, display or park for such purposes any motor vehicle in his possession or under his control upon any public street or highway. This Section shall not apply to any motor vehicle registered in the name of such person or to any motor vehicle for which an application and fee for registration in the name of such person has been filed with the Department of Motor Vehicles as long as the automobile is not for sale by the owner of the business. (Ord. C-6260 § 1 (part), 1986)
