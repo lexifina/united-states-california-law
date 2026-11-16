@@ -1,0 +1,3 @@
+# 16.40.240 Permit—Required.
+
+No person, as principal, agent, employee or otherwise, shall occupy or attempt to occupy any space or carry on or attempt to carry on any business at the municipal market without having first obtained a permit so to do in the manner provided in this Chapter, and no person, as principal, agent, employee or otherwise, shall cry or vend newspapers, periodicals or any other publications upon or along any portions of streets used for the conduct of the municipal market except at stands therein for which the vendors hold permits, or upon or along any portion of any street or sidewalk immediately adjacent thereto during the time the municipal market is being conducted. (Prior code § 7450.23)
