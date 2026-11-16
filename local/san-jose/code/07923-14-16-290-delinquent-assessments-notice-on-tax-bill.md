@@ -1,0 +1,3 @@
+# 14.16.290 Delinquent assessments - Notice on tax bill.
+
+Should suit not be filed, as in this section provided, then it shall be the duty of the superintendent of streets on or before the fourth Monday of the following September to certify to the county tax collector a list of the properties within the city upon which there is a lien for such delinquent assessments, as shown by the records of the street superintendent. Said tax collector shall cause to be pasted or attached or printed or stamped upon the tax bill or tax receipt of said property for said year a notice which shall, in substance, be as follows:
