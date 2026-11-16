@@ -1,0 +1,4 @@
+# 3.54.020.04 "Governmental Accounting Standards Board" or "GASB."
+
+"Government Accounting Standards Board" or "GASB" means the organization funded and monitored by the financial accounting foundation (FAF), or successor organization, whose main purpose is to improve and create accounting reporting standards or generally accepted accounting principles (GAAP), which make it easier for users to understand and use the financial records of both state and local governments.
+(Ord. 29065.)
