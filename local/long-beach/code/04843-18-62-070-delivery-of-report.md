@@ -1,0 +1,3 @@
+# 18.62.070 Delivery of report.
+
+The report on the availability of legally required off-street parking prepared pursuant to Section 18.62.030 shall be delivered by the owner or the authorized designated representative of the owner to the buyer or transferee of the residential building proper to the consummation of the sale or exchange. The buyer or transferee shall execute a receipt therefore as furnished by the City and said receipt shall be delivered to the Department as evidence of compliance with the provisions of Section 18.62.030. (ORD-22-0033 § 1(Exh. A), 2022; ORD-19-0031 § 1(Exh. A), 2019; ORD-16-0026 § 1(Exh. A), 2016)
