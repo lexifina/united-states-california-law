@@ -1,0 +1,3 @@
+# 17.02.080 Extension of time permitted.
+
+Any person, firm or corporation required to take abatement action pursuant to this Code may apply to the city manager for an extension of time in order to comply. The city manager may grant an extension of time, if the city manager, at his discretion, determines that such an extension of time is reasonable under the circumstances. The city manager may require a written agreement by such person, firm or corporation that the order will be complied with, as a condition for such extension. The extension of time to complete an abatement action will not extend the time for any hearing hereunder unless the city manager expressly so states. (Ord. 21971.)
