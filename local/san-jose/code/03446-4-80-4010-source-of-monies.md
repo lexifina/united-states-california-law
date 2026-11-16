@@ -1,0 +1,3 @@
+# 4.80.4010 Source of monies.
+
+There shall be deposited in this fund monies received by the city from developers within the Saint James Park area pursuant to Resolution No. 77581, as may be amended, which established the Saint James Park Management District and which provides that developers within the Saint James Park area may make a donation credited towards a portion of their parkland in-lieu fees to be used for the operations, maintenance, and activation of Saint James Park. The city council may also transfer to this fund monies from the general fund or from any other funds which may be used for the purpose set forth in Section 4.80.4020. (Ord. 29894.)
