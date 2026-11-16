@@ -1,0 +1,5 @@
+# 5.24.050 Carrying of identification card required.
+
+A. It is unlawful for any person to act as a funeral escort, within the city, either as an employee of a permittee under this chapter, or otherwise, unless such funeral escort has upon his or her person at all times while engaged in his duties as such, an identification card issued to him or her by the chief of police.
+
+B. The permittee shall furnish to the chief such information concerning persons employed by the permittee as funeral escorts as may be required by the chief and a current list of all such employees shall be furnished. No identification card shall be issued to any such employee not on such current list. Such identification card may be withheld for a period of five working days and may be denied or recalled by the chief of police for cause deemed to be in the best interest of the city and for the general welfare. The permittee shall not permit any person to escort a funeral procession unless and until such person has been issued such identification card and shall not permit any person whose identification card has been recalled to perform such service. (Prior code § 7.15.050)
