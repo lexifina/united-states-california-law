@@ -1,0 +1,3 @@
+# 6.12.130 Inoculation—Required for license issuance.
+
+Every person responsible for any dog or cat, and who is required by the provisions of Chapter 6.08 to secure a license tag for such dog or cat, shall provide evidence satisfactory to the licensing authority of compliance with Section 6.12.110. A certificate of inoculation or a statement of health containing the information required by Sections 6.12.110 and 6.12.120, signed under the authority of the Health Officer and a licensed veterinarian, shall be deemed satisfactory evidence of compliance with Section 6.12.110. No dog or cat license shall be issued unless and until the requirements of this Section are fulfilled. (ORD-10-0017, § 4, 2010; ORD-09-0022, § 4, 2009)
