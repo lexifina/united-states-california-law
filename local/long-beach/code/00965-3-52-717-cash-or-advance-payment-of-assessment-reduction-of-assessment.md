@@ -1,0 +1,5 @@
+# 3.52.717 Cash or advance payment of assessment—Reduction of assessment levied on parcel—Ratio.
+
+Where a special reserve fund is created for a Bond issue, the assessment levied on any parcel for the payment of the Bond issue shall be reduced upon the payment, in whole or in part, of the assessment pursuant to provisions for either: (1) cash payments of assessments prior to the issuance of the Bonds, or (2) advance payment of assessments following the issuance of the Bonds.
+
+The proportional reduction on the assessment in the case of clause (1) above, shall equal the ratio of the total amount initially provided for the special reserve fund to the total amount originally assessed in the proceedings for the Bond issue, and in the case of clause (2) above, shall equal the ratio of the total amount in the special reserve fund, if any, at the time of advance payment of the assessment to the total amount of the Bonds outstanding at the time of advance payment of the assessment. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
