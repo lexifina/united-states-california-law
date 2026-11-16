@@ -1,0 +1,3 @@
+# 8.58.190 Interfering with enforcement prohibited.
+
+No person as owner, lessee, or agent or person in possession of any property within the City shall allow a "public nuisance", as defined in Section 8.58.030, to exist within the City, or refuse to allow the Building Official to enter upon any property during the hours of daylight where any such nuisance exists, for the purpose of inspecting or abating same, after notice has been given as provided in Section 8.58.040, or after appeal is concluded or time for appeal has expired, or interfere with the Building Official in any manner whatsoever in the abating of the nuisance. (Ord. C-6769 § 1 (part), 1990)
