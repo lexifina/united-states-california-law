@@ -1,0 +1,7 @@
+# SEC. 10.23. CLAIMS IN FAVOR OF CITY AND COUNTY - NOTICE TO BE FILED.
+
+Whenever any claim in favor of the City and County shall arise against any person, it shall be the duty of the department head or of the board or commission concerned by the claim to forthwith file a written notice thereof with the City Attorney and the Controller, which notice shall set forth generally the amount and nature of the claim and the name and address of the person against whom the claim is made.
+
+- (Ord. No. 8346(1939), Sec. 3)
+
+---
