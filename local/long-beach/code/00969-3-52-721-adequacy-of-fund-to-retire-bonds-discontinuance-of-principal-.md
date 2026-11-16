@@ -1,0 +1,5 @@
+# 3.52.721 Adequacy of fund to retire Bonds—Discontinuance of principal and interest collection—Liquidation—Disposition of excess.
+
+Whenever the balance in the special reserve fund is sufficient to retire all remaining outstanding Bonds in the issue, whether by advance retirement or otherwise, collection of the principal and interest on the assessments shall be discontinued and the special reserve fund shall be liquidated in retirement of the Bonds.
+
+In the event that the balance in the fund at the time of liquidation exceeds the amount required to retire all outstanding Bonds in the issue, the excess shall be apportioned to each parcel upon which the individual assessment remained unpaid at the time the balance in the reserve fund was sufficient to retire all outstanding Bonds in the issue. The payments shall be made in cash to the respective Owners of the parcels except that, if the excess is not greater than one thousand dollars ($1,000.00), the excess may be transferred to the General Fund of the City. (Ord. C-7480 § 1, 1997: Ord. C-6723 § 1 (part), 1990)
