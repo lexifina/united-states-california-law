@@ -1,0 +1,3 @@
+# 6.04.090 Redemption—Microchips.
+
+When the Director determines that an impounded animal is without microchip identification, in addition to the requirements set forth in Section 6.04.080, the person responsible shall, prior to redemption, pay a fee at his/her own expense to have microchip identification implanted into the animal. The Director shall provide the person responsible with a written statement confirming that a microchip, approved by the Animal Care Services Bureau, has been implanted by the Director’s designee only after the procedure is complete. The identifying microchip information shall be maintained by the Animal Care Services Bureau. Fees for impounding animals shall be those established by the City Council by resolution. (ORD-09-0022, § 2, 2009)
