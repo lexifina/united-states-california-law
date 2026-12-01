@@ -28,13 +28,13 @@ depend on your time zone or the time of day.
 
 ## What is here
 
-165,451 section files in 30 folders (one per code, `cons/` for the Constitution), to 2026-10-25.
+165,451 section files in 30 folders (one per code, `constitution/cons/` for the Constitution), to 2026-10-25.
 The original consolidated build contains 8,127 commits: 8,102 credited to a chaptered statute and 21 to a
 ballot measure; the rest are the starting point, sections that ended by their own terms ("Repealed as of", "Inoperative"),
 and differences between two of the Legislative Counsel's databases that no statute found explains.
 
-Each section is one Markdown file, `<code>/<section>.md` (for example `civ/1714.md`, `pen/187.md`,
-`cons/art-i/1.md`), with one paragraph or designated provision per line, indented by designation, so `git blame` names a
+Each section is one Markdown file, `<code>/<section>.md` (for example `code/civ/1714.md`, `code/pen/187.md`,
+`constitution/cons/art-i/1.md`), with one paragraph or designated provision per line, indented by designation, so `git blame` names a
 statute for every subdivision. Its last line is the section's history line from the Legislative Counsel's database, or,
 for a version that only the chaptered bill preserves, the bill section it came from.
 
