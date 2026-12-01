@@ -1,12 +1,12 @@
 {
   "corpus": "us/california/statutes",
   "code": "CA",
-  "name": "California Codes",
+  "name": "California law: the constitution, the code, session laws, the administrative code, the register, court rules and city codes",
   "label": "California law",
   "language": "en",
-  "history_from": "2016",
-  "record_to": "2026-11-01",
-  "record_note": "The 29 California Codes and the Constitution from the Legislative Counsel's database of 2016-11-27 to that of 2026-11-01, via its session archives; built 2026-10-28, extended and corrected by pubinfo-runner on 2026-11-05.",
+  "history_from": "1879-03-03",
+  "record_to": "2026-12-01",
+  "record_note": "The 29 California Codes and the Constitution from the Legislative Counsel's database of 2016-11-27 to that of 2026-11-01, via its session archives; built 2026-10-28, extended and corrected by pubinfo-runner on 2026-11-05. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-california-constitution-law, lexifina/united-states-california-regulations-law, lexifina/united-states-california-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-california-law-pre-2026-12. 28,221 versions are secondary copies (official source blocked or without a free copy), each labelled.",
   "in_force_trailer": "In-force",
   "baseline_trailer": "Consolidated",
   "has_future_branch": false,
@@ -16,12 +16,12 @@
     "when_absent": "the codes record no case-by-case scope; a statute's application is in its own text and uncodified sections",
     "default_reach": {
       "rule": "presumption against retroactivity",
-      "authority": "Cal. Civ. Code \u00a7 3 (\"No part of it is retroactive, unless expressly so declared.\")",
+      "authority": "Cal. Civ. Code § 3 (\"No part of it is retroactive, unless expressly so declared.\")",
       "decided_here": false
     }
   },
   "tool": "tools/ca.py",
-  "checked_on": "2026-11-05",
+  "checked_on": "2026-12-01",
   "session_law_history": {
     "sessions": [
       "1989",
@@ -51,5 +51,8 @@
       "held historical statutes",
       "2016 statutes effective on or after 2016-11-27; uncodified law after the consolidated baseline"
     ]
-  }
+  },
+  "path": "united-states/california/statutes",
+  "coverage": "68,301 dated versions of 246,626 files from 1879-03-03 to 2026-12-01: constitution 405 files; code 165,193 files; session laws 48,539 files, 1996-2026; administrative code 407 files; register 369 files, 2018-2026; court rules 21 files; city codes (7 cities) 31,692 files",
+  "history": "in-force"
 }
