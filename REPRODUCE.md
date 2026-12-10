@@ -118,8 +118,7 @@ Figures from this build: bill_versions 3,022, bill_versions_not_borne_out 54, re
 
 ## What AI models did
 
-This repository was built on 2026-10-28 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus 5.5**
-(model id `claude-opus-5-5`), from a goal set by the user at Lexifina: to bring all US law into git, in the same form as
+This repository was built on 2026-10-28 by an AI model, from a goal set by the user at Lexifina: to bring all US law into git, in the same form as
 the US Code history. The model wrote `build/`, `tools/ca.py` and these documents, and ran the commands above. **No model
 wrote or edited any legal text, and no model is called when the history is built.** Every word comes from the
 Legislative Counsel's data; every date from its tables, history lines and chaptered bills, by the rules above. The work
